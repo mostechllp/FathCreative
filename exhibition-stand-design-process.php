@@ -1,5 +1,5 @@
 <?php
-$pageTitle = "From 3D Visualization to Reality | Exhibition Stand Design Process";
+$pageTitle = "From 3D Design to Reality | Exhibition Stand Process";
 $pageDescription = "Explore how we transform 3D exhibition stand designs into reality through creative planning, quality fabrication, production and professional installation.";
 $pageKeywords = "3D Exhibition Stand Design, Exhibition Stand Design Process, Exhibition Stand Fabrication, Stand Installation Saudi Arabia, Fath Creative";
 $canonicalUrl = "https://www.fathcreative.com/blogs/exhibition-stand-design-process";
