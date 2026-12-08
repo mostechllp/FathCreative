@@ -2,19 +2,25 @@
 # 404 Error Document
 # ================================================================
 # [FOR LIVE PRODUCTION fathcreative.com (Root)]:
-ErrorDocument 404 /404.php
+# ErrorDocument 404 /404.php
 
 # [FOR STAGING / SUBFOLDER /FathCreative/]:
 # ErrorDocument 404 /FathCreative/404.php
+
+# [FOR LOCALHOST SUBFOLDER /host/FathCreative/]:
+ErrorDocument 404 /host/FathCreative/404.php
 
 # ─── Engine & Options ───────────────────────────────────────────
 RewriteEngine On
 
 # [FOR LIVE PRODUCTION fathcreative.com (Root)]:
-RewriteBase /
+# RewriteBase /
 
 # [FOR STAGING / SUBFOLDER /FathCreative/]:
 # RewriteBase /FathCreative/
+
+# [FOR LOCALHOST SUBFOLDER /host/FathCreative/]:
+RewriteBase /host/FathCreative/
 
 Options -MultiViews
 Options +FollowSymlinks
@@ -90,9 +96,9 @@ RewriteRule ^(.*)$ https://www.fathcreative.com/$1 [R=301,L]
 
 # ─── Redirect events-details to event-management ────────────────
 # [FOR LIVE PRODUCTION (Root)]:
-RewriteRule ^events-details(\.php)?$ /event-management [R=301,L]
+# RewriteRule ^events-details(\.php)?$ /event-management [R=301,L]
 # [FOR STAGING / SUBFOLDER]:
-# RewriteRule ^events-details(\.php)?$ event-management [R=301,L]
+RewriteRule ^events-details(\.php)?$ event-management [R=301,L]
 
 # ─── Dynamic 301 Redirects are now handled automatically by project-details.php ──
 
@@ -108,9 +114,9 @@ RewriteRule ^ %1 [R=301,L]
 
 # ─── Redirect old /project/{id}/{slug} → /projects/{slug} ───────
 # [FOR LIVE PRODUCTION (Root)]:
-RewriteRule ^project/[0-9]+/([^/]+)/?$ /projects/$1 [R=301,L]
+# RewriteRule ^project/[0-9]+/([^/]+)/?$ /projects/$1 [R=301,L]
 # [FOR STAGING / SUBFOLDER]:
-# RewriteRule ^project/[0-9]+/([^/]+)/?$ projects/$1 [R=301,L]
+RewriteRule ^project/[0-9]+/([^/]+)/?$ projects/$1 [R=301,L]
 
 # New Dynamic URL Structure: /projects/{slug}
 RewriteRule ^projects/([^/]+)/?$ project-details.php?slug=$1 [L,QSA]
@@ -129,6 +135,7 @@ RewriteRule ^blog/3d-exhibition-stand-design-visitor-experience/?$ 3d-exhibition
 RewriteRule ^blogs/exhibition-stand-builder-saudi/?$ exhibition-stand-builder-saudi.php [L,QSA]
 RewriteRule ^blogs/how-to-create-effective-brand-activation-campaign-riyadh/?$ how-to-create-effective-brand-activation-campaign-riyadh.php [L,QSA]
 RewriteRule ^blogs/immersive-brand-experiences-riyadh/?$ immersive-brand-experiences-riyadh.php [L,QSA]
+RewriteRule ^blogs/reasons-to-design-your-trade-show-booth/?$ reasons-to-design-your-trade-show-booth.php [L,QSA]
 RewriteRule ^blogs/([^/]+)/?$ blogs/$1.php [L,QSA]
 
 # ─── Extensionless PHP Files ────────────────────────────────────
