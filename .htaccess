@@ -1,30 +1,22 @@
-# ================================================================
-# 404 Error Document
-# ================================================================
-# [FOR LIVE PRODUCTION fathcreative.com (Root)]:
-# ErrorDocument 404 /404.php
 
-# [FOR STAGING / SUBFOLDER /FathCreative/]:
-# ErrorDocument 404 /FathCreative/404.php
+# ================================================================
+# FATH CREATIVE - HOSTINGER LIVE PRODUCTION
+# Domain: https://www.fathcreative.com
+# Document Root: public_html
+# ================================================================
 
-# [FOR LOCALHOST SUBFOLDER /host/FathCreative/]:
-ErrorDocument 404 /host/FathCreative/404.php
+# ─── 404 Error Document ─────────────────────────────────────────
+ErrorDocument 404 /404.php
+
 
 # ─── Engine & Options ───────────────────────────────────────────
 RewriteEngine On
-
-# [FOR LIVE PRODUCTION fathcreative.com (Root)]:
-# RewriteBase /
-
-# [FOR STAGING / SUBFOLDER /FathCreative/]:
-# RewriteBase /FathCreative/
-
-# [FOR LOCALHOST SUBFOLDER /host/FathCreative/]:
-RewriteBase /host/FathCreative/
+RewriteBase /
 
 Options -MultiViews
 Options +FollowSymlinks
 AcceptPathInfo Off
+
 
 # ─── GZIP Compression ───────────────────────────────────────────
 <IfModule mod_deflate.c>
@@ -39,36 +31,39 @@ AcceptPathInfo Off
     AddOutputFilterByType DEFLATE application/font-woff2
 </IfModule>
 
+
 # ─── Cache Lifetimes ────────────────────────────────────────────
 <IfModule mod_expires.c>
     ExpiresActive On
 
     # Images - 1 year
-    ExpiresByType image/webp             "access plus 1 year"
-    ExpiresByType image/jpeg             "access plus 1 year"
-    ExpiresByType image/png              "access plus 1 year"
-    ExpiresByType image/gif              "access plus 1 year"
-    ExpiresByType image/svg+xml          "access plus 1 year"
-    ExpiresByType image/x-icon           "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
 
     # Fonts - 1 year
-    ExpiresByType font/woff2             "access plus 1 year"
-    ExpiresByType font/woff              "access plus 1 year"
-    ExpiresByType font/ttf               "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/ttf "access plus 1 year"
     ExpiresByType application/font-woff2 "access plus 1 year"
-    ExpiresByType application/font-woff  "access plus 1 year"
+    ExpiresByType application/font-woff "access plus 1 year"
 
     # CSS & JS - 1 year
-    ExpiresByType text/css               "access plus 1 year"
+    ExpiresByType text/css "access plus 1 year"
     ExpiresByType application/javascript "access plus 1 year"
-    ExpiresByType text/javascript        "access plus 1 year"
+    ExpiresByType text/javascript "access plus 1 year"
 
     # HTML - 1 hour
-    ExpiresByType text/html              "access plus 1 hour"
+    ExpiresByType text/html "access plus 1 hour"
 </IfModule>
 
-# ─── Cache-Control Headers ──────────────────────────────────────
+
+# ─── Cache-Control Headers & Security ──────────────────────────
 <IfModule mod_headers.c>
+
     # Static assets - 1 year
     <FilesMatch "\.(webp|jpg|jpeg|png|gif|svg|ico|woff2|woff|ttf|css|js)$">
         Header set Cache-Control "public, max-age=31536000, immutable"
@@ -84,68 +79,92 @@ AcceptPathInfo Off
     Header always set X-Content-Type-Options "nosniff"
     Header always set X-Frame-Options "SAMEORIGIN"
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
 </IfModule>
 
-# ─── Force HTTPS ────────────────────────────────────────────────
-RewriteCond %{HTTPS} off
-RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
-# ─── Force WWW (production only) ────────────────────────────────
+# ─── Force HTTPS ────────────────────────────────────────────────
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+
+# ─── Force WWW ──────────────────────────────────────────────────
 RewriteCond %{HTTP_HOST} ^fathcreative\.com$ [NC]
-RewriteRule ^(.*)$ https://www.fathcreative.com/$1 [R=301,L]
+RewriteRule ^ https://www.fathcreative.com%{REQUEST_URI} [R=301,L]
+
 
 # ─── Redirect events-details to event-management ────────────────
-# [FOR LIVE PRODUCTION (Root)]:
-# RewriteRule ^events-details(\.php)?$ /event-management [R=301,L]
-# [FOR STAGING / SUBFOLDER]:
-RewriteRule ^events-details(\.php)?$ event-management [R=301,L]
+RewriteRule ^events-details(\.php)?/?$ /event-management [R=301,L]
 
-# ─── Dynamic 301 Redirects are now handled automatically by project-details.php ──
 
-# ─── Redirect index.php to root ─────────────────────────────────
-RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /+(?:.*?/)?index\.php[?\s] [NC]
-RewriteRule ^(?:index\.php)?$ / [R=301,L]
+# ─── Redirect index.php to Homepage ─────────────────────────────
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.php[?\s] [NC]
+RewriteRule ^(.*/)?index\.php$ / [R=301,L]
 
-# ─── Remove .php extension from URLs (301 Redirect) ─────────────
+
+# ─── Remove .php Extension from URLs ────────────────────────────
 RewriteCond %{REQUEST_METHOD} !POST
-RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /+([^\s?]+)\.php[?\s] [NC]
+RewriteCond %{THE_REQUEST} \s/+([^\s?]+)\.php[?\s] [NC]
 RewriteCond %1 !^adminpanel/
-RewriteRule ^ %1 [R=301,L]
+RewriteRule ^(.+)\.php$ /%1 [R=301,L]
 
-# ─── Redirect old /project/{id}/{slug} → /projects/{slug} ───────
-# [FOR LIVE PRODUCTION (Root)]:
-# RewriteRule ^project/[0-9]+/([^/]+)/?$ /projects/$1 [R=301,L]
-# [FOR STAGING / SUBFOLDER]:
-RewriteRule ^project/[0-9]+/([^/]+)/?$ projects/$1 [R=301,L]
 
-# New Dynamic URL Structure: /projects/{slug}
+# ─── Redirect Old Project URLs ──────────────────────────────────
+RewriteRule ^project/[0-9]+/([^/]+)/?$ /projects/$1 [R=301,L]
+
+
+# ─── Dynamic Project URL Structure ──────────────────────────────
 RewriteRule ^projects/([^/]+)/?$ project-details.php?slug=$1 [L,QSA]
 
-# Blog Route Rewrites
+
+# ─── Blog Routes ────────────────────────────────────────────────
+
 RewriteRule ^blogs/?$ blogs.php [L,QSA]
+
 RewriteRule ^blogs/event-fabrication-saudi-arabia/?$ event-fabrication-saudi-arabia.php [L,QSA]
+
 RewriteRule ^blogs/cityscape-global-2026/?$ cityscape-global-2026.php [L,QSA]
+
 RewriteRule ^blogs/cityscape-global-2026-saudi-arabia/?$ cityscape-global-2026-saudi-arabia.php [L,QSA]
+
 RewriteRule ^blogs/leap-2026-booth-design-guide-riyadh/?$ leap-2026-booth-design-guide-riyadh.php [L,QSA]
+
 RewriteRule ^blogs/trade-show-booth-design-ideas/?$ trade-show-booth-design-ideas.php [L,QSA]
+
 RewriteRule ^blogs/corrugated-displays-saudi-arabia/?$ corrugated-displays-saudi-arabia.php [L,QSA]
+
 RewriteRule ^blogs/premium-posm-cityscape-global/?$ premium-posm-cityscape-global.php [L,QSA]
+
 RewriteRule ^blogs/3d-exhibition-stand-design-visitor-experience/?$ 3d-exhibition-stand-design-visitor-experience.php [L,QSA]
+
 RewriteRule ^blog/3d-exhibition-stand-design-visitor-experience/?$ 3d-exhibition-stand-design-visitor-experience.php [L,QSA]
+
 RewriteRule ^blogs/exhibition-stand-builder-saudi/?$ exhibition-stand-builder-saudi.php [L,QSA]
+
 RewriteRule ^blogs/how-to-create-effective-brand-activation-campaign-riyadh/?$ how-to-create-effective-brand-activation-campaign-riyadh.php [L,QSA]
+
 RewriteRule ^blogs/immersive-brand-experiences-riyadh/?$ immersive-brand-experiences-riyadh.php [L,QSA]
+
 RewriteRule ^blogs/reasons-to-design-your-trade-show-booth/?$ reasons-to-design-your-trade-show-booth.php [L,QSA]
+
 RewriteRule ^blogs/choose-right-exhibition-stand-contractor-saudi-arabia/?$ choose-right-exhibition-stand-contractor-saudi-arabia.php [L,QSA]
+
 RewriteRule ^blogs/exhibition-stand-design-process/?$ exhibition-stand-design-process.php [L,QSA]
+
+# Dynamic blog URL fallback
 RewriteRule ^blogs/([^/]+)/?$ blogs/$1.php [L,QSA]
 
+
 # ─── Extensionless PHP Files ────────────────────────────────────
-RewriteCond %{REQUEST_FILENAME} !-d
+
+# Do not rewrite existing files or directories
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Internally load matching PHP files
 RewriteCond %{REQUEST_FILENAME}.php -f
-RewriteRule ^(.*)$ $1.php [L]
+RewriteRule ^(.+?)/?$ $1.php [L]
 
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^([^/]+)/$ $1.php [L]
 
+# ─── End ────────────────────────────────────────────────────────
