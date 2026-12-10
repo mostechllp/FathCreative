@@ -1,3 +1,23 @@
+<?php
+// Enforce 301 canonical redirects for direct .php requests (solves Google Analytics & SEO URL duplication)
+if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
+    $reqPath = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+    $reqQuery = parse_url($_SERVER['REQUEST_URI'], PHP_URL_QUERY);
+    $qs = $reqQuery ? '?' . $reqQuery : '';
+
+    if ($reqPath && strpos($reqPath, '/adminpanel/') === false) {
+        if (preg_match('#/index\.php$#i', $reqPath)) {
+            $target = preg_replace('#/index\.php$#i', '/', $reqPath) . $qs;
+            header("Location: " . $target, true, 301);
+            exit();
+        } elseif (preg_match('#\.php$#i', $reqPath)) {
+            $target = preg_replace('#\.php$#i', '', $reqPath) . $qs;
+            header("Location: " . $target, true, 301);
+            exit();
+        }
+    }
+}
+?>
 <!doctype html>
 <html class="no-js" lang="en">
 
@@ -6,13 +26,16 @@
 <head>
     <meta charset="utf-8">
     <?php
-    require_once(__DIR__ . '/optimize_images.php');
     $protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' || $_SERVER['SERVER_PORT'] == 443) ? "https://" : "http://";
     $domainName = $_SERVER['HTTP_HOST'];
-    $basePath = dirname($_SERVER['PHP_SELF']);
+    // Use SCRIPT_NAME to prevent PATH_INFO from polluting the base path
+    $scriptPath = $_SERVER['SCRIPT_NAME'] ?? $_SERVER['PHP_SELF'] ?? '';
+    $basePath = dirname($scriptPath);
     // Normalize Windows backslashes and root path
     $basePath = str_replace('\\', '/', $basePath);
-    if ($basePath === '/' || $basePath === '\\') { $basePath = ''; }
+    // Ensure base resolves to website root even when served from /blogs/ or subfolders
+    $basePath = preg_replace('#/(blogs|projects|adminpanel)(/.*)?$#i', '', $basePath);
+    if ($basePath === '/' || $basePath === '\\' || $basePath === '.') { $basePath = ''; }
     $baseUrl = $protocol . $domainName . $basePath . '/';
     ?>
     <base href="<?php echo $baseUrl; ?>">
@@ -138,6 +161,10 @@
         <link rel="preload" href="assets/img/banner1-mobile.webp" as="image" type="image/webp" fetchpriority="high" media="(max-width: 767px)">
         <link rel="preload" href="assets/img/banner1.webp" as="image" type="image/webp" fetchpriority="high" media="(min-width: 768px)">
     <?php endif; ?>
+    <?php if (isset($heroImagePreload) && !empty($heroImagePreload)): ?>
+        <!-- Preload LCP project hero image -->
+        <link rel="preload" href="<?php echo $heroImagePreload; ?>" as="image" fetchpriority="high">
+    <?php endif; ?>
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
@@ -165,19 +192,31 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
-    <!-- Google Fonts -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap">
+    <!-- Google Fonts (Non-blocking) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"></noscript>
 
-    <!-- Stylesheets -->
+    <!-- Critical Stylesheets -->
     <link rel="stylesheet" href="assets/css/all.min.css">
     <link rel="stylesheet" href="assets/css/default.css">
-    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
-    <link rel="stylesheet" href="assets/css/flaticon_mycollection.css">
-    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-    <link rel="stylesheet" href="assets/css/animate.min.css">
-    <link rel="stylesheet" href="assets/css/magnific-popup.css">
-    <link rel="stylesheet" href="assets/css/odometer.css">
-    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+
+    <!-- Non-critical Stylesheets (Deferred for Page Speed & SEO) -->
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="assets/css/flaticon_mycollection.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="assets/css/animate.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="assets/css/odometer.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+        <link rel="stylesheet" href="assets/css/flaticon_mycollection.css">
+        <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+        <link rel="stylesheet" href="assets/css/animate.min.css">
+        <link rel="stylesheet" href="assets/css/magnific-popup.css">
+        <link rel="stylesheet" href="assets/css/odometer.css">
+        <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    </noscript>
 
     <!-- Google Site Verification -->
     <meta name="google-site-verification" content="BVb2Ee9GLAHpQeCW0n8G1fDAMKKLEvZIckjVZ_Nf_CQ">
@@ -197,7 +236,9 @@
         if ($current_uri === '/index.php' || $current_uri === '/index' || $current_uri === '/' || $current_uri === '') {
             $canonical_url = "https://www.fathcreative.com/";
         } else {
-            $canonical_url = "https://www.fathcreative.com" . $current_uri;
+            // Strip .php extension from canonical URL to prevent duplicate indexation
+            $clean_uri = preg_replace('/\.php$/i', '', $current_uri);
+            $canonical_url = "https://www.fathcreative.com" . $clean_uri;
         }
     }
     ?>
@@ -300,40 +341,40 @@
                         <div class="col-xxl-9 col-xl-9 col-6">
                             <div class="tdmenu__wrap d-flex align-items-center justify-content-between">
                                 <div class="logo">
-                                    <a class="logo-1 logo-sticky-none" href="index.php"
+                                    <a class="logo-1 logo-sticky-none" href="./"
                                         aria-label="Fath Creative Home"><img data-width="150"
                                             src="assets/img/logo/fath-logo.webp" alt="Logo" width="256"
                                             height="114"></a>
-                                    <a class="logo-2 d-none" href="index.php" aria-label="Fath Creative Home"><img
+                                    <a class="logo-2 d-none" href="./" aria-label="Fath Creative Home"><img
                                             data-width="150" src="assets/img/logo/logo-black.webp" alt="Logo"
                                             width="150" height="63" loading="lazy" decoding="async"></a>
                                 </div>
                                 <nav class="tdmenu__nav tdmenu-3 ml-50 mr-40 d-none d-xl-flex">
                                     <div class="tdmenu__navbar-wrap tdmenu__main-menu">
                                         <ul class="navigation">
-                                            <li class=""><a href="index.php">Home</a>
+                                            <li class=""><a href="./">Home</a>
                                             </li>
-                                            <li><a href="about.php">About Us</a>
+                                            <li><a href="about">About Us</a>
 
                                             </li>
-                                            <li class="menu-item-has-children"><a href="services.php">Services</a>
+                                            <li class="menu-item-has-children"><a href="services">Services</a>
                                                 <ul class="sub-menu">
-                                                    <li><a href="event-management.php">Event Management</a></li>
-                                                    <li><a href="exhibition-tradeshows.php">Exhibition & Tradeshows</a>
+                                                    <li><a href="event-management">Event Management</a></li>
+                                                    <li><a href="exhibition-tradeshows">Exhibition & Tradeshows</a>
                                                     </li>
-                                                    <li><a href="posm-activities.php">POSM Activities</a></li>
-                                                    <li><a href="brand-activations.php">Brand Activations</a></li>
-                                                    <li><a href="3D-designs.php">3D Designs</a></li>
-                                                    <li><a href="fabrication-and-production.php">Fabrication &
+                                                    <li><a href="posm-activities">POSM Activities</a></li>
+                                                    <li><a href="brand-activations">Brand Activations</a></li>
+                                                    <li><a href="3D-designs">3D Designs</a></li>
+                                                    <li><a href="fabrication-and-production">Fabrication &
                                                             Production</a></li>
-                                                    <li><a href="technology-solutions.php">Technology Solutions</a></li>
-                                                    <li><a href="digital-marketing-solutions.php">Digital Marketing
+                                                    <li><a href="technology-solutions">Technology Solutions</a></li>
+                                                    <li><a href="digital-marketing-solutions">Digital Marketing
                                                             Solutions</a></li>
                                                 </ul>
                                             </li>
-                                            <li><a href="projects.php">Projects</a>
+                                            <li><a href="projects">Projects</a>
                                             </li>
-                                            <li><a href="contact.php">Contact</a></li>
+                                            <li><a href="contact">Contact</a></li>
                                         </ul>
                                     </div>
                                 </nav>
@@ -352,7 +393,7 @@
                                     </button>
                                 </div> -->
                                 <div class="td-header-menu-bar lh-1 p-relative ml-20">
-                                    <a class="td-btn td-left-right d-none d-xl-block" href="contact.php">
+                                    <a class="td-btn td-left-right d-none d-xl-block" href="contact">
                                         <span class="mr10 td-text d-inline-block mr-5">Get In Touch</span>
                                         <span class="td-arrow-angle">
                                             <svg class="td-arrow-svg-top-right" width="13" height="14"
@@ -385,7 +426,7 @@
             <nav class="tdmobile__menu-box">
                 <div class="close-btn"><i class="fa-solid fa-xmark"></i></div>
                 <div class="nav-logo">
-                    <a href="index.php" aria-label="Fath Creative Home"><img src="assets/img/logo/logo-black.webp"
+                    <a href="./" aria-label="Fath Creative Home"><img src="assets/img/logo/logo-black.webp"
                             alt="logo" width="150" height="63" loading="lazy" decoding="async"></a>
                 </div>
 
@@ -393,7 +434,7 @@
                     <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
                 </div>
                 <div class="mt-30 ml-25 mr-25">
-                    <a class="td-btn td-left-right w-100 text-center" href="contact.php">
+                    <a class="td-btn td-left-right w-100 text-center" href="contact">
                         <span class="mr10 td-text d-inline-block mr-5">Company Profile</span>
                         <span class="td-arrow-angle">
                             <svg class="td-arrow-svg-top-right" width="13" height="14" viewBox="0 0 13 14" fill="none"
@@ -434,7 +475,7 @@
                 <button aria-label="Close menu"><i class="fa-sharp fa-regular fa-xmark"></i></button>
             </div>
             <div class="offCanvas__logo mb-30">
-                <a href="index.php" aria-label="Fath Creative Home"><img src="assets/img/logo/fath-logo.webp" alt="Logo"
+                <a href="./" aria-label="Fath Creative Home"><img src="assets/img/logo/fath-logo.webp" alt="Logo"
                         width="76" height="34"></a>
             </div>
             <div class="offCanvas__side-info mb-30">
