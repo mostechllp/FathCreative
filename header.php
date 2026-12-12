@@ -480,16 +480,19 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
             </div>
             <div class="offCanvas__side-info mb-30">
                 <div class="contact-list mb-30">
-                    <h5>Office Address</h5>
+                    <!-- <h5>Office Address</h5> -->
+                    <span class="h5 d-block mb-1">Office Address</span>
                     <a href="https://maps.app.goo.gl/3yHGakiU3wztz2ig7" target="_blank">Jeddah | Riyadh | Dammam</a>
                 </div>
                 <div class="contact-list mb-30">
-                    <h5>Phone Number</h5>
+                    <!-- <h5>Phone Number</h5> -->
+                    <span class="h5 d-block mb-1">Phone Number</span>
                     <a href="tel:+966500082828">+966 5000 82828</a>
                     <!-- <a href="tel:(090)87658654385">+(090) 8765 86543 85</a> -->
                 </div>
                 <div class="contact-list mb-30">
-                    <h5>Email Address</h5>
+                    <!-- <h5>Email Address</h5> -->
+                    <span class="h5 d-block mb-1">Email Address</span>
                     <a href="#" id="contact-email-link">Email Us</a>
                 </div>
             </div>
