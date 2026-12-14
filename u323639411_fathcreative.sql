@@ -59,6 +59,7 @@ CREATE TABLE `blogs` (
   `blog_details` text DEFAULT NULL,
   `blog_image` varchar(225) DEFAULT NULL,
   `blog_video` varchar(255) DEFAULT NULL,
+  `project_video` varchar(255) DEFAULT NULL,
   `blog_date` date DEFAULT NULL,
   `end_date` date DEFAULT NULL,
   `blog_location` varchar(225) DEFAULT NULL,

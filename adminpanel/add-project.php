@@ -129,6 +129,11 @@ include 'database.php';
                                             <label class="form-label">Image</label>
                                             <input type="file" class="form-control" name="blog_image" accept="image/*" required>
                                         </div>
+
+                                        <div class="mb-3">
+                                            <label class="form-label">Video</label>
+                                            <input type="file" class="form-control" name="project_video" accept="video/*">
+                                        </div>
     
                                             <button type="submit" class="btn btn-primary">Save</button>
                                         </form>
@@ -208,6 +213,22 @@ include 'database.php';
         if (new URLSearchParams(window.location.search).get('type') === 'video') {
             toggleProjectType('video');
         }
+
+        document.querySelectorAll('.card-body form').forEach(function (form) {
+            form.addEventListener('submit', function (e) {
+                if (form.dataset.submitting === 'true') {
+                    e.preventDefault();
+                    return;
+                }
+                form.dataset.submitting = 'true';
+                const submitBtn = form.querySelector('button[type="submit"]');
+                if (submitBtn) {
+                    const hasFile = Array.from(form.querySelectorAll('input[type="file"]')).some(input => input.files && input.files.length > 0);
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = hasFile ? 'Uploading...' : 'Saving...';
+                }
+            });
+        });
     </script>
 
     <!-- solar icons -->

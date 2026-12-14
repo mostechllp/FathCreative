@@ -121,37 +121,100 @@ if ($current['slug'] !== $slug_url || $current['slug'] == NULL) {
     $slug = $current['slug']; 
 }
 
+$projVideoColCheck = mysqli_query($conn, "SHOW COLUMNS FROM `blogs` LIKE 'project_video'");
+if ($projVideoColCheck && mysqli_num_rows($projVideoColCheck) === 0) {
+    mysqli_query($conn, "ALTER TABLE `blogs` ADD COLUMN `project_video` varchar(255) DEFAULT NULL AFTER `blog_video`");
+}
+
+$newProjectVideoName = null;
+$oldProjectVideoName = null;
+$removeProjectVideo = ($_POST['remove_project_video'] ?? '0') === '1';
+
+if (!empty($_FILES['project_video']['name'])) {
+    if ($_FILES['project_video']['error'] !== UPLOAD_ERR_OK) {
+        $_SESSION['error'] = "Project video upload failed. Please try again.";
+        header("Location: edit-project.php?id=" . $id);
+        exit;
+    }
+
+    $ext = strtolower(pathinfo($_FILES['project_video']['name'], PATHINFO_EXTENSION));
+    $allowedVideoExts = ['mp4', 'webm', 'mov', 'm4v', 'ogg'];
+
+    if (!in_array($ext, $allowedVideoExts, true)) {
+        $_SESSION['error'] = "Invalid video format. Allowed: mp4, webm, mov, m4v, ogg.";
+        header("Location: edit-project.php?id=" . $id);
+        exit;
+    }
+
+    $oldVidRes = $conn->query("SELECT project_video FROM blogs WHERE id = " . intval($id) . " LIMIT 1");
+    if ($oldVidRes && ($oldVidRow = $oldVidRes->fetch_assoc())) {
+        $oldProjectVideoName = $oldVidRow['project_video'] ?? null;
+    }
+
+    $uploadDir = __DIR__ . '/uploads/projects/';
+    if (!is_dir($uploadDir)) {
+        mkdir($uploadDir, 0755, true);
+    }
+
+    $newProjectVideoName = time() . '_' . basename($_FILES['project_video']['name']);
+    if (!move_uploaded_file($_FILES['project_video']['tmp_name'], $uploadDir . $newProjectVideoName)) {
+        $_SESSION['error'] = "Failed to save uploaded project video.";
+        header("Location: edit-project.php?id=" . $id);
+        exit;
+    }
+} elseif ($removeProjectVideo) {
+    $oldVidRes = $conn->query("SELECT project_video FROM blogs WHERE id = " . intval($id) . " LIMIT 1");
+    if ($oldVidRes && ($oldVidRow = $oldVidRes->fetch_assoc())) {
+        $oldProjectVideoName = $oldVidRow['project_video'] ?? null;
+    }
+}
+
+$setFields = "slug=?, blog_title=?, blog_description=?, blog_meta_title=?, blog_meta_description=?, blog_details=?, blog_date=?, end_date=?, blog_location=?";
+$types = "sssssssss";
+$params = [$slug, $title, $description, $blog_meta_title, $blog_meta_description, $details, $date, $end_date, $location];
+
 if (!empty($_FILES['blog_image']['name'])) {
-    // Has new image
     $imageName = time() . '_' . basename($_FILES['blog_image']['name']);
     move_uploaded_file(
         $_FILES['blog_image']['tmp_name'],
         __DIR__ . '/uploads/projects/' . $imageName
     );
-
-    $stmt = $conn->prepare("
-        UPDATE blogs 
-        SET slug=?, blog_title=?, blog_description=?, blog_meta_title=?, blog_meta_description=?, blog_details=?, blog_date=?, end_date=?, blog_location=?, blog_image=? 
-        WHERE id=?
-    ");
-    $stmt->bind_param("ssssssssssi", $slug, $title, $description, $blog_meta_title, $blog_meta_description, $details, $date, $end_date, $location, $imageName, $id);
-} else {
-    // No new image
-    $stmt = $conn->prepare("
-        UPDATE blogs 
-        SET slug=?, blog_title=?, blog_description=?, blog_meta_title=?, blog_meta_description=?, blog_details=?, blog_date=?, end_date=?, blog_location=? 
-        WHERE id=?
-    ");
-    $stmt->bind_param("sssssssssi", $slug, $title, $description, $blog_meta_title, $blog_meta_description, $details, $date, $end_date, $location, $id);
+    $setFields .= ", blog_image=?";
+    $types .= "s";
+    $params[] = $imageName;
 }
 
+if ($newProjectVideoName !== null) {
+    $setFields .= ", project_video=?";
+    $types .= "s";
+    $params[] = $newProjectVideoName;
+} elseif ($removeProjectVideo) {
+    $setFields .= ", project_video=NULL";
+}
+
+$types .= "i";
+$params[] = $id;
+
+$stmt = $conn->prepare("UPDATE blogs SET $setFields WHERE id=?");
 if (!$stmt) {
     $_SESSION['error'] = "Database error: " . $conn->error;
     header("Location: edit-project.php?id=" . $id);
     exit;
 }
 
-$stmt->execute();
+$stmt->bind_param($types, ...$params);
+if (!$stmt->execute()) {
+    $_SESSION['error'] = "Failed to update project: " . $stmt->error;
+    header("Location: edit-project.php?id=" . $id);
+    exit;
+}
+
+if (!empty($oldProjectVideoName) && (($newProjectVideoName !== null && $oldProjectVideoName !== $newProjectVideoName) || $removeProjectVideo)) {
+    $oldPath = __DIR__ . '/uploads/projects/' . basename($oldProjectVideoName);
+    if (is_file($oldPath)) {
+        @unlink($oldPath);
+    }
+}
 
 $_SESSION['success'] = "Project updated successfully.";
 
