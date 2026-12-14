@@ -58,10 +58,12 @@ CREATE TABLE `blogs` (
   `blog_meta_description` varchar(500) DEFAULT NULL,
   `blog_details` text DEFAULT NULL,
   `blog_image` varchar(225) DEFAULT NULL,
+  `blog_video` varchar(255) DEFAULT NULL,
   `blog_date` date DEFAULT NULL,
   `end_date` date DEFAULT NULL,
   `blog_location` varchar(225) DEFAULT NULL,
   `status` tinyint(1) NOT NULL DEFAULT 0,
+  `soft_delete` tinyint(1) NOT NULL DEFAULT 0,
   `sort_order` int(11) NOT NULL DEFAULT 0,
   `created_at` datetime NOT NULL DEFAULT current_timestamp(),
   `updated_at` datetime NOT NULL DEFAULT current_timestamp()

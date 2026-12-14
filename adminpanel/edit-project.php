@@ -22,6 +22,8 @@ if (!$row) {
     header("Location: projects.php");
     exit;
 }
+
+$isVideo = !empty($row['blog_video']);
 ?>
 
 <!doctype html>
@@ -69,74 +71,104 @@ if (!$row) {
                     <!--  Row 1 -->
                     <div class="row">
                         <div class="d-flex justify-content-between align-items-center">
-                                <h3>Edit Project</h3>
+                                <h3><?= $isVideo ? 'Edit Project Video' : 'Edit Project' ?></h3>
                                 <a href="projects.php" class="btn btn-primary m-1"><i class="ti ti-left-arrow"></i> Go Back</a>
                             </div>
                         <div class="col-md-8 col-12">
+                            <?php if (!empty($_SESSION['error'])) { ?>
+                                <div class="alert alert-danger text-danger mt-2">
+                                    <?= htmlspecialchars($_SESSION['error']); ?>
+                                </div>
+                                <?php unset($_SESSION['error']); ?>
+                            <?php } ?>
                             
                             <div class="card mt-2">
                                 <div class="card-body">
-                                    <form method="POST" action="update-blog.php" enctype="multipart/form-data">
-                                        <input type="hidden" name="id" value="<?= $row['id'] ?>">
+                                    <?php if ($isVideo) { ?>
+                                        <form method="POST" action="update-blog.php" enctype="multipart/form-data">
+                                            <input type="hidden" name="id" value="<?= $row['id'] ?>">
+                                            <input type="hidden" name="project_type" value="video">
+
+                                            <div class="mb-3">
+                                                <label class="form-label">Title</label>
+                                                <input type="text" class="form-control" name="blog_title"
+                                                    value="<?= htmlspecialchars($row['blog_title'] ?? '') ?>" required>
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label class="form-label">Update Video (Leave blank to keep current video)</label>
+                                                <br>
+                                                <video id="currentVideoPreview" src="uploads/projects/<?= htmlspecialchars($row['blog_video']) ?>" controls preload="metadata" style="width:260px; max-width:100%; margin-bottom:6px;"></video>
+                                                <p id="videoPreviewStatus" class="small text-muted mb-2">Current video</p>
+                                                <input type="file" class="form-control" id="videoFileInput" name="blog_video" accept="video/*">
+                                            </div>
+
+                                            <button type="submit" class="btn btn-primary">Update Video</button>
+                                        </form>
+                                    <?php } else { ?>
+                                        <form method="POST" action="update-blog.php" enctype="multipart/form-data">
+                                            <input type="hidden" name="id" value="<?= $row['id'] ?>">
+                                            <input type="hidden" name="project_type" value="project">
     
-                                        <div class="mb-3">
-                                            <label class="form-label">Title</label>
-                                            <input type="text" class="form-control" name="blog_title"
-                                                value="<?= htmlspecialchars($row['blog_title']) ?>">
-                                        </div>
+                                            <div class="mb-3">
+                                                <label class="form-label">Title</label>
+                                                <input type="text" class="form-control" name="blog_title"
+                                                    value="<?= htmlspecialchars($row['blog_title'] ?? '') ?>">
+                                            </div>
     
-                                        <div class="mb-3">
-                                            <label class="form-label">Description</label>
-                                            <textarea name="blog_description" id="editor_description" rows="3"><?= htmlspecialchars($row['blog_description']) ?></textarea>
-                                        </div>
-                                        
-                                         <div class="mb-3">
-                                            <label class="form-label">Blog Meta Title</label>
-                                            <textarea class="form-control" name="blog_meta_title" rows="3"><?= htmlspecialchars($row['blog_meta_title']) ?></textarea>
-                                        </div>
-                                        
-                                        <div class="mb-3">
-                                            <label class="form-label">Blog Meta Description</label>
-                                            <textarea class="form-control" name="blog_meta_description" rows="3"><?= htmlspecialchars($row['blog_meta_description']) ?></textarea>
-                                        </div>
-                                        
-                                        <div class="mb-3">
-                                            <label class="form-label">Slug for URL</label>
-                                            <textarea class="form-control" name="slug" rows="3"><?= htmlspecialchars($row['slug']) ?></textarea>
-                                        </div>
+                                            <div class="mb-3">
+                                                <label class="form-label">Description</label>
+                                                <textarea name="blog_description" id="editor_description" rows="3"><?= htmlspecialchars($row['blog_description'] ?? '') ?></textarea>
+                                            </div>
+                                            
+                                             <div class="mb-3">
+                                                <label class="form-label">Blog Meta Title</label>
+                                                <textarea class="form-control" name="blog_meta_title" rows="3"><?= htmlspecialchars($row['blog_meta_title'] ?? '') ?></textarea>
+                                            </div>
+                                            
+                                            <div class="mb-3">
+                                                <label class="form-label">Blog Meta Description</label>
+                                                <textarea class="form-control" name="blog_meta_description" rows="3"><?= htmlspecialchars($row['blog_meta_description'] ?? '') ?></textarea>
+                                            </div>
+                                            
+                                            <div class="mb-3">
+                                                <label class="form-label">Slug for URL</label>
+                                                <textarea class="form-control" name="slug" rows="3"><?= htmlspecialchars($row['slug'] ?? '') ?></textarea>
+                                            </div>
     
-                                        <div class="mb-3">
-                                            <label class="form-label">Other Details</label>
-                                            <textarea name="blog_details" id="editor_details" rows="8"><?= htmlspecialchars($row['blog_details']) ?></textarea>
-                                        </div>
+                                            <div class="mb-3">
+                                                <label class="form-label">Other Details</label>
+                                                <textarea name="blog_details" id="editor_details" rows="8"><?= htmlspecialchars($row['blog_details'] ?? '') ?></textarea>
+                                            </div>
     
-                                        <div class="mb-3">
-                                            <label class="form-label">Start Date</label>
-                                            <input type="date" class="form-control" name="blog_date" value="<?= $row['blog_date'] ?>">
-                                        </div>
-                                        
-                                        <div class="mb-3">
-                                            <label class="form-label">End Date</label>
-                                            <input type="date" class="form-control" name="end_date" value="<?= $row['end_date'] ?>">
-                                        </div>
-                                        
-                                        <div class="mb-3">
-                                            <label class="form-label">Location</label>
-                                            <input type="text" class="form-control" name="blog_location"
-                                                value="<?= htmlspecialchars($row['blog_location']) ?>">
-                                        </div>
+                                            <div class="mb-3">
+                                                <label class="form-label">Start Date</label>
+                                                <input type="date" class="form-control" name="blog_date" value="<?= htmlspecialchars($row['blog_date'] ?? '') ?>">
+                                            </div>
+                                            
+                                            <div class="mb-3">
+                                                <label class="form-label">End Date</label>
+                                                <input type="date" class="form-control" name="end_date" value="<?= htmlspecialchars($row['end_date'] ?? '') ?>">
+                                            </div>
+                                            
+                                            <div class="mb-3">
+                                                <label class="form-label">Location</label>
+                                                <input type="text" class="form-control" name="blog_location"
+                                                    value="<?= htmlspecialchars($row['blog_location'] ?? '') ?>">
+                                            </div>
     
-                                        <div class="mb-3">
-                                            <label class="form-label">Update Image (Leave blank to keep current image)</label>
-                                            <br>
-                                            <?php if ($row['blog_image']) { ?>
-                                                <img src="uploads/projects/<?= $row['blog_image'] ?>" style="width:150px; margin-bottom:10px;">
-                                            <?php } ?>
-                                            <input type="file" class="form-control" name="blog_image" accept="image/*">
-                                        </div>
+                                            <div class="mb-3">
+                                                <label class="form-label">Update Image (Leave blank to keep current image)</label>
+                                                <br>
+                                                <?php if ($row['blog_image']) { ?>
+                                                    <img src="uploads/projects/<?= htmlspecialchars($row['blog_image']) ?>" style="width:150px; margin-bottom:10px;">
+                                                <?php } ?>
+                                                <input type="file" class="form-control" name="blog_image" accept="image/*">
+                                            </div>
     
-                                        <button type="submit" class="btn btn-primary">Update Project</button>
-                                    </form>
+                                            <button type="submit" class="btn btn-primary">Update Project</button>
+                                        </form>
+                                    <?php } ?>
     
                                 </div>
     
@@ -155,6 +187,35 @@ if (!$row) {
     <script src="./assets/libs/apexcharts/dist/apexcharts.min.js"></script>
     <script src="./assets/libs/simplebar/dist/simplebar.js"></script>
     <script src="./assets/js/dashboard.js"></script>
+    <?php if ($isVideo) { ?>
+    <script>
+        const videoFileInput = document.getElementById('videoFileInput');
+        const currentVideoPreview = document.getElementById('currentVideoPreview');
+        const videoPreviewStatus = document.getElementById('videoPreviewStatus');
+        let previewObjectUrl = null;
+
+        if (videoFileInput && currentVideoPreview) {
+            videoFileInput.addEventListener('change', function () {
+                const file = this.files && this.files[0];
+                if (!file) return;
+
+                if (previewObjectUrl) {
+                    URL.revokeObjectURL(previewObjectUrl);
+                }
+
+                previewObjectUrl = URL.createObjectURL(file);
+                currentVideoPreview.src = previewObjectUrl;
+                currentVideoPreview.load();
+
+                if (videoPreviewStatus) {
+                    videoPreviewStatus.textContent = 'New video selected (click Update Video to save)';
+                    videoPreviewStatus.classList.remove('text-muted');
+                    videoPreviewStatus.classList.add('text-success');
+                }
+            });
+        }
+    </script>
+    <?php } else { ?>
     <script src="https://cdn.ckeditor.com/ckeditor5/40.2.0/classic/ckeditor.js"></script>
     <script>
         ClassicEditor.create(
@@ -165,6 +226,7 @@ if (!$row) {
             document.querySelector('#editor_details')
         ).catch(error => console.error(error));
     </script>
+    <?php } ?>
 
     <!-- solar icons -->
     <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.8/dist/iconify-icon.min.js"></script>

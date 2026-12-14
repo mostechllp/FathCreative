@@ -99,13 +99,13 @@ RewriteRule ^events-details(\.php)?/?$ /event-management [R=301,L]
 
 # ─── Redirect index.php to Homepage ─────────────────────────────
 RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.php[?\s] [NC]
+RewriteCond %{REQUEST_URI} !^/adminpanel/ [NC]
 RewriteRule ^(.*/)?index\.php$ / [R=301,L]
 
 
 # ─── Remove .php Extension from URLs ────────────────────────────
 RewriteCond %{REQUEST_METHOD} !POST
 RewriteCond %{THE_REQUEST} \s/+([^\s?]+)\.php[?\s] [NC]
-RewriteCond %1 !^adminpanel/
 RewriteRule ^(.+)\.php$ /%1 [R=301,L]
 
 
