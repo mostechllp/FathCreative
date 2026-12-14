@@ -3,6 +3,68 @@ session_start();
 include 'database.php';
 include '../helpers.php';
 
+$projectType = $_POST['project_type'] ?? 'project';
+
+if ($projectType === 'video') {
+    $title = trim($_POST['blog_title'] ?? '');
+
+    if ($title === '' || empty($_FILES['blog_video']['name'])) {
+        $_SESSION['error'] = "Title and video file are required.";
+        header("Location: add-project.php?type=video");
+        exit;
+    }
+
+    if ($_FILES['blog_video']['error'] !== UPLOAD_ERR_OK) {
+        $_SESSION['error'] = "Video upload failed. Please try again.";
+        header("Location: add-project.php?type=video");
+        exit;
+    }
+
+    $ext = strtolower(pathinfo($_FILES['blog_video']['name'], PATHINFO_EXTENSION));
+    $allowedVideoExts = ['mp4', 'webm', 'mov', 'm4v', 'ogg'];
+
+    if (!in_array($ext, $allowedVideoExts, true)) {
+        $_SESSION['error'] = "Invalid video format. Allowed: mp4, webm, mov, m4v, ogg.";
+        header("Location: add-project.php?type=video");
+        exit;
+    }
+
+    $uploadDir = __DIR__ . '/uploads/projects/';
+    if (!is_dir($uploadDir)) {
+        mkdir($uploadDir, 0755, true);
+    }
+
+    $videoName = time() . '_' . basename($_FILES['blog_video']['name']);
+    if (!move_uploaded_file($_FILES['blog_video']['tmp_name'], $uploadDir . $videoName)) {
+        $_SESSION['error'] = "Failed to save uploaded video.";
+        header("Location: add-project.php?type=video");
+        exit;
+    }
+
+    $colCheck = mysqli_query($conn, "SHOW COLUMNS FROM `blogs` LIKE 'blog_video'");
+    if ($colCheck && mysqli_num_rows($colCheck) === 0) {
+        mysqli_query($conn, "ALTER TABLE `blogs` ADD COLUMN `blog_video` varchar(255) DEFAULT NULL AFTER `blog_image`");
+    }
+
+    $stmt = $conn->prepare("INSERT INTO blogs (blog_title, blog_video) VALUES (?, ?)");
+    if (!$stmt) {
+        $_SESSION['error'] = "Database error: " . $conn->error;
+        header("Location: add-project.php?type=video");
+        exit;
+    }
+
+    $stmt->bind_param("ss", $title, $videoName);
+    if (!$stmt->execute()) {
+        $_SESSION['error'] = "Failed to save project video: " . $stmt->error;
+        header("Location: add-project.php?type=video");
+        exit;
+    }
+
+    $_SESSION['success'] = "Project video added successfully.";
+    header("Location: projects.php");
+    exit;
+}
+
 $title       = $_POST['blog_title'];
 $description = $_POST['blog_description'];
 $blog_meta_title = $_POST['blog_meta_title'];
@@ -29,13 +91,19 @@ $stmt = $conn->prepare("
     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
 ");
 
+if (!$stmt) {
+    $_SESSION['error'] = "Database error: " . $conn->error;
+    header("Location: add-project.php");
+    exit;
+}
+
 $stmt->bind_param(
     "ssssssssss",  
     $slug,
     $title,
     $description,
     $blog_meta_title,
-    $blo_meta_description,
+    $blog_meta_description,
     $details,
     $date,
     $end_date,

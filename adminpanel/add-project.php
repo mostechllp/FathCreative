@@ -60,10 +60,23 @@ include 'database.php';
                                 <a href="projects.php" class="btn btn-primary m-1"><i class="ti ti-left-arrow"></i> Go Back</a>
                             </div>
                         <div class="col-md-8 col-12">
+                            <?php if (!empty($_SESSION['error'])) { ?>
+                                <div class="alert alert-danger text-danger mt-2">
+                                    <?= htmlspecialchars($_SESSION['error']); ?>
+                                </div>
+                                <?php unset($_SESSION['error']); ?>
+                            <?php } ?>
                             
                             <div class="card mt-2">
                                 <div class="card-body">
-                                    <form method="POST" action="save-blog.php" enctype="multipart/form-data">
+                                    <div class="btn-group mb-4" role="group" aria-label="Project type toggle">
+                                        <button type="button" class="btn btn-primary" id="btnShowProject">Project</button>
+                                        <button type="button" class="btn btn-outline-primary" id="btnShowVideo">Projects Video</button>
+                                    </div>
+
+                                    <div id="projectFormSection">
+                                        <form method="POST" action="save-blog.php" enctype="multipart/form-data">
+                                            <input type="hidden" name="project_type" value="project">
     
                                         <div class="mb-3">
                                             <label class="form-label">Title</label>
@@ -117,8 +130,28 @@ include 'database.php';
                                             <input type="file" class="form-control" name="blog_image" accept="image/*" required>
                                         </div>
     
-                                        <button type="submit" class="btn btn-primary">Save</button>
-                                    </form>
+                                            <button type="submit" class="btn btn-primary">Save</button>
+                                        </form>
+                                    </div>
+
+                                    <div id="videoFormSection" class="d-none">
+                                        <form method="POST" action="save-blog.php" enctype="multipart/form-data">
+                                            <input type="hidden" name="project_type" value="video">
+
+                                            <div class="mb-3">
+                                                <label class="form-label">Title</label>
+                                                <input type="text" class="form-control" name="blog_title"
+                                                    placeholder="Enter Title of the Project Video" required>
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label class="form-label">Video</label>
+                                                <input type="file" class="form-control" name="blog_video" accept="video/*" required>
+                                            </div>
+
+                                            <button type="submit" class="btn btn-primary">Save</button>
+                                        </form>
+                                    </div>
     
                                 </div>
     
@@ -150,6 +183,31 @@ include 'database.php';
                 placeholder: 'Enter detailed content here...'
             }
         ).catch(error => console.error(error));
+
+        const btnShowProject = document.getElementById('btnShowProject');
+        const btnShowVideo = document.getElementById('btnShowVideo');
+        const projectFormSection = document.getElementById('projectFormSection');
+        const videoFormSection = document.getElementById('videoFormSection');
+
+        function toggleProjectType(type) {
+            const isProject = type === 'project';
+
+            projectFormSection.classList.toggle('d-none', !isProject);
+            videoFormSection.classList.toggle('d-none', isProject);
+
+            btnShowProject.classList.toggle('btn-primary', isProject);
+            btnShowProject.classList.toggle('btn-outline-primary', !isProject);
+
+            btnShowVideo.classList.toggle('btn-primary', !isProject);
+            btnShowVideo.classList.toggle('btn-outline-primary', isProject);
+        }
+
+        btnShowProject.addEventListener('click', () => toggleProjectType('project'));
+        btnShowVideo.addEventListener('click', () => toggleProjectType('video'));
+
+        if (new URLSearchParams(window.location.search).get('type') === 'video') {
+            toggleProjectType('video');
+        }
     </script>
 
     <!-- solar icons -->

@@ -7,6 +7,32 @@ if (!isset($_SESSION['user_id'])) {
 }
 include 'database.php';
 
+$softColCheck = mysqli_query($conn, "SHOW COLUMNS FROM `blogs` LIKE 'soft_delete'");
+if ($softColCheck && mysqli_num_rows($softColCheck) === 0) {
+    mysqli_query($conn, "ALTER TABLE `blogs` ADD COLUMN `soft_delete` tinyint(1) NOT NULL DEFAULT 0 AFTER `status`");
+}
+
+if (isset($_GET['soft_delete_id'])) {
+    $softId = intval($_GET['soft_delete_id']);
+    $stmt = $conn->prepare("SELECT soft_delete FROM blogs WHERE id = ? LIMIT 1");
+    if ($stmt) {
+        $stmt->bind_param("i", $softId);
+        $stmt->execute();
+        $res = $stmt->get_result();
+        if ($item = $res->fetch_assoc()) {
+            $newSoftDelete = !empty($item['soft_delete']) ? 0 : 1;
+            $upd = $conn->prepare("UPDATE blogs SET soft_delete = ? WHERE id = ?");
+            if ($upd) {
+                $upd->bind_param("ii", $newSoftDelete, $softId);
+                $upd->execute();
+                $_SESSION['success'] = $newSoftDelete ? "Project hidden from public page." : "Project restored to public page.";
+            }
+        }
+    }
+    header("Location: projects.php");
+    exit;
+}
+
 $sql = "SELECT 
         blogs.*
         FROM blogs
@@ -103,20 +129,40 @@ $result = mysqli_query($conn, $sql);
                                     ?>
                                             <tr>
                                                 <td><?= ++$a ?></td>
-                                                <td><?php if($row['blog_date']!='0000-00-00'){ echo date('d-m-Y', strtotime($row['blog_date'])); } ?> - <?php if($row['end_date']!='0000-00-00'){ echo date('d-m-Y', strtotime($row['end_date'])); } ?></td>
+                                                <td><?php if(!empty($row['blog_date']) && $row['blog_date']!='0000-00-00'){ echo date('d-m-Y', strtotime($row['blog_date'])); } ?> - <?php if(!empty($row['end_date']) && $row['end_date']!='0000-00-00'){ echo date('d-m-Y', strtotime($row['end_date'])); } ?></td>
                                                 <td><?php echo $row['blog_location']; ?></td>
                                                 <td>
-                                                    <img src="uploads/projects/<?php echo $row['blog_image']; ?>" alt="Blog Image" style="width:100px;height:100px;">
+                                                    <?php if (!empty($row['blog_video'])) { ?>
+                                                        <video src="uploads/projects/<?php echo htmlspecialchars($row['blog_video']); ?>" controls preload="metadata" style="width:120px;height:80px;object-fit:cover;"></video>
+                                                        <div class="small text-muted">Video</div>
+                                                    <?php } else { ?>
+                                                        <img src="uploads/projects/<?php echo $row['blog_image']; ?>" alt="Blog Image" style="width:100px;height:100px;">
+                                                    <?php } ?>
                                                 </td>
                                                 <td><?php echo $row['blog_title']; ?></td>
                                                 <td><?php echo $row['blog_description']; ?></td>
                                                 <td class="actions">
-                                                    <a href="edit-project.php?id=<?= $row['id']; ?>" class="btn btn-primary" style="margin-right: 5px;">Edit</a>
-                                                    <a href="delete-blog.php?id=<?= $row['id']; ?>"
-                                                        class="btn delete"
-                                                        onclick="return confirm('Are you sure you want to delete this project?');">
-                                                        Delete
-                                                    </a>
+                                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                                        <a href="edit-project.php?id=<?= $row['id']; ?>" class="btn btn-primary btn-sm text-nowrap">Edit</a>
+                                                        <a href="delete-blog.php?id=<?= $row['id']; ?>"
+                                                            class="btn delete btn-sm text-nowrap"
+                                                            onclick="return confirm('Are you sure you want to delete this project?');">
+                                                            Delete
+                                                        </a>
+                                                        <?php if (!empty($row['soft_delete'])) { ?>
+                                                            <a href="projects.php?soft_delete_id=<?= $row['id']; ?>"
+                                                                class="btn btn-success btn-sm text-nowrap"
+                                                                onclick="return confirm('Restore this project to the public page?');">
+                                                                Restore
+                                                            </a>
+                                                        <?php } else { ?>
+                                                            <a href="projects.php?soft_delete_id=<?= $row['id']; ?>"
+                                                                class="btn btn-warning btn-sm text-nowrap"
+                                                                onclick="return confirm('Hide this project from the public page?');">
+                                                                Soft Delete
+                                                            </a>
+                                                        <?php } ?>
+                                                    </div>
                                                 </td>
 
                                             </tr>

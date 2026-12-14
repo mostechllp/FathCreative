@@ -26,12 +26,22 @@ include('header.php');
 include('adminpanel/database.php');
 include('helpers.php');
 
+$softColCheck = mysqli_query($conn, "SHOW COLUMNS FROM `blogs` LIKE 'soft_delete'");
+$softDeleteFilter = ($softColCheck && mysqli_num_rows($softColCheck) > 0) ? " AND blogs.soft_delete = 0" : "";
+
 $sql = "SELECT 
         blogs.*
         FROM blogs
+        WHERE (blogs.blog_video IS NULL OR blogs.blog_video = ''){$softDeleteFilter}
         ORDER BY blogs.id DESC";
 
 $result = mysqli_query($conn, $sql);
+
+$videoSql = "SELECT blog_title, blog_video
+             FROM blogs
+             WHERE blog_video IS NOT NULL AND blog_video != ''{$softDeleteFilter}
+             ORDER BY id DESC";
+$videoResult = mysqli_query($conn, $videoSql);
 ?>
 
 <!-- main-area -->
@@ -258,7 +268,18 @@ $result = mysqli_query($conn, $sql);
                 }
             </style>
             <?php
-            $projectVideos = [
+            $projectVideos = [];
+            if ($videoResult && mysqli_num_rows($videoResult) > 0) {
+                while ($videoRow = mysqli_fetch_assoc($videoResult)) {
+                    $projectVideos[] = [
+                        'title'  => $videoRow['blog_title'],
+                        'mp4'    => 'adminpanel/uploads/projects/' . rawurlencode($videoRow['blog_video']),
+                        'poster' => '',
+                    ];
+                }
+            }
+
+            $staticProjectVideos = [
                 [
                     'title'  => 'Our Work Showcase',
                     'mp4'    => 'assets/pro-video/our-work.mp4',
@@ -275,6 +296,7 @@ $result = mysqli_query($conn, $sql);
                     'poster' => 'assets/pro-video/showcase-project-2-poster.webp',
                 ],
             ];
+            $projectVideos = array_merge($projectVideos, $staticProjectVideos);
             ?>
             <div class="row g-4 justify-content-center mb-50">
                 <?php foreach ($projectVideos as $video) { ?>
@@ -286,13 +308,22 @@ $result = mysqli_query($conn, $sql);
                              data-video-src="<?php echo $video['mp4']; ?>"
                              data-video-poster="<?php echo $video['poster']; ?>"
                              data-video-title="<?php echo htmlspecialchars($video['title']); ?>">
-                            <img
-                                src="<?php echo $video['poster']; ?>"
-                                alt="<?php echo htmlspecialchars($video['title']); ?>"
-                                class="pro-video-thumb"
-                                loading="lazy"
-                                width="640"
-                                height="360">
+                            <?php if (!empty($video['poster'])) { ?>
+                                <img
+                                    src="<?php echo $video['poster']; ?>"
+                                    alt="<?php echo htmlspecialchars($video['title']); ?>"
+                                    class="pro-video-thumb"
+                                    loading="lazy"
+                                    width="640"
+                                    height="360">
+                            <?php } else { ?>
+                                <video
+                                    src="<?php echo $video['mp4']; ?>"
+                                    class="pro-video-thumb"
+                                    muted
+                                    playsinline
+                                    preload="metadata"></video>
+                            <?php } ?>
                             <div class="pro-video-overlay">
                                 <button type="button" class="pro-video-play-btn td-pulse-border" aria-label="Play video">
                                     <svg width="20" height="24" viewBox="0 0 20 24" fill="none" xmlns="http://www.w3.org/2000/svg">
