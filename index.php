@@ -6,7 +6,7 @@ $pageTitle = "Fath Creative - Exhibition and Branding Company Saudi Arabia";
 $pageDescription = "Scale your brand with Fath Creative, Premier branding & marketing agency Saudi Arabia’s. 300+ projects and 120+ events managed across Riyadh, Jeddah & KSA.";
 
 // [SEO Optimization] Relevant high-intent keywords to improve indexability
-$pageKeywords = "Exhibition Stands Saudi Arabia, Brand Activations, POSM Activities, 3D Exhibition Design, Event Management Saudi Arabia, Fath Creative";
+$pageKeywords = "Exhibition Stands Saudi Arabia, Brand Activations, Kiosks, 3D Exhibition Design, Event Management Saudi Arabia, Fath Creative";
 
 // [Core Web Vitals - Performance & LCP] Inline critical CSS for above-the-fold assets to allow instant rendering of the hero section
 $criticalCSS = '
@@ -667,19 +667,19 @@ include('header.php');
                         <div class="td-blog-thumb p-relative fix">
                             <a href="posm-activities.php">
                                 <!-- [Core Web Vitals - CLS & Performance] Added explicit width/height dimensions, descriptive alt text and lazy loading -->
-                                <img class="w-100" src="assets/img/projects/img9.webp"
-                                    alt="Creative point of sale materials POSM displays designed for maximum in-store brand visibility"
-                                    width="800" height="600" loading="lazy">
+                                <img class="w-100" src="assets/img/projects/kiosks.webp"
+                                    alt="Custom retail and mall kiosks designed for maximum in-store brand visibility"
+                                    width="905" height="668" loading="lazy">
                             </a>
                         </div>
                         <div class="td-blog-content p-3">
                             <!-- [SEO Optimization] Using semantic H3 tags for card titles under the section's H2 -->
                             <h3 class="td-section-subtitle td-section-subtitle-2 td-section-subtitle-3 mb-30"
                                 style="font-size: 1.25rem; text-transform: capitalize;"><a
-                                    href="posm-activities.php">POSM Activities</a></h3>
+                                    href="posm-activities.php">Kiosks</a></h3>
                             <div class="td-blog-date">
-                                <p style="font-size:14px; text-align:justify;">Effective point-of-sale materials that
-                                    enhance in-store visibility and influence customer decisions.</p>
+                                <p style="font-size:14px; text-align:justify;">Custom retail and mall kiosks that
+                                    enhance in-store visibility and engage customers effectively.</p>
                             </div>
                         </div>
                     </div>
@@ -827,7 +827,7 @@ include('header.php');
                         <button class="nav-link p-relative" id="v-pills-health-tab" data-bs-toggle="pill"
                             data-bs-target="#v-pills-health" type="button" role="tab" aria-controls="v-pills-health "
                             aria-selected="false">
-                            POSM Activities
+                            Kiosks
                         </button>
                         <button class="nav-link p-relative" id="v-pills-life-tab" data-bs-toggle="pill"
                             data-bs-target="#v-pills-life" type="button" role="tab" aria-controls="v-pills-life"
@@ -1001,7 +1001,7 @@ include('header.php');
                         </div>
                     </div>
 
-                    <!-- POSM Activities Tab -->
+                    <!-- Kiosks Tab -->
                     <div class="tab-pane fade" id="v-pills-health" role="tabpanel" aria-labelledby="v-pills-health-tab">
 
                         <!-- Project 4: Nespresso -->

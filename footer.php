@@ -43,7 +43,7 @@
                                     <ul>
                                         <li><a href="event-management">Event Management</a></li>
                                         <li><a href="exhibition-tradeshows">Exhibition & Tradeshows</a></li>
-                                        <li><a href="posm-activities">POSM Activities</a></li>
+                                        <li><a href="posm-activities">Kiosks</a></li>
                                         <li><a href="brand-activations">Brand Activation</a></li>
                                         <li><a href="3D-designs">3D Designs</a></li>
                                         <li><a href="fabrication-and-production">Fabrication</a></li>

@@ -1,7 +1,7 @@
 <?php 
-$pageTitle = "Creative POSM & Retail Branding Solutions - Fath Creative";
-$pageDescription = "Effective Point of Sale Materials (POSM) that enhance in-store visibility and influence customer decisions. Quality production and installation across KSA.";
-$pageKeywords = "POSM Activities Saudi Arabia, Point of Sale Materials, In-store Branding Riyadh, Retail Display Stands";
+$pageTitle = "Custom Kiosk Design & Fabrication Solutions - Fath Creative";
+$pageDescription = "Custom retail, mall, and promotional kiosks designed and fabricated to maximize brand visibility and customer engagement across Saudi Arabia.";
+$pageKeywords = "Kiosks Saudi Arabia, Mall Kiosk Design Riyadh, Retail Kiosk Fabrication, Custom Promotional Kiosks KSA";
 include('header.php'); 
 ?>
 <script type="application/ld+json">
@@ -21,7 +21,7 @@ include('header.php');
   },{
     "@type": "ListItem", 
     "position": 3, 
-    "name": "POSM Activities",
+    "name": "Kiosks",
     "item": "https://www.fathcreative.com/posm-activities"  
   }]
 }
@@ -32,38 +32,38 @@ include('header.php');
   "@type": "FAQPage",
   "mainEntity": [{
     "@type": "Question",
-    "name": "What types of POSM materials do you provide?",
+    "name": "What types of kiosks do you design and build?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We provide display stands, gondolas, retail units, and customized POS materials for various industries."
+      "text": "We design and fabricate mall kiosks, retail display kiosks, interactive digital kiosks, product sampling counters, and customized brand kiosks for various industries."
     }
   },{
     "@type": "Question",
-    "name": "Do you deliver across KSA?",
+    "name": "Do you deliver and install kiosks across KSA?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, we provide complete delivery and installation services across KSA."
+      "text": "Yes, we provide complete delivery, on-site installation, and setup services across Riyadh, Jeddah, Dammam, and all of Saudi Arabia."
     }
   },{
     "@type": "Question",
-    "name": "Can you create custom POSM designs?",
+    "name": "Can you create custom kiosk designs?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, we design customized POSM solutions based on your brand and retail requirements."
+      "text": "Yes, we create bespoke 3D kiosk concepts tailored to your brand guidelines, mall regulations, and retail space requirements."
     }
   },{
     "@type": "Question",
-    "name": "Do you handle installation?",
+    "name": "Do you handle mall approvals and on-site installation?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, our team manages on-site installation and setup for all POSM materials."
+      "text": "Yes, our team manages technical drawings, fabrication, and on-site installation to ensure a smooth setup at every retail or mall location."
     }
   },{
     "@type": "Question",
-    "name": "Do you provide POSM support for events and activations?",
+    "name": "Do you provide kiosks for events, pop-ups, and retail activations?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, we offer complete POSM solutions for exhibitions, retail activations, product launches, roadshows, and promotional campaigns, including design, production, delivery, and setup."
+      "text": "Yes, we offer turnkey kiosk solutions for shopping malls, hypermarkets, exhibitions, product launches, pop-up stores, and promotional campaigns, including design, production, delivery, and setup."
     }
   }]
 }
@@ -80,7 +80,7 @@ include('header.php');
                 <div class="col-lg-12">
                     <div class="td-breadcrumb-title-wrap">
                         <h1 class="td-breadcrumb-title mb-10 wow td-animetion-left" data-wow-duration="1.5s"
-                            data-wow-delay="0.3s">POSM Activities</h1>
+                            data-wow-delay="0.3s">Kiosks</h1>
                         <div class="td-breadcrumb-list wow td-animetion-right" data-wow-duration="1.5s"
                             data-wow-delay="0.3s">
                             <ul>
@@ -88,7 +88,7 @@ include('header.php');
                                 <li><i class="fa-sharp fa-solid fa-angle-right fa-fw"></i></li>
                                 <li class="pages"><a href="services.php">Services</a></li>
                                 <li><i class="fa-sharp fa-solid fa-angle-right fa-fw"></i></li>
-                                <li class="pages">POSM Activities</li>
+                                <li class="pages">Kiosks</li>
                             </ul>
                         </div>
                     </div>
@@ -105,7 +105,8 @@ include('header.php');
                 <div class="col-lg-6">
                     <div class="td-about-2-thumb p-relative mb-30">
                         <img class="thumb wow td-animetion-left" data-wow-duration="1.5s" data-wow-delay="0.2s"
-                            src="assets/img/projects/img9.webp" alt="Posm Activites"
+                            src="assets/img/projects/kiosks.webp" alt="Custom Retail and Mall Kiosk by Fath Creative"
+                            width="905" height="668"
                             style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.2s; animation-name: td-animetion-left;">
                     </div>
                 </div>
@@ -114,14 +115,14 @@ include('header.php');
                         data-wow-delay="0.3s"
                         style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.3s; animation-name: fadeInRight;">
                         <div class="td-about-2-content">
-                            <h2 class="td-section-title mb-10">Enhancing Retail Presence Through Effective POSM Solutions</h2>
+                            <h2 class="td-section-title mb-10">Elevating Retail Presence Through Custom Kiosk Solutions</h2>
 
                             <p class="para">
-                                Our POSM (Point of Sale Materials) services are designed to strengthen your brand visibility across retail environments. We provide high-quality display solutions including stands, gondolas, and customized POS materials that attract customer attention and improve in-store engagement.
+                                Our Kiosks services are designed to strengthen your brand visibility in high-traffic malls, hypermarkets, and retail environments. We craft custom promotional kiosks, modular retail units, and interactive brand counters that attract shoppers and drive meaningful engagement.
                             </p>
 
                             <p class="para">
-                                From design to delivery, we ensure seamless execution of POSM solutions across KSA. Our team focuses on durability, functionality, and visual appeal to create impactful retail displays that support your sales objectives.
+                                From 3D concept design to fabrication and on-site installation, we ensure seamless execution of kiosk projects across KSA. Our team focuses on structural durability, lighting, ergonomics, and visual appeal to create impactful retail kiosks that support your sales objectives.
                             </p>
                         </div>
 
@@ -138,7 +139,7 @@ include('header.php');
                     <div class="td-feature-4-wrap text-center mb-50 wow fadeInUp" data-wow-duration="1.5s"
                         data-wow-delay="0.3s"
                         style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.3s; animation-name: fadeInUp;">
-                        <h2 class="td-section-title text-white mb-15">Our POSM Activities Process</h2>
+                        <h2 class="td-section-title text-white mb-15">Our Kiosks Process</h2>
                     </div>
                 </div>
             </div>
@@ -149,7 +150,7 @@ include('header.php');
                         <span class="td-feature-3-icon d-flex justify-content-center mb-20"><i class="fa fa-search"></i></span>
                         <h3 class="td-feature-3-title mb-15">Requirement Analysis & Planning</h3>
                         <p class="td-feature-3-text">
-                            We understand your retail requirements, brand guidelines, and store formats to plan effective POSM solutions.
+                            We assess your retail space, mall guidelines, brand identity, and customer flow to plan effective kiosk solutions.
                         </p>
                     </div>
                 </div>
@@ -158,9 +159,9 @@ include('header.php');
                     <div class="td-feature-3-wrap mr-60 mb-30">
                         <span class="td-feature-3-icon d-flex justify-content-center mb-20"><i
                                 class="fa fa-pencil"></i></span>
-                        <h3 class="td-feature-3-title mb-15">Design & Development</h3>
+                        <h3 class="td-feature-3-title mb-15">3D Design & Development</h3>
                         <p class="td-feature-3-text">
-                            Our team creates innovative display designs including stands, gondolas, and branding elements tailored to your needs.
+                            Our team creates innovative 3D kiosk designs with custom shelving, integrated screens, lighting, and branding tailored to your needs.
                         </p>
                     </div>
                 </div>
@@ -170,7 +171,7 @@ include('header.php');
                         <span class="td-feature-3-icon d-flex justify-content-center mb-20"><i class="fa fa-industry"></i></span>
                         <h3 class="td-feature-3-title mb-15">Production & Fabrication</h3>
                         <p class="td-feature-3-text">
-                            We ensure high-quality production using durable materials to create long-lasting and visually appealing POSM units.
+                            We ensure precision fabrication using premium wood, acrylic, metal, and LED finishes for durable and eye-catching kiosks.
                         </p>
                     </div>
                 </div>
@@ -181,7 +182,7 @@ include('header.php');
                                 class="fa fa-truck"></i></span>
                         <h3 class="td-feature-3-title mb-15">Delivery & Installation</h3>
                         <p class="td-feature-3-text">
-                            We manage delivery and installation across KSA, ensuring timely execution and proper setup at all retail locations.
+                            We manage logistics and on-site installation across KSA, ensuring timely execution and flawless setup at every location.
                         </p>
                     </div>
                 </div>
@@ -208,7 +209,7 @@ include('header.php');
                                             <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                         </svg>
                                     </span>
-                                    <span>Display Stands and Retail Units</span>
+                                    <span>Custom Mall & Retail Kiosks</span>
                                 </li>
                                 <li>
                                     <span class="mr-15">
@@ -216,7 +217,7 @@ include('header.php');
                                             <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                         </svg>
                                     </span>
-                                    <span>Gondola Design and Setup</span>
+                                    <span>Promotional & Pop-Up Kiosks</span>
                                 </li>
                                 <li>
                                     <span class="mr-15">
@@ -224,7 +225,7 @@ include('header.php');
                                             <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                         </svg>
                                     </span>
-                                    <span>Custom POSM Solutions</span>
+                                    <span>Interactive Digital & LED Kiosks</span>
                                 </li>
                                 <li>
                                     <span class="mr-15">
@@ -232,7 +233,7 @@ include('header.php');
                                             <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                         </svg>
                                     </span>
-                                    <span>In-store Branding Materials</span>
+                                    <span>Illuminated Product Display Units</span>
                                 </li>
                                 <li>
                                     <span class="mr-15">
@@ -240,7 +241,7 @@ include('header.php');
                                             <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                         </svg>
                                     </span>
-                                    <span>Retail Display Fabrication</span>
+                                    <span>Turnkey Carpentry & Metal Fabrication</span>
                                 </li>
                                 <li>
                                     <span class="mr-15">
@@ -292,14 +293,14 @@ include('header.php');
                                         <button class="accordion-button collapsed" type="button"
                                             data-bs-toggle="collapse" data-bs-target="#order__collapse_one"
                                             aria-expanded="false" aria-controls="order__collapse_one">
-                                            What types of POSM materials do you provide?
+                                            What types of kiosks do you design and build?
                                             <span class="accordion-btn"></span>
                                         </button>
                                     </h2>
                                     <div id="order__collapse_one" class="accordion-collapse collapse"
                                         aria-labelledby="order_one" data-bs-parent="#general_faqaccordion" style="">
                                         <div class="accordion-body td-faq-details-para">
-                                            <p>We provide display stands, gondolas, retail units, and customized POS materials for various industries.</p>
+                                            <p>We design and fabricate mall kiosks, retail display kiosks, interactive digital kiosks, product sampling counters, and customized brand kiosks for various industries.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -310,14 +311,14 @@ include('header.php');
                                         <button class="accordion-button collapsed" type="button"
                                             data-bs-toggle="collapse" data-bs-target="#order__collapse_two"
                                             aria-expanded="false" aria-controls="order__collapse_two">
-                                            Do you deliver across KSA?
+                                            Do you deliver and install kiosks across KSA?
                                             <span class="accordion-btn"></span>
                                         </button>
                                     </h2>
                                     <div id="order__collapse_two" class="accordion-collapse collapse"
                                         aria-labelledby="order_two" data-bs-parent="#general_faqaccordion">
                                         <div class="accordion-body td-faq-details-para">
-                                            <p>Yes, we provide complete delivery and installation services across KSA.</p>
+                                            <p>Yes, we provide complete delivery, on-site installation, and setup services across Riyadh, Jeddah, Dammam, and all of Saudi Arabia.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -328,15 +329,14 @@ include('header.php');
                                         <button class="accordion-button collapsed" type="button"
                                             data-bs-toggle="collapse" data-bs-target="#order__collapse_three"
                                             aria-expanded="false" aria-controls="order__collapse_three">
-                                            Can you create custom POSM designs?
+                                            Can you create custom kiosk designs?
                                             <span class="accordion-btn"></span>
                                         </button>
                                     </h2>
                                     <div id="order__collapse_three" class="accordion-collapse collapse"
                                         aria-labelledby="order_three" data-bs-parent="#general_faqaccordion">
                                         <div class="accordion-body td-faq-details-para">
-                                            <p>Yes, we design customized POSM solutions based on your brand and retail requirements.
-                                            </p>
+                                            <p>Yes, we create bespoke 3D kiosk concepts tailored to your brand guidelines, mall regulations, and retail space requirements.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -347,14 +347,14 @@ include('header.php');
                                         <button class="accordion-button collapsed" type="button"
                                             data-bs-toggle="collapse" data-bs-target="#order__collapse_four"
                                             aria-expanded="false" aria-controls="order__collapse_four">
-                                            Do you handle installation?
+                                            Do you handle mall approvals and on-site installation?
                                             <span class="accordion-btn"></span>
                                         </button>
                                     </h2>
                                     <div id="order__collapse_four" class="accordion-collapse collapse"
                                         aria-labelledby="order_four" data-bs-parent="#general_faqaccordion">
                                         <div class="accordion-body td-faq-details-para">
-                                            <p>Yes, our team manages on-site installation and setup for all POSM materials.</p>
+                                            <p>Yes, our team manages technical drawings, fabrication, and on-site installation to ensure a smooth setup at every retail or mall location.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -365,14 +365,14 @@ include('header.php');
                                         <button class="accordion-button collapsed" type="button"
                                             data-bs-toggle="collapse" data-bs-target="#order__collapse_five"
                                             aria-expanded="false" aria-controls="order__collapse_five">
-                                            Do you provide POSM support for events and activations?
+                                            Do you provide kiosks for events, pop-ups, and retail activations?
                                             <span class="accordion-btn"></span>
                                         </button>
                                     </h2>
                                     <div id="order__collapse_five" class="accordion-collapse collapse"
                                         aria-labelledby="order_five" data-bs-parent="#general_faqaccordion">
                                         <div class="accordion-body td-faq-details-para">
-                                            <p>Yes, we offer complete POSM solutions for exhibitions, retail activations, product launches, roadshows, and promotional campaigns, including design, production, delivery, and setup.</p>
+                                            <p>Yes, we offer turnkey kiosk solutions for shopping malls, hypermarkets, exhibitions, product launches, pop-up stores, and promotional campaigns, including design, production, delivery, and setup.</p>
                                         </div>
                                     </div>
                                 </div>
