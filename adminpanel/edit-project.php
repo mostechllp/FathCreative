@@ -165,6 +165,21 @@ $isVideo = !empty($row['blog_video']);
                                                 <?php } ?>
                                                 <input type="file" class="form-control" name="blog_image" accept="image/*">
                                             </div>
+
+                                            <div class="mb-3">
+                                                <label class="form-label">Update Video (Leave blank to keep current video)</label>
+                                                <input type="hidden" name="remove_project_video" id="removeProjectVideoInput" value="0">
+                                                <div id="projectVideoPreviewWrap" class="<?= empty($row['project_video']) ? 'd-none' : '' ?> mb-2">
+                                                    <video id="projectVideoPreview" src="<?= !empty($row['project_video']) ? 'uploads/projects/' . htmlspecialchars($row['project_video']) : '' ?>" controls preload="metadata" style="width:260px; max-width:100%; display:block; margin-bottom:8px;"></video>
+                                                    <button type="button" id="btnDeleteProjectVideo" class="btn btn-danger btn-sm">Delete Video</button>
+                                                </div>
+                                                <div id="projectVideoDeletedNotice" class="d-none mb-2">
+                                                    <span class="text-danger small me-2">Video will be removed when you click Update Project.</span>
+                                                    <button type="button" id="btnUndoProjectVideo" class="btn btn-outline-secondary btn-sm">Undo</button>
+                                                </div>
+                                                <p id="projectVideoStatus" class="small text-success d-none mb-2"></p>
+                                                <input type="file" class="form-control" id="projectVideoFileInput" name="project_video" accept="video/*">
+                                            </div>
     
                                             <button type="submit" class="btn btn-primary">Update Project</button>
                                         </form>
@@ -225,10 +240,83 @@ $isVideo = !empty($row['blog_video']);
         ClassicEditor.create(
             document.querySelector('#editor_details')
         ).catch(error => console.error(error));
+
+        const removeProjectVideoInput = document.getElementById('removeProjectVideoInput');
+        const projectVideoPreviewWrap = document.getElementById('projectVideoPreviewWrap');
+        const projectVideoPreview = document.getElementById('projectVideoPreview');
+        const projectVideoDeletedNotice = document.getElementById('projectVideoDeletedNotice');
+        const projectVideoStatus = document.getElementById('projectVideoStatus');
+        const btnDeleteProjectVideo = document.getElementById('btnDeleteProjectVideo');
+        const btnUndoProjectVideo = document.getElementById('btnUndoProjectVideo');
+        const projectVideoFileInput = document.getElementById('projectVideoFileInput');
+        const originalProjectVideoSrc = projectVideoPreview ? projectVideoPreview.getAttribute('src') : '';
+        let projPreviewUrl = null;
+
+        if (btnDeleteProjectVideo) {
+            btnDeleteProjectVideo.addEventListener('click', function () {
+                if (removeProjectVideoInput) removeProjectVideoInput.value = '1';
+                if (projectVideoPreviewWrap) projectVideoPreviewWrap.classList.add('d-none');
+                if (projectVideoDeletedNotice) projectVideoDeletedNotice.classList.remove('d-none');
+                if (projectVideoFileInput) projectVideoFileInput.value = '';
+                if (projectVideoStatus) projectVideoStatus.classList.add('d-none');
+            });
+        }
+
+        if (btnUndoProjectVideo) {
+            btnUndoProjectVideo.addEventListener('click', function () {
+                if (removeProjectVideoInput) removeProjectVideoInput.value = '0';
+                if (projectVideoDeletedNotice) projectVideoDeletedNotice.classList.add('d-none');
+                if (originalProjectVideoSrc && projectVideoPreviewWrap && projectVideoPreview) {
+                    projectVideoPreview.src = originalProjectVideoSrc;
+                    projectVideoPreview.load();
+                    projectVideoPreviewWrap.classList.remove('d-none');
+                }
+            });
+        }
+
+        if (projectVideoFileInput && projectVideoPreview && projectVideoPreviewWrap) {
+            projectVideoFileInput.addEventListener('change', function () {
+                const file = this.files && this.files[0];
+                if (!file) return;
+
+                if (projPreviewUrl) {
+                    URL.revokeObjectURL(projPreviewUrl);
+                }
+
+                projPreviewUrl = URL.createObjectURL(file);
+                projectVideoPreview.src = projPreviewUrl;
+                projectVideoPreview.load();
+
+                if (removeProjectVideoInput) removeProjectVideoInput.value = '0';
+                if (projectVideoDeletedNotice) projectVideoDeletedNotice.classList.add('d-none');
+                projectVideoPreviewWrap.classList.remove('d-none');
+                if (projectVideoStatus) {
+                    projectVideoStatus.textContent = 'New video selected (click Update Project to save)';
+                    projectVideoStatus.classList.remove('d-none');
+                }
+            });
+        }
     </script>
     <?php } ?>
 
     <!-- solar icons -->
+    <script>
+        document.querySelectorAll('.card-body form').forEach(function (form) {
+            form.addEventListener('submit', function (e) {
+                if (form.dataset.submitting === 'true') {
+                    e.preventDefault();
+                    return;
+                }
+                form.dataset.submitting = 'true';
+                const submitBtn = form.querySelector('button[type="submit"]');
+                if (submitBtn) {
+                    const hasFile = Array.from(form.querySelectorAll('input[type="file"]')).some(input => input.files && input.files.length > 0);
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = hasFile ? 'Uploading...' : 'Updating...';
+                }
+            });
+        });
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.8/dist/iconify-icon.min.js"></script>
 </body>
 
