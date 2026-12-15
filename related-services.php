@@ -2,7 +2,7 @@
 $all_services = [
     ['url' => 'event-management.php', 'img' => 'assets/img/projects/img8.webp', 'title' => 'Event Management', 'desc' => 'End-to-end planning and execution of events that create memorable and engaging brand experiences.'],
     ['url' => 'exhibition-tradeshows.php', 'img' => 'assets/img/projects/img11.webp', 'title' => 'Exhibition & Tradeshows', 'desc' => 'Design and execution of visually compelling exhibition spaces that maximize brand presence.'],
-    ['url' => 'posm-activities.php', 'img' => 'assets/img/projects/img9.webp', 'title' => 'POSM Activities', 'desc' => 'Creative point of sale materials displays designed for maximum in-store brand visibility.'],
+    ['url' => 'posm-activities.php', 'img' => 'assets/img/projects/kiosks.webp', 'title' => 'Kiosks', 'desc' => 'Custom retail, mall, and promotional kiosks designed for maximum brand visibility and engagement.'],
     ['url' => 'brand-activations.php', 'img' => 'assets/img/projects/img10.webp', 'title' => 'Brand Activations', 'desc' => 'Interactive brand activation campaigns connecting brands and customers.'],
     ['url' => '3D-designs.php', 'img' => 'assets/img/projects/img7.webp', 'title' => '3D Designs', 'desc' => 'Innovative 3D exhibition stand conceptual architecture rendering and designs.'],
     ['url' => 'fabrication-and-production.php', 'img' => 'assets/img/projects/img12.webp', 'title' => 'Fabrication & Production', 'desc' => 'High-quality carpentry fabrication and exhibition stand production workshop.'],

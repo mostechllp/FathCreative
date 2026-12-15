@@ -154,19 +154,19 @@ include('header.php');
                                             <div class="td-schedule-4-thumb">
                                                 <a href="posm-activities.php">
                                                     <img class="w-100"
-                                                        src="assets/img/projects/img9.webp" alt="Posm Activites" width="800" height="600" loading="lazy">
+                                                        src="assets/img/projects/kiosks.webp" alt="Kiosks" width="905" height="668" loading="lazy">
                                                 </a>
                                             </div>
                                         </div>
                                         <div class="col-xl-7 mb-30">
                                             <div class="td-schedule-4-content">
-                                                <h2 class="td-schedule-4-title"><a href="posm-activities.php">POSM Activities</a></h2>
+                                                <h2 class="td-schedule-4-title"><a href="posm-activities.php">Kiosks</a></h2>
                                                 <div class="td-schedule-4-destination mb-10">
-                                                    <p  style="text-align:justify;">We create high-quality point-of-sale materials that enhance visibility and drive customer engagement at retail spaces.</p>
+                                                    <p  style="text-align:justify;">We design and fabricate custom retail and mall kiosks that enhance visibility and drive customer engagement.</p>
                                                 </div>
                                                 <a class="td-btn td-btn-3-squre td-left-right text"
-                                                    href="posm-activities.php" aria-label="Read More about POSM Activities">
-                                                    <span class="td-text d-inline-block mr-5">Read More <span class="visually-hidden">about POSM Activities</span></span>
+                                                    href="posm-activities.php" aria-label="Read More about Kiosks">
+                                                    <span class="td-text d-inline-block mr-5">Read More <span class="visually-hidden">about Kiosks</span></span>
                                                     <span class="td-arrow-angle">
                                                         <svg class="td-arrow-svg-top-right" width="13" height="14"
                                                             viewBox="0 0 13 14" fill="none"

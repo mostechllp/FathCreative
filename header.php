@@ -67,7 +67,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
     <meta name="description"
         content="<?php echo isset($pageDescription) ? $pageDescription : "Fath Creative is a forward-thinking agency redefining how brands connect with audiences across the Middle East. We specialize in creative exhibition stands, sticker branding, and event management."; ?>">
     <meta name="keywords"
-        content="<?php echo isset($pageKeywords) ? $pageKeywords : "Sticker Branding Saudi Arabia, Exhibition Stand Company Riyadh, Event Management Jeddah, 3D Design Services, POSM Activities, Brand Activations"; ?>">
+        content="<?php echo isset($pageKeywords) ? $pageKeywords : "Sticker Branding Saudi Arabia, Exhibition Stand Company Riyadh, Event Management Jeddah, 3D Design Services, Kiosks, Brand Activations"; ?>">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <!-- Critical CSS (above-the-fold styles) -->
     <?php if (isset($criticalCSS)): ?>
@@ -362,7 +362,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
                                                     <li><a href="event-management">Event Management</a></li>
                                                     <li><a href="exhibition-tradeshows">Exhibition & Tradeshows</a>
                                                     </li>
-                                                    <li><a href="posm-activities">POSM Activities</a></li>
+                                                    <li><a href="posm-activities">Kiosks</a></li>
                                                     <li><a href="brand-activations">Brand Activations</a></li>
                                                     <li><a href="3D-designs">3D Designs</a></li>
                                                     <li><a href="fabrication-and-production">Fabrication &
