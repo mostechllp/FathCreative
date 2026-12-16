@@ -6,7 +6,7 @@ $pageTitle = "Fath Creative - Exhibition and Branding Company Saudi Arabia";
 $pageDescription = "Scale your brand with Fath Creative, Premier branding & marketing agency Saudi Arabia’s. 300+ projects and 120+ events managed across Riyadh, Jeddah & KSA.";
 
 // [SEO Optimization] Relevant high-intent keywords to improve indexability
-$pageKeywords = "Exhibition Stands Saudi Arabia, Brand Activations, Kiosks, 3D Exhibition Design, Event Management Saudi Arabia, Fath Creative";
+$pageKeywords = "Exhibition Stands Saudi Arabia, Brand Activations, Kiosks, 3D Exhibition Design, Event Production Saudi Arabia, Fath Creative";
 
 // [Core Web Vitals - Performance & LCP] Inline critical CSS for above-the-fold assets to allow instant rendering of the hero section
 $criticalCSS = '
@@ -623,19 +623,19 @@ include('header.php');
                         <div class="td-blog-thumb p-relative fix">
                             <a href="event-management.php">
                                 <!-- [Core Web Vitals - CLS & Performance] Added exact width & height values based on assets dimensions, descriptive alt attribute and lazy loading -->
-                                <img class="w-100" src="assets/img/projects/img8.webp"
-                                    alt="Professional event management and planning services in Riyadh by Fath Creative"
-                                    width="800" height="600" loading="lazy">
+                                <img class="w-100" src="assets/img/projects/event-production.webp"
+                                    alt="Turnkey event production, staging, and AV setup in Saudi Arabia by Fath Creative"
+                                    width="1024" height="720" loading="lazy">
                             </a>
                         </div>
                         <div class="td-blog-content p-3">
                             <!-- [SEO Optimization] Using semantic H3 tags for card titles under the section's H2 -->
                             <h3 class="td-section-subtitle td-section-subtitle-2 td-section-subtitle-3 mb-30"
                                 style="font-size: 1.25rem; text-transform: capitalize;"><a
-                                    href="event-management.php">Event Management</a></h3>
+                                    href="event-management.php">Event Production</a></h3>
                             <div class="td-blog-date">
-                                <p style="font-size:14px; text-align:justify;">End-to-end planning and execution of
-                                    events that create memorable and engaging brand experiences.</p>
+                                <p style="font-size:14px; text-align:justify;">Turnkey staging, trussing, LED walls,
+                                    lighting, and on-site technical execution for high-impact events.</p>
                             </div>
                         </div>
                     </div>
@@ -689,9 +689,9 @@ include('header.php');
                         <div class="td-blog-thumb p-relative fix">
                             <a href="brand-activations.php">
                                 <!-- [Core Web Vitals - CLS & Performance] Provided aspect ratio width/height attributes, custom alt tag and native lazy loading -->
-                                <img class="w-100" src="assets/img/projects/img10.webp"
+                                <img class="w-100" src="assets/img/projects/brand-activations.webp"
                                     alt="Interactive brand activation campaign by Fath Creative connecting brands and customers"
-                                    width="800" height="600" loading="lazy">
+                                    width="837" height="628" loading="lazy">
                             </a>
                         </div>
                         <div class="td-blog-content p-3">

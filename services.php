@@ -79,18 +79,18 @@ include('header.php');
                                         <div class="col-xl-5 mb-30">
                                             <div class="td-schedule-4-thumb">
                                                 <a href="event-management.php"><img class="w-100"
-                                                        src="assets/img/projects/img8.webp" alt="Event Management" width="800" height="600" loading="lazy"></a>
+                                                        src="assets/img/projects/event-production.webp" alt="Event Production" width="1024" height="720" loading="lazy"></a>
                                             </div>
                                         </div>
                                         <div class="col-xl-7 mb-30">
                                             <div class="td-schedule-4-content">
                                                 <h2 class="td-schedule-4-title"><a href="event-management.php">Event
-                                                        Management</a></h2>
+                                                        Production</a></h2>
                                                 <div class="td-schedule-4-destination mb-10">
-                                                    <p  style="text-align:justify;">We plan and execute seamless events, ensuring engaging experiences that connect your brand with the right audience.</p>
+                                                    <p  style="text-align:justify;">We deliver turnkey event production with custom staging, trussing, LED walls, lighting, and AV execution.</p>
                                                 </div>
-                                                <a class="td-btn td-btn-3-squre td-left-right text" href="event-management.php" aria-label="Read More about Event Management">
-                                                    <span class="td-text d-inline-block mr-5">Read More <span class="visually-hidden">about Event Management</span></span>
+                                                <a class="td-btn td-btn-3-squre td-left-right text" href="event-management.php" aria-label="Read More about Event Production">
+                                                    <span class="td-text d-inline-block mr-5">Read More <span class="visually-hidden">about Event Production</span></span>
                                                     <span class="td-arrow-angle">
                                                         <svg class="td-arrow-svg-top-right" width="13" height="14"
                                                             viewBox="0 0 13 14" fill="none"
@@ -192,7 +192,7 @@ include('header.php');
                                             <div class="td-schedule-4-thumb">
                                                 <a href="brand-activations.php">
                                                     <img class="w-100"
-                                                        src="assets/img/projects/img10.webp" alt="BRAND ACTIVATIONS" width="800" height="600" loading="lazy">
+                                                        src="assets/img/projects/brand-activations.webp" alt="BRAND ACTIVATIONS" width="837" height="628" loading="lazy">
                                                 </a>
                                             </div>
                                         </div>
