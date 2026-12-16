@@ -1,7 +1,7 @@
 <?php 
-$pageTitle = "Event Management Services - Fath Creative Saudi Arabia";
-$pageDescription = "Professional event management and planning services in Saudi Arabia. We handle everything from concept to execution for your corporate events.";
-$pageKeywords = "Event Management Saudi Arabia, Corporate Event Planner Riyadh, Professional Event Planning Jeddah";
+$pageTitle = "Event Production Services - Fath Creative Saudi Arabia";
+$pageDescription = "Turnkey event production services in Saudi Arabia. From stage, trussing, and LED screens to lighting, sound, and on-site execution across KSA.";
+$pageKeywords = "Event Production Saudi Arabia, Stage and Lighting Production Riyadh, AV and LED Screen Rental Jeddah, Corporate Event Production KSA";
 include('header.php'); 
 ?>
 <script type="application/ld+json">
@@ -21,7 +21,7 @@ include('header.php');
   },{
     "@type": "ListItem", 
     "position": 3, 
-    "name": "Event Management",
+    "name": "Event Production",
     "item": "https://www.fathcreative.com/event-management"  
   }]
 }
@@ -32,38 +32,38 @@ include('header.php');
   "@type": "FAQPage",
   "mainEntity": [{
     "@type": "Question",
-    "name": "What types of events do you manage?",
+    "name": "What types of event production services do you provide?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We manage a wide range of events including corporate events, product launches, exhibitions, promotional campaigns, and brand activations."
+      "text": "We provide complete event production including stage fabrication, trussing, LED video walls, sound and lighting systems, outdoor event setups, and branded structures."
     }
   },{
     "@type": "Question",
-    "name": "Do you handle both small and large events?",
+    "name": "Do you handle both small and large-scale event productions?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, we manage events of all sizes, from small corporate meetings to large-scale promotional events and exhibitions."
+      "text": "Yes, we produce events of all scales, from corporate conferences and product launches to large outdoor festivals, sporting activations, and public exhibitions."
     }
   },{
     "@type": "Question",
-    "name": "Do you provide event branding and decoration?",
+    "name": "Do you provide custom stage design and event branding?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, we design and install branding materials such as stage backdrops, banners, promotional displays, and event decorations."
+      "text": "Yes, we design, fabricate, and install custom stages, entrance arches, backdrops, perimeter branding, and themed structures tailored to your brand."
     }
   },{
     "@type": "Question",
-    "name": "Can you manage the entire event process?",
+    "name": "Can you manage full technical and on-site production?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, we provide complete event management services including planning, venue coordination, logistics, technical setup, and on-site supervision."
+      "text": "Yes, we handle end-to-end event production including 3D technical layouts, AV and rigging, power, logistics, and on-site technical supervision."
     }
   },{
     "@type": "Question",
-    "name": "Do you provide staff for events?",
+    "name": "Do you provide technical crew and on-site support?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, we can arrange event coordinators, promotional staff, and brand ambassadors depending on your event requirements."
+      "text": "Yes, our experienced production managers, AV engineers, riggers, and on-site crew oversee setup, live show operation, and dismantling across KSA."
     }
   }]
 }
@@ -81,7 +81,7 @@ include('header.php');
                     <div class="col-lg-12">
                         <div class="td-breadcrumb-title-wrap">
                             <h1 class="td-breadcrumb-title mb-10 wow td-animetion-left" data-wow-duration="1.5s"
-                                data-wow-delay="0.3s">Event Management</h1>
+                                data-wow-delay="0.3s">Event Production</h1>
                             <div class="td-breadcrumb-list wow td-animetion-right" data-wow-duration="1.5s"
                                 data-wow-delay="0.3s">
                                 <ul>
@@ -89,7 +89,7 @@ include('header.php');
                                     <li><i class="fa-sharp fa-solid fa-angle-right fa-fw"></i></li>
                                     <li class="pages"><a href="services.php">Services</a></li>
                                     <li><i class="fa-sharp fa-solid fa-angle-right fa-fw"></i></li>
-                                    <li class="pages">Event Management</li>
+                                    <li class="pages">Event Production</li>
                                 </ul>
                             </div>
                         </div>
@@ -106,7 +106,8 @@ include('header.php');
                     <div class="col-lg-6">
                         <div class="td-about-2-thumb p-relative mb-30">
                             <img class="thumb wow td-animetion-left" data-wow-duration="1.5s" data-wow-delay="0.2s"
-                                src="assets/img/projects/img8.webp" alt="Event Management"
+                                src="assets/img/projects/event-production.webp" alt="Turnkey Event Production by Fath Creative in Saudi Arabia"
+                                width="1024" height="720"
                                 style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.2s; animation-name: td-animetion-left;">
                         </div>
                     </div>
@@ -115,18 +116,12 @@ include('header.php');
                             data-wow-delay="0.3s"
                             style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.3s; animation-name: fadeInRight;">
                             <div class="td-about-2-content">
-                                <h2 class="td-section-title mb-10">Creating Memorable Events That Elevate Your Brand
+                                <h2 class="td-section-title mb-10">Delivering High-Impact Event Production Across Saudi Arabia
                                 </h2>
-                                <p class="para"  style="text-align:justify;">Our event management services are designed to create memorable
-                                    experiences that effectively promote your brand and connect with your audience. From
-                                    planning to execution, we handle every aspect of the event with attention to detail
-                                    and professional coordination.
+                                <p class="para"  style="text-align:justify;">Our event production services bring ambitious concepts to life with precision engineering, custom staging, and seamless technical execution. From outdoor arenas and corporate summits to large-scale public activations, we build every structural and audiovisual element in-house.
                                 </p>
                                 <p class="para"  style="text-align:justify;">
-                                    We work closely with our clients to understand their objectives and deliver events
-                                    that create strong engagement and lasting impressions. Whether it is a corporate
-                                    gathering, product launch, or promotional event, our team ensures smooth execution
-                                    and impactful results.</p>
+                                    We handle trussing, LED screens, lighting design, sound systems, branded structures, and on-site logistics across Riyadh, Jeddah, Dammam, and all of KSA—ensuring flawless show delivery and unforgettable audience experiences.</p>
                             </div>
 
                         </div>
@@ -140,7 +135,7 @@ include('header.php');
                 <div class="row justify-content-center">
                     <div class="col-lg-8">
                         <div class="td-feature-4-wrap text-center mb-50 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.3s" style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.3s; animation-name: fadeInUp;">
-                            <h2 class="td-section-title text-white mb-15">Our Event Management Process</h2>
+                            <h2 class="td-section-title text-white mb-15">Our Event Production Process</h2>
                         </div>
                     </div>
                 </div>
@@ -148,29 +143,29 @@ include('header.php');
                     <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.3s" style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.3s; animation-name: fadeInUp;">
                         <div class="td-feature-3-wrap mr-60 mb-30">
                             <span class="td-feature-3-icon d-flex justify-content-center mb-20"><i class="fa fa-calendar"></i></span>
-                            <h3 class="td-feature-3-title mb-15">Event Consultation & Planning</h3>
-                            <p class="td-feature-3-text"  style="text-align:justify;">We begin by understanding your event goals, target audience, and expectations. Our team works closely with you to develop a clear event strategy, timeline, and execution plan that aligns with your brand objectives.</p>
+                            <h3 class="td-feature-3-title mb-15">Site Survey & Technical Planning</h3>
+                            <p class="td-feature-3-text"  style="text-align:justify;">We conduct thorough site surveys, assess venue capacities, power, and rigging requirements, and build a detailed production schedule tailored to your event goals.</p>
                         </div>
                     </div>
                     <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.5s" style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.5s; animation-name: fadeInUp;">
                         <div class="td-feature-3-wrap mr-60 mb-30">
                             <span class="td-feature-3-icon d-flex justify-content-center mb-20"><i class="fa fa-pencil"></i></span>
-                            <h3 class="td-feature-3-title mb-15">Concept Development & Design </h3>
-                            <p class="td-feature-3-text"  style="text-align:justify;">After planning, we create a creative concept for the event. This includes event themes, branding elements, stage design, visual displays, and overall atmosphere to ensure the event reflects your brand identity.</p>
+                            <h3 class="td-feature-3-title mb-15">3D Stage & Production Design</h3>
+                            <p class="td-feature-3-text"  style="text-align:justify;">Our designers create 3D renders, CAD layouts, lighting plots, and branded structural designs—covering stages, arches, seating zones, and LED visuals.</p>
                         </div>
                     </div>
                     <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.7s" style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.7s; animation-name: fadeInUp;">
                         <div class="td-feature-3-wrap mr-60 mb-30">
                             <span class="td-feature-3-icon d-flex justify-content-center mb-20"><i class="fa fa-map-marker"></i></span>
-                            <h3 class="td-feature-3-title mb-15">Venue Coordination & Event Setup</h3>
-                            <p class="td-feature-3-text"  style="text-align:justify;">Our team manages venue selection, vendor coordination, and logistical arrangements. We handle stage setup, lighting, sound systems, branding materials to ensure everything is ready before the event begins.</p>
+                            <h3 class="td-feature-3-title mb-15">Fabrication, Rigging & AV Setup</h3>
+                            <p class="td-feature-3-text"  style="text-align:justify;">We fabricate custom structures in-house and deploy trussing, LED walls, sound, and lighting systems on-site with strict safety and quality checks.</p>
                         </div>
                     </div>
                     <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.9s" style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.9s; animation-name: fadeInUp;">
                         <div class="td-feature-3-wrap mr-60 mb-30">
                             <span class="td-feature-3-icon d-flex justify-content-center mb-20"><i class="fa fa-check-circle"></i></span>
-                            <h3 class="td-feature-3-title mb-15">Event Execution & Post Event Support</h3>
-                            <p class="td-feature-3-text"  style="text-align:justify;">During the event, our team supervises all activities on-site and coordinates with vendors and staff to ensure smooth execution. After the event, we assist with dismantling, reporting, and evaluating the event’s overall success.</p>
+                            <h3 class="td-feature-3-title mb-15">Show Calling & Dismantling</h3>
+                            <p class="td-feature-3-text"  style="text-align:justify;">Our technical crew manages live show operations, AV cueing, and on-site troubleshooting throughout the event, followed by safe and timely strike-down.</p>
                         </div>
                     </div>
                 </div>
@@ -196,7 +191,7 @@ include('header.php');
                                                 <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                             </svg>
                                         </span>
-                                        <span>Corporate Events and Conferences</span>
+                                        <span>Custom Stage & Truss Fabrication</span>
                                     </li>
                                     <li>
                                         <span class="mr-15">
@@ -204,7 +199,7 @@ include('header.php');
                                                 <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                             </svg>
                                         </span>
-                                        <span>Product Launch Events</span>
+                                        <span>LED Video Walls & Audio-Visual Systems</span>
                                     </li>
                                     <li>
                                         <span class="mr-15">
@@ -212,7 +207,7 @@ include('header.php');
                                                 <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                             </svg>
                                         </span>
-                                        <span>Exhibition and Trade Show Management</span>
+                                        <span>Outdoor Arena & Festival Production</span>
                                     </li>
                                     <li>
                                         <span class="mr-15">
@@ -220,7 +215,7 @@ include('header.php');
                                                 <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                             </svg>
                                         </span>
-                                        <span>Stage, Lighting and Sound Setup</span>
+                                        <span>Intelligent Lighting & Sound Engineering</span>
                                     </li>
                                     <li>
                                         <span class="mr-15">
@@ -228,7 +223,7 @@ include('header.php');
                                                 <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                             </svg>
                                         </span>
-                                        <span>Event Branding and Decoration</span>
+                                        <span>Event Branding, Arches & Perimeter Structures</span>
                                     </li>
                                     <li>
                                         <span class="mr-15">
@@ -236,7 +231,7 @@ include('header.php');
                                                 <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                             </svg>
                                         </span>
-                                        <span>Venue Selection and Coordination</span>
+                                        <span>VIP Seating, Turf & Crowd Flow Setup</span>
                                     </li>
                                     <li>
                                         <span class="mr-15">
@@ -244,7 +239,7 @@ include('header.php');
                                                 <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                             </svg>
                                         </span>
-                                        <span>Guest Management and Registration</span>
+                                        <span>Power Distribution, Rigging & Safety Compliance</span>
                                     </li>
                                     <li>
                                         <span class="mr-15">
@@ -252,7 +247,7 @@ include('header.php');
                                                 <path d="M24 11.9943V13.0063C23.9986 15.3784 23.2305 17.6864 21.8103 19.5863C20.39 21.4862 18.3936 22.876 16.1189 23.5486C13.8442 24.2211 11.413 24.1404 9.18791 23.3183C6.96285 22.4963 5.06312 20.977 3.77206 18.9871C2.48099 16.9971 1.86777 14.6432 2.02384 12.2762C2.17992 9.90931 3.09693 7.65625 4.63811 5.85307C6.17929 4.0499 8.26206 2.79322 10.5758 2.27046C12.8895 1.7477 15.3103 1.98687 17.477 2.9523M24 4.2063L13 15.2173L9.7 11.9173" stroke="#5033FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                                             </svg>
                                         </span>
-                                        <span>On-site Event Supervision</span>
+                                        <span>On-site Technical Crew & Show Supervision</span>
                                     </li>
                                 </ul>
                             </div>
@@ -275,65 +270,65 @@ include('header.php');
                                    <div class="accordion-item wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.2s" style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.2s; animation-name: fadeInUp;">
                                    <h2 class="accordion-header" id="order_one">
                                       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#order__collapse_one" aria-expanded="false" aria-controls="order__collapse_one">
-                                        What types of events do you manage?
+                                        What types of event production services do you provide?
                                          <span class="accordion-btn"></span>
                                       </button>
                                    </h2>
                                    <div id="order__collapse_one" class="accordion-collapse collapse" aria-labelledby="order_one" data-bs-parent="#general_faqaccordion" style="">
                                       <div class="accordion-body td-faq-details-para">
-                                         <p  style="text-align:justify;">We manage a wide range of events including corporate events, product launches, exhibitions, promotional campaigns, and brand activations.</p>
+                                         <p  style="text-align:justify;">We provide complete event production including stage fabrication, trussing, LED video walls, sound and lighting systems, outdoor event setups, and branded structures.</p>
                                       </div>
                                    </div>
                                    </div>
                                    <div class="accordion-item wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.3s" style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.3s; animation-name: fadeInUp;">
                                    <h2 class="accordion-header" id="order_two">
                                       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#order__collapse_two" aria-expanded="false" aria-controls="order__collapse_two">
-                                        Do you handle both small and large events?
+                                        Do you handle both small and large-scale event productions?
                                          <span class="accordion-btn"></span>
                                       </button>
                                    </h2>
                                    <div id="order__collapse_two" class="accordion-collapse collapse" aria-labelledby="order_two" data-bs-parent="#general_faqaccordion">
                                       <div class="accordion-body td-faq-details-para">
-                                        <p  style="text-align:justify;">Yes, we manage events of all sizes, from small corporate meetings to large-scale promotional events and exhibitions.</p>
+                                        <p  style="text-align:justify;">Yes, we produce events of all scales, from corporate conferences and product launches to large outdoor festivals, sporting activations, and public exhibitions.</p>
                                       </div>
                                    </div>
                                    </div>
                                    <div class="accordion-item wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.4s" style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.4s; animation-name: fadeInUp;">
                                    <h2 class="accordion-header" id="order_three">
                                       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#order__collapse_three" aria-expanded="false" aria-controls="order__collapse_three">
-                                        Do you provide event branding and decoration?
+                                        Do you provide custom stage design and event branding?
                                          <span class="accordion-btn"></span>
                                       </button>
                                    </h2>
                                    <div id="order__collapse_three" class="accordion-collapse collapse" aria-labelledby="order_three" data-bs-parent="#general_faqaccordion">
                                       <div class="accordion-body td-faq-details-para">
-                                        <p  style="text-align:justify;">Yes, we design and install branding materials such as stage backdrops, banners, promotional displays, and event decorations.</p>
+                                        <p  style="text-align:justify;">Yes, we design, fabricate, and install custom stages, entrance arches, backdrops, perimeter branding, and themed structures tailored to your brand.</p>
                                       </div>
                                    </div>
                                    </div>
                                    <div class="accordion-item wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.5s" style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.5s; animation-name: fadeInUp;">
                                         <h2 class="accordion-header" id="order_four">
                                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#order__collapse_four" aria-expanded="false" aria-controls="order__collapse_four">
-                                                Can you manage the entire event process?
+                                                Can you manage full technical and on-site production?
                                                 <span class="accordion-btn"></span>
                                             </button>
                                         </h2>
                                         <div id="order__collapse_four" class="accordion-collapse collapse" aria-labelledby="order_four" data-bs-parent="#general_faqaccordion">
                                             <div class="accordion-body td-faq-details-para">
-                                                <p  style="text-align:justify;">Yes, we provide complete event management services including planning, venue coordination, logistics, technical setup, and on-site supervision.</p>
+                                                <p  style="text-align:justify;">Yes, we handle end-to-end event production including 3D technical layouts, AV and rigging, power, logistics, and on-site technical supervision.</p>
                                             </div>
                                         </div>
                                     </div>
                                     <div class="accordion-item wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.6s" style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.6s; animation-name: fadeInUp;">
                                          <h2 class="accordion-header" id="order_five">
                                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#order__collapse_five" aria-expanded="false" aria-controls="order__collapse_five">
-                                                Do you provide staff for events?
+                                                Do you provide technical crew and on-site support?
                                                  <span class="accordion-btn"></span>
                                              </button>
                                          </h2>
                                          <div id="order__collapse_five" class="accordion-collapse collapse" aria-labelledby="order_five" data-bs-parent="#general_faqaccordion">
                                              <div class="accordion-body td-faq-details-para">
-                                                 <p  style="text-align:justify;">Yes, we can arrange event coordinators, promotional staff, and brand ambassadors depending on your event requirements.</p>
+                                                 <p  style="text-align:justify;">Yes, our experienced production managers, AV engineers, riggers, and on-site crew oversee setup, live show operation, and dismantling across KSA.</p>
                                              </div>
                                          </div>
                                     </div>

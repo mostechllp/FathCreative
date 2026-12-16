@@ -105,7 +105,8 @@ include('header.php');
                 <div class="col-lg-6">
                     <div class="td-about-2-thumb p-relative mb-30">
                         <img class="thumb wow td-animetion-left" data-wow-duration="1.5s" data-wow-delay="0.2s"
-                            src="assets/img/projects/img10.webp" alt="BRAND ACTIVATIONS"
+                            src="assets/img/projects/brand-activations.webp" alt="Brand Activations by Fath Creative"
+                            width="837" height="628"
                             style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.2s; animation-name: td-animetion-left;">
                     </div>
                 </div>

@@ -41,7 +41,7 @@
                             <div class="col-lg-12">
                                 <div class="td-footer-links">
                                     <ul>
-                                        <li><a href="event-management">Event Management</a></li>
+                                        <li><a href="event-management">Event Production</a></li>
                                         <li><a href="exhibition-tradeshows">Exhibition & Tradeshows</a></li>
                                         <li><a href="posm-activities">Kiosks</a></li>
                                         <li><a href="brand-activations">Brand Activation</a></li>

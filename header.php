@@ -359,7 +359,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
                                             </li>
                                             <li class="menu-item-has-children"><a href="services">Services</a>
                                                 <ul class="sub-menu">
-                                                    <li><a href="event-management">Event Management</a></li>
+                                                    <li><a href="event-management">Event Production</a></li>
                                                     <li><a href="exhibition-tradeshows">Exhibition & Tradeshows</a>
                                                     </li>
                                                     <li><a href="posm-activities">Kiosks</a></li>
