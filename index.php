@@ -510,9 +510,7 @@ include('header.php');
                             <span class="visually-hidden">Leading Exhibition & Branding Company in Riyadh, KSA.
                             Fath Creative is a full-service creative agency specializing in 
                             exhibition stands, brand activations, event management, and 3D design 
-                            across Saudi Arabia and the wider Middle East. With over X years of 
-                            experience, we deliver world-class experiences for brands at major 
-                            tradeshows and events.</span>
+                            across Saudi Arabia and the wider Middle East.</span>
                         </div>
                         <div class="td-about-3-btn d-flex align-items-center">
                             <a class="td-btn td-btn-3-squre mb-15 td-left-right text3 mr-25" href="contact.php">
@@ -989,7 +987,7 @@ include('header.php');
                                             </span>
                                         </div>
                                         <p class="mb-25 para">Designed and executed a dynamic exhibition space for NUEVO
-                                            at LEAP 2024, enhancing brand visibility and visitor engagement.</p>
+                                            at LEAP 2025, enhancing brand visibility and visitor engagement.</p>
                                         <div class="td-schedule-3-btn d-flex align-items-center flex-wrap">
                                             <a class="td-btn td-btn-3-squre td-left-right text3 mr-25"
                                                 href="projects" aria-label="Learn More about NUEVO - Leap 2025">
