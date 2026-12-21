@@ -603,6 +603,20 @@ include('header.php');
     <!-- td-counter-area-end -->
 
     <!-- td-blog-area-start -->
+    <style>
+        .td-blog-area .td-blog-item {
+            display: flex;
+            flex-direction: column;
+            height: calc(100% - 30px);
+        }
+        .td-blog-area .td-blog-thumb img {
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+        }
+        .td-blog-area .td-blog-content {
+            flex: 1;
+        }
+    </style>
     <div class="td-blog-area pt-140 pb-110 bg-position" data-background="assets/img/about/bg.webp">
         <div class="container">
             <div class="row justify-content-center">
