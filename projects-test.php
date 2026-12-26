@@ -1,4 +1,4 @@
-﻿<?php 
+<?php 
 $pageTitle = "Fath Creative Projects - Branding and Exhibition Works";
 $pageDescription = "View our portfolio of successful projects including exhibitions for Basamh, NUEVO at LEAP 2025, Nespresso activations, and more across KSA.";
 $pageKeywords = "Exhibition Portfolio Saudi Arabia, Event Gallery Riyadh, Branding Project Case Studies";
@@ -188,8 +188,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
         content="<?php echo isset($pageDescription) ? $pageDescription : "Fath Creative provides innovative exhibition stands, creative branding, and event management solutions."; ?>">
     <meta property="twitter:image" content="assets/img/logo/fath-logo.webp">
 
-    <link rel="icon" type="image/png" href="assets/img/logo/favicon.webp" media="(prefers-color-scheme: light)">
-    <link rel="icon" type="image/png" href="assets/img/logo/favicon.webp" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo/favicon.svg">
     <link rel="shortcut icon" type="image/png" href="assets/img/logo/favicon.webp">
     <!-- Place favicon.ico in the root directory -->
 

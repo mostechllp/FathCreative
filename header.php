@@ -182,8 +182,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
         content="<?php echo isset($pageDescription) ? $pageDescription : "Fath Creative provides innovative exhibition stands, creative branding, and event management solutions."; ?>">
     <meta property="twitter:image" content="assets/img/logo/fath-logo.webp">
 
-    <link rel="icon" type="image/png" href="assets/img/logo/favicon.webp" media="(prefers-color-scheme: light)">
-    <link rel="icon" type="image/png" href="assets/img/logo/favicon.webp" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo/favicon.svg">
     <link rel="shortcut icon" type="image/png" href="assets/img/logo/favicon.webp">
     <!-- Place favicon.ico in the root directory -->
 
@@ -357,19 +356,134 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
                                             <li><a href="about">About Us</a>
 
                                             </li>
-                                            <li class="menu-item-has-children"><a href="services">Services</a>
-                                                <ul class="sub-menu">
-                                                    <li><a href="event-management">Event Production</a></li>
-                                                    <li><a href="exhibition-tradeshows">Exhibition & Tradeshows</a>
+                                            <li class="menu-item-has-children td-has-mega-menu"><a href="services">Services</a>
+                                                <ul class="sub-menu td-mega-menu">
+                                                    <li class="td-mega-grid">
+                                                        <div class="td-mega-col">
+                                                            <a href="event-management" class="td-mega-cat">
+                                                                <span class="td-mega-cat-title">Event Production</span>
+                                                            </a>
+                                                            <ul class="td-mega-list">
+                                                                <li><a href="event-management">Custom Stage &amp; Truss Fabrication</a></li>
+                                                                <li><a href="event-management">LED Video Walls &amp; Audio-Visual Systems</a></li>
+                                                                <li><a href="event-management">Outdoor Arena &amp; Festival Production</a></li>
+                                                                <li><a href="event-management">Intelligent Lighting &amp; Sound Engineering</a></li>
+                                                                <li><a href="event-management">Event Branding, Arches &amp; Perimeter Structures</a></li>
+                                                                <li><a href="event-management">VIP Seating, Turf &amp; Crowd Flow Setup</a></li>
+                                                                <li><a href="event-management">Power Distribution, Rigging &amp; Safety Compliance</a></li>
+                                                                <li><a href="event-management">On-site Technical Crew &amp; Show Supervision</a></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="td-mega-col">
+                                                            <a href="exhibition-tradeshows" class="td-mega-cat">
+                                                                <span class="td-mega-cat-title">Exhibition &amp; Tradeshows</span>
+                                                            </a>
+                                                            <ul class="td-mega-list">
+                                                                <li><a href="exhibition-tradeshows">Custom Exhibition Booth Design</a></li>
+                                                                <li><a href="exhibition-tradeshows">Tradeshow Stall Fabrication</a></li>
+                                                                <li><a href="exhibition-tradeshows">3D Booth Design &amp; Visualization</a></li>
+                                                                <li><a href="exhibition-tradeshows">Lighting, AV and Display Setup</a></li>
+                                                                <li><a href="exhibition-tradeshows">Exhibition Branding Solutions</a></li>
+                                                                <li><a href="exhibition-tradeshows">Venue Coordination and Logistics</a></li>
+                                                                <li><a href="exhibition-tradeshows">Visitor Engagement Activities</a></li>
+                                                                <li><a href="exhibition-tradeshows">On-site Management and Support</a></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="td-mega-col">
+                                                            <a href="posm-activities" class="td-mega-cat">
+                                                                <span class="td-mega-cat-title">Kiosks</span>
+                                                            </a>
+                                                            <ul class="td-mega-list">
+                                                                <li><a href="posm-activities">Custom Mall &amp; Retail Kiosks</a></li>
+                                                                <li><a href="posm-activities">Promotional &amp; Pop-Up Kiosks</a></li>
+                                                                <li><a href="posm-activities">Interactive Digital &amp; LED Kiosks</a></li>
+                                                                <li><a href="posm-activities">Illuminated Product Display Units</a></li>
+                                                                <li><a href="posm-activities">Turnkey Carpentry &amp; Metal Fabrication</a></li>
+                                                                <li><a href="posm-activities">Logistics and Delivery Across KSA</a></li>
+                                                                <li><a href="posm-activities">Installation and Setup Services</a></li>
+                                                                <li><a href="posm-activities">Maintenance and Support</a></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="td-mega-col">
+                                                            <a href="brand-activations" class="td-mega-cat">
+                                                                <span class="td-mega-cat-title">Brand Activations</span>
+                                                            </a>
+                                                            <ul class="td-mega-list">
+                                                                <li><a href="brand-activations">In-store Brand Activations</a></li>
+                                                                <li><a href="brand-activations">Mall and Outdoor Promotions</a></li>
+                                                                <li><a href="brand-activations">Product Sampling Campaigns</a></li>
+                                                                <li><a href="brand-activations">Roadshows and Promotional Events</a></li>
+                                                                <li><a href="brand-activations">Interactive Brand Experiences</a></li>
+                                                                <li><a href="brand-activations">Staffing and Brand Promoters</a></li>
+                                                                <li><a href="brand-activations">Activation Setup and Branding</a></li>
+                                                                <li><a href="brand-activations">Campaign Monitoring and Reporting</a></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="td-mega-col">
+                                                            <a href="3D-designs" class="td-mega-cat">
+                                                                <span class="td-mega-cat-title">3D Designs</span>
+                                                            </a>
+                                                            <ul class="td-mega-list">
+                                                                <li><a href="3D-designs">Exhibition Stall 3D Designs</a></li>
+                                                                <li><a href="3D-designs">Event Stage and Setup Designs</a></li>
+                                                                <li><a href="3D-designs">Retail and POSM Design Concepts</a></li>
+                                                                <li><a href="3D-designs">3D Visualization and Rendering</a></li>
+                                                                <li><a href="3D-designs">Custom Design Solutions</a></li>
+                                                                <li><a href="3D-designs">Concept Layout Planning</a></li>
+                                                                <li><a href="3D-designs">Product Display Designs</a></li>
+                                                                <li><a href="3D-designs">High-Quality Render Outputs</a></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="td-mega-col">
+                                                            <a href="fabrication-and-production" class="td-mega-cat">
+                                                                <span class="td-mega-cat-title">Fabrication &amp; Production</span>
+                                                            </a>
+                                                            <ul class="td-mega-list">
+                                                                <li><a href="fabrication-and-production">Fabrication and Production</a></li>
+                                                                <li><a href="fabrication-and-production">Booth Design and Signage</a></li>
+                                                                <li><a href="fabrication-and-production">Vehicle Branding</a></li>
+                                                                <li><a href="fabrication-and-production">Custom Display Fabrication</a></li>
+                                                                <li><a href="fabrication-and-production">High-Quality Production Services</a></li>
+                                                                <li><a href="fabrication-and-production">Creative Signage Solutions</a></li>
+                                                                <li><a href="fabrication-and-production">Indoor and Outdoor Branding</a></li>
+                                                                <li><a href="fabrication-and-production">End-to-End Project Execution</a></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="td-mega-col">
+                                                            <a href="technology-solutions" class="td-mega-cat">
+                                                                <span class="td-mega-cat-title">Technology Solutions</span>
+                                                            </a>
+                                                            <ul class="td-mega-list">
+                                                                <li><a href="technology-solutions">Website &amp; Ecommerce</a></li>
+                                                                <li><a href="technology-solutions">Mobile Apps</a></li>
+                                                                <li><a href="technology-solutions">AI Chatbots &amp; ERP</a></li>
+                                                                <li><a href="technology-solutions">Software Development</a></li>
+                                                                <li><a href="technology-solutions">Web Solutions</a></li>
+                                                                <li><a href="technology-solutions">Mobile App Development</a></li>
+                                                                <li><a href="technology-solutions">Automation Tools</a></li>
+                                                                <li><a href="technology-solutions">IT Support Services</a></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="td-mega-col">
+                                                            <a href="digital-marketing-solutions" class="td-mega-cat">
+                                                                <span class="td-mega-cat-title">Digital Marketing Solutions</span>
+                                                            </a>
+                                                            <ul class="td-mega-list">
+                                                                <li><a href="digital-marketing-solutions">Social Media Campaigns</a></li>
+                                                                <li><a href="digital-marketing-solutions">Influencer Partnership</a></li>
+                                                                <li><a href="digital-marketing-solutions">SEO and Content Marketing</a></li>
+                                                                <li><a href="digital-marketing-solutions">Social Media Management</a></li>
+                                                                <li><a href="digital-marketing-solutions">Paid Advertising (Google &amp; Meta Ads)</a></li>
+                                                                <li><a href="digital-marketing-solutions">Email Marketing Campaigns</a></li>
+                                                                <li><a href="digital-marketing-solutions">Brand Strategy and Planning</a></li>
+                                                                <li><a href="digital-marketing-solutions">Performance Tracking and Analytics</a></li>
+                                                            </ul>
+                                                        </div>
                                                     </li>
-                                                    <li><a href="posm-activities">Kiosks</a></li>
-                                                    <li><a href="brand-activations">Brand Activations</a></li>
-                                                    <li><a href="3D-designs">3D Designs</a></li>
-                                                    <li><a href="fabrication-and-production">Fabrication &
-                                                            Production</a></li>
-                                                    <li><a href="technology-solutions">Technology Solutions</a></li>
-                                                    <li><a href="digital-marketing-solutions">Digital Marketing
-                                                            Solutions</a></li>
+                                                    <li class="td-mega-footer">
+                                                        <span>64 services &middot; Not sure what you need? Our team will recommend the right solution.</span>
+                                                        <a href="services" class="td-mega-all-link">All services <i class="fa-regular fa-arrow-right"></i></a>
+                                                    </li>
                                                 </ul>
                                             </li>
                                             <li><a href="projects">Projects</a>
@@ -393,8 +507,8 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
                                     </button>
                                 </div> -->
                                 <div class="td-header-menu-bar lh-1 p-relative ml-20">
-                                    <a class="td-btn td-left-right d-none d-xl-block" href="contact">
-                                        <span class="mr10 td-text d-inline-block mr-5">Get In Touch</span>
+                                    <a class="td-btn td-left-right d-none d-xl-block js-open-quote-modal" href="#quote-enquiry" role="button">
+                                        <span class="mr10 td-text d-inline-block mr-5">Get a Free Quote</span>
                                         <span class="td-arrow-angle">
                                             <svg class="td-arrow-svg-top-right" width="13" height="14"
                                                 viewBox="0 0 13 14" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -434,8 +548,8 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
                     <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
                 </div>
                 <div class="mt-30 ml-25 mr-25">
-                    <a class="td-btn td-left-right w-100 text-center" href="contact">
-                        <span class="mr10 td-text d-inline-block mr-5">Company Profile</span>
+                    <a class="td-btn td-left-right w-100 text-center js-open-quote-modal" href="#quote-enquiry" role="button">
+                        <span class="mr10 td-text d-inline-block mr-5">Get a Free Quote</span>
                         <span class="td-arrow-angle">
                             <svg class="td-arrow-svg-top-right" width="13" height="14" viewBox="0 0 13 14" fill="none"
                                 xmlns="http://www.w3.org/2000/svg">
@@ -514,3 +628,170 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
 
     </header>
     <!-- header-area-end -->
+
+    <!-- Get a Free Quote Modal -->
+    <div id="fathQuoteModal" class="fath-quote-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="fathQuoteTitle">
+        <div class="fath-quote-card">
+            <div class="fath-quote-header">
+                <button type="button" class="fath-quote-close" id="fathQuoteCloseBtn" aria-label="Close modal">
+                    <i class="fa-regular fa-xmark"></i>
+                </button>
+                <div class="fath-quote-eyebrow">
+                    <i class="fa-regular fa-sparkles"></i>
+                    <span>FREE CONSULTATION &amp; QUOTATION</span>
+                </div>
+                <h3 class="fath-quote-title" id="fathQuoteTitle">Business Enquiry</h3>
+                <p class="fath-quote-subtitle">Tell us about your project &mdash; our team will get back to you shortly.</p>
+            </div>
+            <form id="fathQuoteForm" class="fath-quote-body">
+                <div class="fath-quote-grid">
+                    <div class="fath-quote-field">
+                        <label for="fq-name">Full name <span class="req">*</span></label>
+                        <input type="text" id="fq-name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="fath-quote-field">
+                        <label for="fq-phone">Mobile number <span class="req">*</span></label>
+                        <input type="tel" id="fq-phone" name="phone" placeholder="+966 5X XXX XXXX" required>
+                    </div>
+                    <div class="fath-quote-field">
+                        <label for="fq-email">Email <span class="req">*</span></label>
+                        <input type="email" id="fq-email" name="email" placeholder="you@company.com" required>
+                    </div>
+                    <div class="fath-quote-field">
+                        <label for="fq-company">Company</label>
+                        <input type="text" id="fq-company" name="company" placeholder="Company name">
+                    </div>
+                    <div class="fath-quote-field">
+                        <label for="fq-service">Service required</label>
+                        <select id="fq-service" name="service">
+                            <option value="">Select a service</option>
+                            <option value="Event Production">Event Production</option>
+                            <option value="Exhibition &amp; Tradeshows">Exhibition &amp; Tradeshows</option>
+                            <option value="Kiosks">Kiosks</option>
+                            <option value="Brand Activations">Brand Activations</option>
+                            <option value="3D Designs">3D Designs</option>
+                            <option value="Fabrication &amp; Production">Fabrication &amp; Production</option>
+                            <option value="Technology Solutions">Technology Solutions</option>
+                            <option value="Digital Marketing Solutions">Digital Marketing Solutions</option>
+                        </select>
+                    </div>
+                    <div class="fath-quote-field">
+                        <label for="fq-city">City</label>
+                        <select id="fq-city" name="city">
+                            <option value="">Select city</option>
+                            <option value="Jeddah">Jeddah</option>
+                            <option value="Riyadh">Riyadh</option>
+                            <option value="Dammam">Dammam</option>
+                            <option value="Khobar">Khobar</option>
+                            <option value="Makkah">Makkah</option>
+                            <option value="Madinah">Madinah</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="fath-quote-field mt-15">
+                    <label for="fq-details">Project details</label>
+                    <textarea id="fq-details" name="details" rows="3" placeholder="Event / project name, size, date, location and anything else we should know"></textarea>
+                </div>
+                <label class="fath-quote-consent">
+                    <input type="checkbox" id="fq-consent" required>
+                    <span>I agree to be contacted about my enquiry and accept the <a href="contact">privacy policy</a>.</span>
+                </label>
+                <div id="fathQuoteStatus" class="fath-quote-status" aria-live="polite"></div>
+                <button type="submit" class="fath-quote-submit" id="fathQuoteSubmitBtn">
+                    <span>Send Enquiry</span>
+                    <i class="fa-regular fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+    (function () {
+        var overlay = document.getElementById('fathQuoteModal');
+        var closeBtn = document.getElementById('fathQuoteCloseBtn');
+        var form = document.getElementById('fathQuoteForm');
+        var statusEl = document.getElementById('fathQuoteStatus');
+        var submitBtn = document.getElementById('fathQuoteSubmitBtn');
+        if (!overlay || !form) return;
+
+        function openQuoteModal(e) {
+            if (e) e.preventDefault();
+            document.body.classList.remove('mobile-menu-visible');
+            overlay.classList.add('active');
+            overlay.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+            var firstInput = document.getElementById('fq-name');
+            if (firstInput) setTimeout(function () { firstInput.focus(); }, 150);
+        }
+
+        function closeQuoteModal() {
+            overlay.classList.remove('active');
+            overlay.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        document.querySelectorAll('.js-open-quote-modal').forEach(function (btn) {
+            btn.addEventListener('click', openQuoteModal);
+        });
+
+        if (closeBtn) closeBtn.addEventListener('click', closeQuoteModal);
+        overlay.addEventListener('click', function (e) {
+            if (e.target === overlay) closeQuoteModal();
+        });
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && overlay.classList.contains('active')) closeQuoteModal();
+        });
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            statusEl.className = 'fath-quote-status';
+            statusEl.textContent = '';
+
+            var name = document.getElementById('fq-name').value.trim();
+            var phone = document.getElementById('fq-phone').value.trim();
+            var email = document.getElementById('fq-email').value.trim();
+            var company = document.getElementById('fq-company').value.trim();
+            var service = document.getElementById('fq-service').value;
+            var city = document.getElementById('fq-city').value;
+            var details = document.getElementById('fq-details').value.trim();
+
+            var messageParts = [];
+            if (company) messageParts.push('Company: ' + company);
+            if (service) messageParts.push('Service Required: ' + service);
+            if (city) messageParts.push('City: ' + city);
+            if (details) messageParts.push('Project Details: ' + details);
+
+            var fd = new FormData();
+            fd.append('name', name);
+            fd.append('phone', phone);
+            fd.append('email', email);
+            fd.append('message', messageParts.join('\n') || 'Quote enquiry');
+            fd.append('source', 'Get a Free Quote Popup');
+
+            submitBtn.disabled = true;
+            submitBtn.querySelector('span').textContent = 'Sending...';
+
+            fetch('send-mail.php', { method: 'POST', body: fd })
+                .then(function (res) { return res.json(); })
+                .then(function (data) {
+                    if (data.status === 'success') {
+                        statusEl.className = 'fath-quote-status is-success';
+                        statusEl.textContent = 'Thank you! Your enquiry has been sent. Our team will contact you shortly.';
+                        form.reset();
+                    } else {
+                        statusEl.className = 'fath-quote-status is-error';
+                        statusEl.textContent = data.message || 'Unable to send enquiry. Please try again.';
+                    }
+                })
+                .catch(function () {
+                    statusEl.className = 'fath-quote-status is-error';
+                    statusEl.textContent = 'Network error. Please try again or contact us directly.';
+                })
+                .finally(function () {
+                    submitBtn.disabled = false;
+                    submitBtn.querySelector('span').textContent = 'Send Enquiry';
+                });
+        });
+    })();
+    </script>

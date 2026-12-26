@@ -1,53 +1,67 @@
 <?php
-// Local router script for PHP built-in server (php -S localhost:8000 router.php)
-// Emulates Apache .htaccess rewrite rules locally
-
-$uri = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
-
-// 1. Serve existing static files (CSS, JS, images, fonts) directly
-$filePath = __DIR__ . $uri;
-if ($uri !== '/' && file_exists($filePath) && !is_dir($filePath)) {
-    return false; // Let PHP built-in server serve the static file directly
+/**
+ * Local development router for PHP's built-in server (`php -S`).
+ * Safely returns 404 if accidentally accessed on Apache/production.
+ */
+if (php_sapi_name() !== 'cli-server') {
+    http_response_code(404);
+    exit;
 }
 
-// 2. Blog routes: /blogs/{slug} -> exhibition-stand-design-process.php or blogs/{slug}.php
-if (preg_match('#^/blogs/([^/]+)/?$#', $uri, $matches)) {
-    $slug = $matches[1];
-    if (file_exists(__DIR__ . '/' . $slug . '.php')) {
-        include __DIR__ . '/' . $slug . '.php';
-        exit();
+$path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+$path = rawurldecode($path);
+$file = __DIR__ . $path;
+
+// Serve existing static files (CSS, JS, images, etc.) directly
+if ($path !== '/' && file_exists($file) && !is_dir($file)) {
+    return false;
+}
+
+// Serve directory index.php (e.g., /adminpanel or /adminpanel/)
+if (is_dir($file)) {
+    $index = rtrim($file, '/\\') . '/index.php';
+    if (file_exists($index)) {
+        require $index;
+        return true;
     }
-    if (file_exists(__DIR__ . '/blogs/' . $slug . '.php')) {
-        include __DIR__ . '/blogs/' . $slug . '.php';
-        exit();
+}
+
+$trimmed = trim($path, '/');
+
+// Root homepage
+if ($trimmed === '') {
+    require __DIR__ . '/index.php';
+    return true;
+}
+
+// Dynamic project URL: /projects/<slug>
+if (preg_match('#^projects/([^/]+)$#', $trimmed, $m)) {
+    $_GET['slug'] = $m[1];
+    require __DIR__ . '/project-details.php';
+    return true;
+}
+
+// Blog URLs: /blogs/<slug> -> <slug>.php or blogs/<slug>.php
+if (preg_match('#^blogs/([^/]+)$#', $trimmed, $m)) {
+    if (file_exists(__DIR__ . '/' . $m[1] . '.php')) {
+        require __DIR__ . '/' . $m[1] . '.php';
+        return true;
+    }
+    if (file_exists(__DIR__ . '/blogs/' . $m[1] . '.php')) {
+        require __DIR__ . '/blogs/' . $m[1] . '.php';
+        return true;
     }
 }
 
-// 3. Blog listing: /blogs or /blogs/ -> blogs.php
-if ($uri === '/blogs' || $uri === '/blogs/') {
-    include __DIR__ . '/blogs.php';
-    exit();
+// Extensionless PHP files (e.g., /services, /event-management, /about)
+if (file_exists(__DIR__ . '/' . $trimmed . '.php')) {
+    require __DIR__ . '/' . $trimmed . '.php';
+    return true;
 }
 
-// 4. Project dynamic routes: /projects/{slug} -> project-details.php?slug={slug}
-if (preg_match('#^/projects/([^/]+)/?$#', $uri, $matches)) {
-    $_GET['slug'] = $matches[1];
-    include __DIR__ . '/project-details.php';
-    exit();
+// Fallback to 404 page
+http_response_code(404);
+if (file_exists(__DIR__ . '/404.php')) {
+    require __DIR__ . '/404.php';
 }
-
-// 5. Clean extensionless pages: /about -> about.php, /projects -> projects.php, etc.
-$clean = trim($uri, '/');
-if (!empty($clean) && file_exists(__DIR__ . '/' . $clean . '.php')) {
-    include __DIR__ . '/' . $clean . '.php';
-    exit();
-}
-
-// 6. Root directory -> index.php
-if ($uri === '/' || $uri === '') {
-    include __DIR__ . '/index.php';
-    exit();
-}
-
-// 7. Fallback: let PHP serve or 404
-return false;
+return true;

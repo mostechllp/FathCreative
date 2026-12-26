@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="fcGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6E2CF4"/>
+      <stop offset="100%" stop-color="#C07CFF"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer F-arc -->
+  <path d="M50 7C31.2 7 16 22.2 16 41h9.5C25.5 27.5 36.5 16.5 50 16.5V7z" fill="url(#fcGrad)"/>
+  <!-- Bottom-left F stem -->
+  <rect x="16" y="45" width="9.5" height="12" fill="url(#fcGrad)"/>
+  <!-- Middle F crossbar -->
+  <rect x="25.5" y="36" width="9.5" height="9" fill="url(#fcGrad)"/>
+  <!-- Inner C-arc -->
+  <path d="M50 21.5A19.5 19.5 0 1 0 50 60.5V51a10 10 0 1 1 0-20V21.5z" fill="url(#fcGrad)"/>
+</svg>

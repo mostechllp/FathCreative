@@ -438,31 +438,95 @@ $videoResult = mysqli_query($conn, $videoSql);
                 });
             </script>
 
-            <div class="row justify-content-center">
+            <?php
+            $projectsList = [];
+            if ($result && mysqli_num_rows($result) > 0) {
+                while ($row = mysqli_fetch_assoc($result)) {
+                    $projectsList[] = $row;
+                }
+            }
 
-                <?php while ($row = mysqli_fetch_assoc($result)) { ?>
+            $categoryMap = [
+                'exhibition-stands' => ['label' => 'Exhibition Stands', 'pattern' => '/\b(exhibition|stand|booth|pavilion|stall|leap|cityscape)\b/i'],
+                'events'            => ['label' => 'Events', 'pattern' => '/\b(event|events|gala|launch|conference|stage|festival)\b/i'],
+                'signage'           => ['label' => 'Signage', 'pattern' => '/\b(signage|sign|signs|illuminated|led|fascia)\b/i'],
+                'branding'          => ['label' => 'Branding', 'pattern' => '/\b(branding|brand|sticker|vinyl|corporate)\b/i'],
+                'podiums-displays'  => ['label' => 'Podiums & Displays', 'pattern' => '/\b(podium|podiums|display|displays|kiosk|kiosks|posm|counter|shelving)\b/i'],
+                'vehicle-branding'  => ['label' => 'Vehicle Branding', 'pattern' => '/\b(vehicle|fleet|car|truck|van|isuzu|wrap)\b/i'],
+                'mall-activations'  => ['label' => 'Mall Activations', 'pattern' => '/\b(mall|activation|activations|pop-up|nespresso|sampling)\b/i'],
+                '3d-models'         => ['label' => '3D Models', 'pattern' => '/\b(3d|model|models|render|visualization|styrofoam)\b/i'],
+            ];
+            ?>
 
-                    <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-duration=".9s" data-wow-delay=".3s">
-                        <div class="td-blog-item td-blog-5-item mb-30">
-                            <a href="projects/<?php echo $row['slug']; ?>">
-                                <div class="td-blog-thumb p-relative fix">
-                                    <img class="w-100" src="adminpanel/uploads/projects/<?php echo $row['blog_image']; ?>" alt="<?php echo htmlspecialchars($row['blog_title']); ?>" style="height:400px;">
-    
-                                    <div class="td-blog-content">
-    
-                                        <h3 class="td-blog-title mb-15">
-                                                <?php echo $row['blog_title']; ?>
-                                        </h3>
-    
-                                    </div>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-
+            <!-- Category Filter Pills -->
+            <div class="fath-pro-filters mb-35" id="fathProFilters">
+                <button type="button" class="fath-pro-filter-btn is-active" data-filter="all">All Projects</button>
+                <?php foreach ($categoryMap as $slug => $catInfo) { ?>
+                    <button type="button" class="fath-pro-filter-btn" data-filter="<?php echo $slug; ?>">
+                        <?php echo htmlspecialchars($catInfo['label']); ?>
+                    </button>
                 <?php } ?>
-
             </div>
+
+            <!-- 4-Column Project Grid -->
+            <div class="row g-4 fath-pro-grid" id="fathProGrid">
+                <?php foreach ($projectsList as $row) {
+                    $loc = trim((string)($row['blog_location'] ?? ''));
+                    $haystack = ($row['blog_title'] ?? '') . ' ' . ($row['blog_description'] ?? '') . ' ' . ($row['slug'] ?? '');
+                    $matchedCats = [];
+                    foreach ($categoryMap as $slug => $catInfo) {
+                        if (preg_match($catInfo['pattern'], $haystack)) {
+                            $matchedCats[] = $slug;
+                        }
+                    }
+                    ?>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-12 fath-pro-item" data-categories="<?php echo htmlspecialchars(implode(' ', $matchedCats)); ?>">
+                        <a href="projects/<?php echo htmlspecialchars($row['slug']); ?>" class="fath-pro-card">
+                            <img src="adminpanel/uploads/projects/<?php echo htmlspecialchars($row['blog_image']); ?>"
+                                alt="<?php echo htmlspecialchars($row['blog_title']); ?>"
+                                class="fath-pro-card-img"
+                                loading="lazy">
+                            <div class="fath-pro-card-overlay">
+                                <h3 class="fath-pro-card-title"><?php echo htmlspecialchars($row['blog_title']); ?></h3>
+                                <?php if ($loc !== '') { ?>
+                                    <span class="fath-pro-card-loc">
+                                        <i class="fa-regular fa-location-dot"></i>
+                                        <?php echo htmlspecialchars($loc); ?>
+                                    </span>
+                                <?php } ?>
+                            </div>
+                        </a>
+                    </div>
+                <?php } ?>
+            </div>
+
+            <script>
+                document.addEventListener('DOMContentLoaded', function () {
+                    var filterWrap = document.getElementById('fathProFilters');
+                    var items = document.querySelectorAll('.fath-pro-item');
+                    if (!filterWrap || !items.length) return;
+
+                    filterWrap.addEventListener('click', function (e) {
+                        var btn = e.target.closest('.fath-pro-filter-btn');
+                        if (!btn) return;
+
+                        filterWrap.querySelectorAll('.fath-pro-filter-btn').forEach(function (b) {
+                            b.classList.remove('is-active');
+                        });
+                        btn.classList.add('is-active');
+
+                        var filter = btn.getAttribute('data-filter');
+                        items.forEach(function (item) {
+                            var cats = (item.getAttribute('data-categories') || '').split(/\s+/);
+                            if (filter === 'all' || cats.indexOf(filter) !== -1) {
+                                item.style.display = '';
+                            } else {
+                                item.style.display = 'none';
+                            }
+                        });
+                    });
+                });
+            </script>
         </div>
     </div>
 

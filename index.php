@@ -408,36 +408,31 @@ include('header.php');
     <!-- hero-area-end -->
 
     <!-- td-countdown-area-start -->
-    <div class="td-countdown-area bg-position"
-        style="background: linear-gradient(135deg, #7935f9 0%, #9b5ffb 50%, #c488f9 100%);">
+    <div class="td-countdown-area bg-position fath-tagline-banner">
         <div class="container">
-            <div class="td-countdown-3-wrap p-relative z-index-1">
-
-                <div class="row align-items-center">
-                    <div class="col-xl-4 col-lg-4">
-                        <div class="td-countdown-2-title mb-30">
-                            <!-- [SEO Hierarchy] Set properly as h2 to follow heading structure -->
-                            <h2 class="title text-white">Our Grand Exhibitions</h2>
-                        </div>
-                    </div>
-                    <div class="col-xl-8 col-lg-8">
-                        <div class="td-countdown-2-location-wrap mb-30">
-                            <div class="td-countdown-2-location ml-50">
-                                <span class="td-hero-3-subtitle text mb-10 d-inline-block">LEAP and Cityscape Global are
-                                    among the world’s largest and most influential exhibitions, bringing together
-                                    innovation, industry leaders, and global audiences.
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="td-countdown-3-wrap p-relative z-index-1 text-center">
+                <h2 class="fath-tagline-heading">
+                    <span>CREATE</span>
+                    <span>PRODUCE</span>
+                    <span class="fath-tagline-accent">IMPRESS</span>
+                </h2>
+                <div class="fath-tagline-divider"></div>
+                <p class="fath-tagline-sub">
+                    <span>BRANDING</span>
+                    <span class="sep">|</span>
+                    <span>EXHIBITIONS</span>
+                    <span class="sep">|</span>
+                    <span>EVENTS</span>
+                    <span class="sep">|</span>
+                    <span>POSM</span>
+                </p>
             </div>
         </div>
     </div>
     <!-- td-countdown-area-end -->
 
     <!-- td-feature-area-start -->
-    <div class="td-feature-area bg-position pt-120 pb-80"
+    <div class="td-feature-area bg-position pt-50 pb-80"
         style="background: linear-gradient(135deg, #7935f9 0%, #9b5ffb 50%, #c488f9 100%);">
         <div class="container">
             <div class="row">
@@ -756,8 +751,7 @@ include('header.php');
                                 style="font-size: 1.25rem; text-transform: capitalize;"><a
                                     href="fabrication-and-production.php">Fabrication & Production</a></h3>
                             <div class="td-blog-date">
-                                <p style="font-size:14px; text-align:justify;">High-quality fabrication and production
-                                    solutions that bring creative concepts to life with precision.</p>
+                                <p style="font-size:14px; text-align:justify;">High-quality fabrication and production facility in Jeddah, Riyadh and Dammam.</p>
                             </div>
                         </div>
                     </div>
@@ -783,37 +777,102 @@ include('header.php');
     </div>
     <!-- td-blog-area-end -->
 
-    <!-- td-banner-area-start -->
-    <div class="td-banner-area td-banner-spacing bg-position jarallax"
-        style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url(assets/img/img1.webp);">
+    <!-- td-where-we-work-start -->
+    <div class="fath-locations-area pt-100 pb-100">
         <div class="container">
-            <div class="row">
-                <div class="col-xl-7 col-lg-9">
-                    <div class="td-banner-title-wrap wow fadeInLeft" data-wow-duration="1.5s" data-wow-delay="0.3s">
-                        <span class="td-section-subtitle mb-20">GET EXPERIENCE</span>
-                        <h2 class="td-section-title mb-15">Experience the Power of Business Exhibitions</h2>
-                        <p class="mb-35">Be part of an engaging platform where innovation meets opportunity and
-                            businesses grow together.</p>
-                        <a class="td-btn td-left-right" href="services.php">
-                            <span class="mr10 td-text d-inline-block mr-5">See event Details</span>
-                            <span class="td-arrow-angle">
-                                <svg class="td-arrow-svg-top-right" width="13" height="14" viewBox="0 0 13 14"
-                                    fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
-                                        fill="white" />
-                                    <path
-                                        d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
-                                        fill="white" />
-                                </svg>
-                            </span>
+            <div class="row justify-content-center">
+                <div class="col-xl-8 col-lg-10 text-center mb-50 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.2s">
+                    <span class="fath-locations-badge">
+                        <i class="fa-regular fa-location-dot"></i>
+                        <span>WHERE WE WORK</span>
+                    </span>
+                    <h2 class="fath-locations-title">Serving businesses across Saudi Arabia</h2>
+                    <p class="fath-locations-subtitle">From our head office in Jeddah, we deliver projects anywhere in the Kingdom &mdash; Riyadh, the Eastern Province and beyond.</p>
+                </div>
+            </div>
+
+            <div class="row g-4 mb-45">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.2s">
+                    <div class="fath-loc-card">
+                        <div class="fath-loc-icon">
+                            <i class="fa-regular fa-location-dot"></i>
+                        </div>
+                        <h3 class="fath-loc-name">Riyadh</h3>
+                        <p class="fath-loc-desc">Exhibition stands, event production, kiosks, 3D designs and brand activations for businesses in the capital &mdash; designed, fabricated and installed by our team.</p>
+                        <a href="exhibition-stand-company-riyadh" class="fath-loc-primary-link">
+                            <span>Exhibition Stand Company in Riyadh</span>
+                            <i class="fa-regular fa-arrow-right"></i>
+                        </a>
+                        <div class="fath-loc-divider"></div>
+                        <a href="exhibition-stand-builder-in-riyadh" class="fath-loc-secondary-link">
+                            <i class="fa-regular fa-building"></i>
+                            <span>Exhibition Stand Builders in Riyadh</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.35s">
+                    <div class="fath-loc-card">
+                        <div class="fath-loc-icon">
+                            <i class="fa-regular fa-location-dot"></i>
+                        </div>
+                        <h3 class="fath-loc-name">Jeddah</h3>
+                        <p class="fath-loc-desc">From our Jeddah head office, we deliver exhibitions, custom booths, event production, signage and mall activations across the Western Region.</p>
+                        <a href="exhibition-booth-design-in-jeddah" class="fath-loc-primary-link">
+                            <span>Exhibition Booth Design in Jeddah</span>
+                            <i class="fa-regular fa-arrow-right"></i>
+                        </a>
+                        <div class="fath-loc-divider"></div>
+                        <a href="exhibition-stand-builder-jeddah" class="fath-loc-secondary-link">
+                            <i class="fa-regular fa-building"></i>
+                            <span>Exhibition Stand Builders in Jeddah</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-12 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.5s">
+                    <div class="fath-loc-card">
+                        <div class="fath-loc-icon">
+                            <i class="fa-regular fa-location-dot"></i>
+                        </div>
+                        <h3 class="fath-loc-name">Dammam &amp; Al Khobar</h3>
+                        <p class="fath-loc-desc">Custom exhibition booths, fabrication, signage, events and branding solutions for companies across the Eastern Province &mdash; Dammam, Al Khobar, Dhahran and Jubail.</p>
+                        <a href="exhibition-booth-fabrication-dammam" class="fath-loc-primary-link">
+                            <span>Exhibition Booth Fabrication in Dammam</span>
+                            <i class="fa-regular fa-arrow-right"></i>
+                        </a>
+                        <div class="fath-loc-divider"></div>
+                        <a href="exhibition-stand-builder-in-dammam" class="fath-loc-secondary-link">
+                            <i class="fa-regular fa-building"></i>
+                            <span>Exhibition Stand Builders in Dammam &amp; Al Khobar</span>
                         </a>
                     </div>
                 </div>
             </div>
+
+            <div class="fath-loc-pills wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.6s">
+                <span>Riyadh</span>
+                <span>Jeddah</span>
+                <span>Dammam</span>
+                <span>Al Khobar</span>
+                <span>Dhahran</span>
+                <span>Makkah</span>
+                <span>Madinah</span>
+                <span>Jubail</span>
+                <span>Abha</span>
+                <span>Tabuk</span>
+                <span>Qassim</span>
+                <span>Hail</span>
+                <span>Al Ahsa</span>
+                <span>Taif</span>
+                <span>Yanbu</span>
+                <span>Khamis Mushait</span>
+                <span>Jazan</span>
+                <span>Najran</span>
+            </div>
         </div>
     </div>
-    <!-- td-banner-area-end -->
+    <!-- td-where-we-work-end -->
 
     <!-- td-schedule-area-start -->
     <div class="td-schedule-area pt-140 pb-110 bg-position" data-background="assets/img/schedule/schedule-4/bg.webp">
@@ -855,6 +914,9 @@ include('header.php');
                     <!-- Exhibitions & Tradeshows Tab -->
                     <div class="tab-pane fade active show" id="v-pills-home1" role="tabpanel"
                         aria-labelledby="v-pills-home1-tab">
+                        <div class="swiper fath-projects-swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
 
                         <!-- Project 1: Cityscape -->
                         <div class="td-schedule-3-wrap mb-30">
@@ -910,6 +972,8 @@ include('header.php');
                             </div>
                         </div>
 
+                                </div>
+                                <div class="swiper-slide">
                         <!-- Project 2: Basamh -->
                         <div class="td-schedule-3-wrap mb-30">
                             <div class="row align-items-center">
@@ -961,6 +1025,8 @@ include('header.php');
                             </div>
                         </div>
 
+                                </div>
+                                <div class="swiper-slide">
                         <!-- Project 3: NUEVO -->
                         <div class="td-schedule-3-wrap mb-30">
                             <div class="row align-items-center">
@@ -1011,10 +1077,21 @@ include('header.php');
                                 </div>
                             </div>
                         </div>
+                                </div>
+                            </div>
+                            <div class="fath-projects-nav">
+                                <button type="button" class="fath-proj-prev" aria-label="Previous project"><i class="fa-regular fa-arrow-left"></i></button>
+                                <div class="fath-proj-pagination"></div>
+                                <button type="button" class="fath-proj-next" aria-label="Next project"><i class="fa-regular fa-arrow-right"></i></button>
+                            </div>
+                        </div>
                     </div>
 
                     <!-- Kiosks Tab -->
                     <div class="tab-pane fade" id="v-pills-health" role="tabpanel" aria-labelledby="v-pills-health-tab">
+                        <div class="swiper fath-projects-swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
 
                         <!-- Project 4: Nespresso -->
                         <div class="td-schedule-3-wrap mb-30">
@@ -1070,6 +1147,8 @@ include('header.php');
                             </div>
                         </div>
 
+                                </div>
+                                <div class="swiper-slide">
                         <!-- Project 5: Artlife Display stands -->
                         <div class="td-schedule-3-wrap mb-30">
                             <div class="row align-items-center">
@@ -1122,10 +1201,21 @@ include('header.php');
                                 </div>
                             </div>
                         </div>
+                                </div>
+                            </div>
+                            <div class="fath-projects-nav">
+                                <button type="button" class="fath-proj-prev" aria-label="Previous project"><i class="fa-regular fa-arrow-left"></i></button>
+                                <div class="fath-proj-pagination"></div>
+                                <button type="button" class="fath-proj-next" aria-label="Next project"><i class="fa-regular fa-arrow-right"></i></button>
+                            </div>
+                        </div>
                     </div>
 
                     <!-- Brand Activations Tab -->
                     <div class="tab-pane fade" id="v-pills-life" role="tabpanel" aria-labelledby="v-pills-life-tab">
+                        <div class="swiper fath-projects-swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
 
                         <!-- Project 6: Vehicle Branding -->
                         <div class="td-schedule-3-wrap mb-30">
@@ -1178,6 +1268,8 @@ include('header.php');
                             </div>
                         </div>
 
+                                </div>
+                                <div class="swiper-slide">
                         <!-- Project 7: Isuzu -->
                         <div class="td-schedule-3-wrap mb-30">
                             <div class="row align-items-center">
@@ -1230,6 +1322,14 @@ include('header.php');
                                 </div>
                             </div>
                         </div>
+                                </div>
+                            </div>
+                            <div class="fath-projects-nav">
+                                <button type="button" class="fath-proj-prev" aria-label="Previous project"><i class="fa-regular fa-arrow-left"></i></button>
+                                <div class="fath-proj-pagination"></div>
+                                <button type="button" class="fath-proj-next" aria-label="Next project"><i class="fa-regular fa-arrow-right"></i></button>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1237,108 +1337,139 @@ include('header.php');
     </div>
     <!-- td-schedule-area-end -->
 
-    <!-- td-testimonial-area-start -->
-    <div class="td-testimonial-area fix green-bg">
-        <div class="container-fluid p-0">
-            <div class="row gx-0">
-                <div class="col-lg-6">
-                    <div class="td-testimonial-3-wrap pt-160 pb-160 p-relative">
-                        <span class="td-section-subtitle td-section-subtitle-2 mb-20">Testimonials</span>
-                        <h2 class="td-section-title text-white mb-35">What our Attendees<br> are Saying</h2>
-                        <div class="swiper-container td-testimonial-3-slider">
-                            <div class="swiper-wrapper p-relative">
-                                <div class="swiper-slide">
-                                    <div>
-                                        <div class="td-testimonial-3-ratings mb-20">
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                        </div>
-                                        <p class="mb-20">“Participating in this exhibition was a fantastic experience
-                                            for our company. The organization, booth setup, and visitor engagement were
-                                            excellent. We connected with many potential clients and partners.”</p>
-                                        <div class="td-testimonial-3-avatar">
-                                            <div>
-                                                <h3 class="names">Sam Cooper</h3>
-                                                <span class="td-position">CEO, Marketer Pro</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="swiper-slide">
-                                    <div>
-                                        <div class="td-testimonial-3-ratings mb-20">
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                        </div>
-                                        <p class="mb-20">“The event was professionally organized and attracted a great
-                                            audience. Our brand received amazing exposure and we built valuable business
-                                            relationships during the exhibition.”</p>
-                                        <div class="td-testimonial-3-avatar">
-                                            <div>
-                                                <h3 class="names">Michael Lee</h3>
-                                                <span class="td-position">Business Strategist, GrowthWorks</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="swiper-slide">
-                                    <div>
-                                        <div class="td-testimonial-3-ratings mb-20">
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
-                                        </div>
-                                        <p class="mb-20">“From planning to execution, everything was handled perfectly.
-                                            The exhibition gave us the opportunity to showcase our products to the right
-                                            audience and expand our network.”</p>
-                                        <div class="td-testimonial-3-avatar">
-                                            <div>
-                                                <h3 class="names">Daniel Roberts</h3>
-                                                <span class="td-position">Project Manager, BrandX Agency</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="td-testimonial-3-navigation">
-                            <span class="td-testimonial-3-next d-inline-block">
-                                <i class="fa-solid fa-angle-left"></i>
-                            </span>
-                            <span class="td-testimonial-3-prev d-inline-block">
-                                <i class="fa-solid fa-angle-right"></i>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="td-testimonial-3-video bg-position jarallax"
-                        style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url(assets/img/img2.webp);">
-                        <!-- [Best Practices & Security] Added rel="noopener noreferrer" for the target="_blank" pattern equivalent to ensure security -->
-                        <span class="td-video-play popup-video td-pulse-border" data-mfp-src="assets/img/banner-video.MP4"
-                            aria-label="Play video" role="button" tabindex="0" style="cursor: pointer;">
-                            <span class="p-relative z-index-11">
-                                <svg width="20" height="24" viewBox="0 0 20 24" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M19.8571 12L0.571429 23.1346L0.57143 0.865352L19.8571 12Z"
-                                        fill="currentColor" />
-                                </svg>
-                            </span>
-                        </span>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        if (typeof Swiper === 'undefined') return;
+        var projectSwipers = [];
+        document.querySelectorAll('.fath-projects-swiper').forEach(function (el) {
+            var instance = new Swiper(el, {
+                slidesPerView: 1,
+                spaceBetween: 24,
+                loop: true,
+                speed: 650,
+                observer: true,
+                observeParents: true,
+                autoplay: {
+                    delay: 4500,
+                    disableOnInteraction: false,
+                    pauseOnMouseEnter: true
+                },
+                navigation: {
+                    prevEl: el.querySelector('.fath-proj-prev'),
+                    nextEl: el.querySelector('.fath-proj-next')
+                },
+                pagination: {
+                    el: el.querySelector('.fath-proj-pagination'),
+                    clickable: true
+                }
+            });
+            projectSwipers.push(instance);
+        });
+
+        document.querySelectorAll('#v-pills-tab button[data-bs-toggle="pill"]').forEach(function (tabBtn) {
+            tabBtn.addEventListener('shown.bs.tab', function () {
+                projectSwipers.forEach(function (sw) {
+                    sw.update();
+                });
+            });
+        });
+    });
+    </script>
+
+    <!-- td-blog-area-start -->
+    <div class="td-blog-area fath-home-blog-area pt-110 pb-100">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-xl-7 col-lg-9">
+                    <div class="td-schedule-2-title-wrap text-center mb-50 wow fadeInUp" data-wow-duration="1.5s"
+                        data-wow-delay="0.2s">
+                        <span class="td-section-subtitle td-section-subtitle-2 td-section-subtitle-3 mb-20">Insights</span>
+                        <h2 class="td-section-title mb-10">Latest from our blog</h2>
+                        <p class="td-section-text">Practical advice on exhibitions, signage, events and brand activations in Saudi Arabia.</p>
                     </div>
                 </div>
             </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-30 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.2s">
+                    <article class="fath-home-blog-card">
+                        <a href="blogs/reasons-to-design-your-trade-show-booth" class="fath-home-blog-thumb">
+                            <img src="assets/img/blog/fath_trade_show_booth.webp"
+                                alt="5 Reasons to Design Your Trade Show Booth" width="800" height="500" loading="lazy">
+                        </a>
+                        <div class="fath-home-blog-body">
+                            <div class="fath-home-blog-date">
+                                <i class="fa-regular fa-calendar-days"></i>
+                                <span>08-12-2026</span>
+                            </div>
+                            <h3 class="fath-home-blog-title">
+                                <a href="blogs/reasons-to-design-your-trade-show-booth">5 Reasons to Design Your Trade Show Booth</a>
+                            </h3>
+                            <a href="blogs/reasons-to-design-your-trade-show-booth" class="fath-home-blog-link">
+                                <span>Read More</span>
+                                <i class="fa-regular fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-30 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.4s">
+                    <article class="fath-home-blog-card">
+                        <a href="blogs/immersive-brand-experiences-riyadh" class="fath-home-blog-thumb">
+                            <img src="assets/img/blog/immersive_brand_experiences_in_riyadh.webp"
+                                alt="The Power of Immersive Brand Experiences in Modern Marketing" width="800" height="500" loading="lazy">
+                        </a>
+                        <div class="fath-home-blog-body">
+                            <div class="fath-home-blog-date">
+                                <i class="fa-regular fa-calendar-days"></i>
+                                <span>29-10-2026</span>
+                            </div>
+                            <h3 class="fath-home-blog-title">
+                                <a href="blogs/immersive-brand-experiences-riyadh">The Power of Immersive Brand Experiences in Modern Marketing</a>
+                            </h3>
+                            <a href="blogs/immersive-brand-experiences-riyadh" class="fath-home-blog-link">
+                                <span>Read More</span>
+                                <i class="fa-regular fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-30 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.6s">
+                    <article class="fath-home-blog-card">
+                        <a href="blogs/how-to-create-effective-brand-activation-campaign-riyadh" class="fath-home-blog-thumb">
+                            <img src="assets/img/blog/Brand_Activation_Campaign.webp"
+                                alt="How to Create an Effective Brand Activation Campaign in Riyadh" width="800" height="500" loading="lazy">
+                        </a>
+                        <div class="fath-home-blog-body">
+                            <div class="fath-home-blog-date">
+                                <i class="fa-regular fa-calendar-days"></i>
+                                <span>10-10-2026</span>
+                            </div>
+                            <h3 class="fath-home-blog-title">
+                                <a href="blogs/how-to-create-effective-brand-activation-campaign-riyadh">How to Create an Effective Brand Activation Campaign in Riyadh</a>
+                            </h3>
+                            <a href="blogs/how-to-create-effective-brand-activation-campaign-riyadh" class="fath-home-blog-link">
+                                <span>Read More</span>
+                                <i class="fa-regular fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div class="text-center mt-20">
+                <a class="td-btn td-left-right" href="blogs">
+                    <span class="mr10 td-text d-inline-block mr-5">View All Blogs</span>
+                    <span class="td-arrow-angle">
+                        <svg class="td-arrow-svg-top-right" width="13" height="14" viewBox="0 0 13 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z" fill="white" />
+                            <path d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z" fill="white" />
+                        </svg>
+                    </span>
+                </a>
+            </div>
         </div>
     </div>
-    <!-- td-testimonial-area-end -->
+    <!-- td-blog-area-end -->
 
     <!-- td-brands-area-start -->
     <div class="td-brands-area td-brands-2-wrap pt-140 pb-115">
