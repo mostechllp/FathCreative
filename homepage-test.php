@@ -930,6 +930,15 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
 	}
 }
 
+@media (max-width: 767px) {
+	.td-feature-area {
+		padding-bottom: 30px !important;
+	}
+	.td-about-area {
+		padding-top: 40px !important;
+	}
+}
+
 .fath-tagline-heading {
 	display: flex;
 	flex-wrap: nowrap;
@@ -947,7 +956,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
 }
 
 .fath-tagline-heading .fath-tagline-accent {
-	color: #a855f7;
+	color: #240b52;
 }
 
 .fath-tagline-divider {
@@ -1605,8 +1614,8 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
                     <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
                 </div>
                 <div class="mt-30 ml-25 mr-25">
-                    <a class="td-btn td-left-right w-100 text-center" href="contact">
-                        <span class="mr10 td-text d-inline-block mr-5">Company Profile</span>
+                    <a class="td-btn td-left-right w-100 text-center js-open-quote-modal" href="#quote-enquiry" role="button">
+                        <span class="mr10 td-text d-inline-block mr-5">Get a Free Quote</span>
                         <span class="td-arrow-angle">
                             <svg class="td-arrow-svg-top-right" width="13" height="14" viewBox="0 0 13 14" fill="none"
                                 xmlns="http://www.w3.org/2000/svg">
@@ -1774,6 +1783,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
 
         function openQuoteModal(e) {
             if (e) e.preventDefault();
+            document.body.classList.remove('mobile-menu-visible');
             overlay.classList.add('active');
             overlay.setAttribute('aria-hidden', 'false');
             document.body.style.overflow = 'hidden';
