@@ -2139,24 +2139,30 @@ $videoResult = mysqli_query($conn, $videoSql);
 
             <?php
             $projectsList = [];
-            $locationsList = [];
             if ($result && mysqli_num_rows($result) > 0) {
                 while ($row = mysqli_fetch_assoc($result)) {
-                    $loc = trim((string)($row['blog_location'] ?? ''));
                     $projectsList[] = $row;
-                    if ($loc !== '' && !in_array($loc, $locationsList, true)) {
-                        $locationsList[] = $loc;
-                    }
                 }
             }
+
+            $categoryMap = [
+                'exhibition-stands' => ['label' => 'Exhibition Stands', 'pattern' => '/\b(exhibition|stand|booth|pavilion|stall|leap|cityscape)\b/i'],
+                'events'            => ['label' => 'Events', 'pattern' => '/\b(event|events|gala|launch|conference|stage|festival)\b/i'],
+                'signage'           => ['label' => 'Signage', 'pattern' => '/\b(signage|sign|signs|illuminated|led|fascia)\b/i'],
+                'branding'          => ['label' => 'Branding', 'pattern' => '/\b(branding|brand|sticker|vinyl|corporate)\b/i'],
+                'podiums-displays'  => ['label' => 'Podiums & Displays', 'pattern' => '/\b(podium|podiums|display|displays|kiosk|kiosks|posm|counter|shelving)\b/i'],
+                'vehicle-branding'  => ['label' => 'Vehicle Branding', 'pattern' => '/\b(vehicle|fleet|car|truck|van|isuzu|wrap)\b/i'],
+                'mall-activations'  => ['label' => 'Mall Activations', 'pattern' => '/\b(mall|activation|activations|pop-up|nespresso|sampling)\b/i'],
+                '3d-models'         => ['label' => '3D Models', 'pattern' => '/\b(3d|model|models|render|visualization|styrofoam)\b/i'],
+            ];
             ?>
 
-            <!-- Category / Location Filter Pills -->
+            <!-- Category Filter Pills -->
             <div class="fath-pro-filters mb-35" id="fathProFilters">
                 <button type="button" class="fath-pro-filter-btn is-active" data-filter="all">All Projects</button>
-                <?php foreach ($locationsList as $locName) { ?>
-                    <button type="button" class="fath-pro-filter-btn" data-filter="<?php echo htmlspecialchars(strtolower($locName)); ?>">
-                        <?php echo htmlspecialchars($locName); ?>
+                <?php foreach ($categoryMap as $slug => $catInfo) { ?>
+                    <button type="button" class="fath-pro-filter-btn" data-filter="<?php echo $slug; ?>">
+                        <?php echo htmlspecialchars($catInfo['label']); ?>
                     </button>
                 <?php } ?>
             </div>
@@ -2165,9 +2171,15 @@ $videoResult = mysqli_query($conn, $videoSql);
             <div class="row g-4 fath-pro-grid" id="fathProGrid">
                 <?php foreach ($projectsList as $row) {
                     $loc = trim((string)($row['blog_location'] ?? ''));
-                    $filterKey = strtolower($loc);
+                    $haystack = ($row['blog_title'] ?? '') . ' ' . ($row['blog_description'] ?? '') . ' ' . ($row['slug'] ?? '');
+                    $matchedCats = [];
+                    foreach ($categoryMap as $slug => $catInfo) {
+                        if (preg_match($catInfo['pattern'], $haystack)) {
+                            $matchedCats[] = $slug;
+                        }
+                    }
                     ?>
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-12 fath-pro-item" data-location="<?php echo htmlspecialchars($filterKey); ?>">
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-12 fath-pro-item" data-categories="<?php echo htmlspecialchars(implode(' ', $matchedCats)); ?>">
                         <a href="projects/<?php echo htmlspecialchars($row['slug']); ?>" class="fath-pro-card">
                             <img src="adminpanel/uploads/projects/<?php echo htmlspecialchars($row['blog_image']); ?>"
                                 alt="<?php echo htmlspecialchars($row['blog_title']); ?>"
@@ -2204,8 +2216,8 @@ $videoResult = mysqli_query($conn, $videoSql);
 
                         var filter = btn.getAttribute('data-filter');
                         items.forEach(function (item) {
-                            var loc = item.getAttribute('data-location') || '';
-                            if (filter === 'all' || loc === filter) {
+                            var cats = (item.getAttribute('data-categories') || '').split(/\s+/);
+                            if (filter === 'all' || cats.indexOf(filter) !== -1) {
                                 item.style.display = '';
                             } else {
                                 item.style.display = 'none';
@@ -2312,7 +2324,7 @@ $videoResult = mysqli_query($conn, $videoSql);
                         <div class="row align-items-center">
                             <div class="col-md-9">
                                 <div class="td-footer-bottom-copyright mb-30">
-                                    <p>© All Rights Reserved | Developed by <a href="https://mostech.ae/" target="_blank" rel="noopener noreferrer" style="color: inherit;"><b>Mostech Business Solutions</b></a></p>
+                                    <p>© All Rights Reserved | Developed by <a href="https://mostech.ae/" target="_blank" rel="noopener noreferrer" style="color: inherit;"><b>Mostech</b></a></p>
                                 </div>
                             </div>
                             <div class="col-md-3">
