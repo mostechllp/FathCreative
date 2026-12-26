@@ -78,11 +78,18 @@
             </div>
             <div class="row">
                 <div class="col-12">
+                    <div class="fath-footer-service-areas">
+                        <p><strong>Serving all of Saudi Arabia:</strong> Riyadh &middot; Jeddah &middot; Dammam &middot; Al Khobar &middot; Dhahran &middot; Makkah &middot; Madinah &middot; Jubail &middot; Abha &middot; Tabuk &middot; Qassim &middot; Hail &middot; Al Ahsa &middot; Taif &middot; Yanbu &middot; Khamis Mushait &middot; Jazan &middot; Najran</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
                     <div class="td-footer-bottom pt-40 pb-15">
                         <div class="row align-items-center">
                             <div class="col-md-9">
                                 <div class="td-footer-bottom-copyright mb-30">
-                                    <p>© All Rights Reserved | Developed by <a href="https://mostech.ae/" target="_blank" rel="noopener noreferrer" style="color: inherit;"><b>Mostech Business Solutions</b></a></p>
+                                    <p>© All Rights Reserved | Developed by <a href="https://mostech.ae/" target="_blank" rel="noopener noreferrer" style="color: inherit;"><b>Mostech</b></a></p>
                                 </div>
                             </div>
                             <div class="col-md-3">

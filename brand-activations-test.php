@@ -1,4 +1,4 @@
-﻿<?php 
+<?php 
 $pageTitle = "Brand Activation Services in Saudi Arabia - Fath Creative";
 $pageDescription = "Creative on-ground brand activations that connect your brand with the audience through impactful experiences and engagement across Saudi Arabia.";
 $pageKeywords = "Brand Activations Saudi Arabia, Marketing Engagement Riyadh, On-ground Activation Jeddah";
@@ -187,8 +187,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
         content="<?php echo isset($pageDescription) ? $pageDescription : "Fath Creative provides innovative exhibition stands, creative branding, and event management solutions."; ?>">
     <meta property="twitter:image" content="assets/img/logo/fath-logo.webp">
 
-    <link rel="icon" type="image/png" href="assets/img/logo/favicon.webp" media="(prefers-color-scheme: light)">
-    <link rel="icon" type="image/png" href="assets/img/logo/favicon.webp" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo/favicon.svg">
     <link rel="shortcut icon" type="image/png" href="assets/img/logo/favicon.webp">
     <!-- Place favicon.ico in the root directory -->
 

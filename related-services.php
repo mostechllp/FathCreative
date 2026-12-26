@@ -22,8 +22,24 @@ shuffle($related);
 $related = array_slice($related, 0, 3);
 ?>
 <style>
-    .w-100{
-        height:100%;
+    .td-related-services-area .td-blog-item {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    .td-related-services-area .td-blog-thumb {
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        border-radius: 8px 8px 0 0;
+    }
+    .td-related-services-area .td-blog-thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+    .td-related-services-area .td-blog-content {
+        flex: 1;
     }
 </style>
 <div class="td-related-services-area pt-100 pb-80" style="background-color: #f8f9fa;">
@@ -36,10 +52,10 @@ $related = array_slice($related, 0, 3);
                 </div>
             </div>
         </div>
-        <div class="row">
+        <div class="row g-4">
             <?php foreach ($related as $item): ?>
-                <div class="col-xl-4 col-lg-4 col-md-6">
-                    <div class="td-blog-item mb-30 wow fadeInLeft" data-wow-duration="1.5s" data-wow-delay="0.3s"
+                <div class="col-xl-4 col-lg-4 col-md-6 d-flex">
+                    <div class="td-blog-item w-100 wow fadeInLeft" data-wow-duration="1.5s" data-wow-delay="0.3s"
                         style="background: #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-radius: 8px;">
                         <div class="td-blog-thumb p-relative fix">
                             <a href="<?php echo $item['url']; ?>">
