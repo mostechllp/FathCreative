@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 // [SEO Optimization] Title optimized to convey brand authority and KSA location within search snippet limits
 $pageTitle = "Fath Creative - Exhibition and Branding Company Saudi Arabia";
 
@@ -914,12 +914,12 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
 }
 
 .fath-tagline-banner .td-countdown-3-wrap {
-	background: #1b1536;
+	background: var(--td-theme-secondary, #8555df);
 	border-radius: 20px;
 	padding: 36px 40px;
 	margin-top: -75px;
 	margin-bottom: 0;
-	box-shadow: 0 12px 50px 0 rgba(0, 0, 0, 0.22);
+	box-shadow: 0 12px 50px 0 rgba(0, 0, 0, 0.15);
 }
 
 @media (max-width: 575px) {
@@ -953,7 +953,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
 	width: min(760px, 92%);
 	height: 1.5px;
 	margin: 0 auto 16px;
-	background: rgba(168, 85, 247, 0.75);
+	background: rgba(255, 255, 255, 0.45);
 }
 
 .fath-tagline-sub {
@@ -2040,7 +2040,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
     <!-- td-countdown-area-end -->
 
     <!-- td-feature-area-start -->
-    <div class="td-feature-area bg-position pt-120 pb-80"
+    <div class="td-feature-area bg-position pt-50 pb-80"
         style="background: linear-gradient(135deg, #7935f9 0%, #9b5ffb 50%, #c488f9 100%);">
         <div class="container">
             <div class="row">
