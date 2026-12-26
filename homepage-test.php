@@ -924,7 +924,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
 
 @media (max-width: 575px) {
 	.fath-tagline-banner .td-countdown-3-wrap {
-		padding: 28px 20px;
+		padding: 24px 14px;
 		margin-top: -55px;
 		margin-bottom: 0;
 	}
@@ -932,17 +932,18 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
 
 .fath-tagline-heading {
 	display: flex;
-	flex-wrap: wrap;
+	flex-wrap: nowrap;
 	justify-content: center;
 	align-items: center;
-	gap: 12px 36px;
+	gap: clamp(8px, 2.5vw, 36px);
 	margin: 0 auto 16px;
-	font-size: clamp(26px, 4vw, 48px);
+	font-size: clamp(16px, 4.4vw, 48px);
 	font-weight: 800;
-	letter-spacing: 0.06em;
+	letter-spacing: 0.04em;
 	line-height: 1.15;
 	color: #ffffff;
 	text-transform: uppercase;
+	white-space: nowrap;
 }
 
 .fath-tagline-heading .fath-tagline-accent {
@@ -958,16 +959,17 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
 
 .fath-tagline-sub {
 	display: flex;
-	flex-wrap: wrap;
+	flex-wrap: nowrap;
 	justify-content: center;
 	align-items: center;
-	gap: 8px 18px;
+	gap: clamp(5px, 1.5vw, 18px);
 	margin: 0;
-	font-size: clamp(12px, 1.3vw, 15px);
+	font-size: clamp(9.5px, 2.5vw, 15px);
 	font-weight: 400;
-	letter-spacing: 0.22em;
+	letter-spacing: clamp(0.06em, 0.3vw, 0.22em);
 	color: rgba(255, 255, 255, 0.9);
 	text-transform: uppercase;
+	white-space: nowrap;
 }
 
 .fath-tagline-sub .sep {
@@ -3216,7 +3218,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
                         <div class="row align-items-center">
                             <div class="col-md-9">
                                 <div class="td-footer-bottom-copyright mb-30">
-                                    <p>© All Rights Reserved | Developed by <a href="https://mostech.ae/" target="_blank" rel="noopener noreferrer" style="color: inherit;"><b>Mostech Business Solutions</b></a></p>
+                                    <p>© All Rights Reserved | Developed by <a href="https://mostech.ae/" target="_blank" rel="noopener noreferrer" style="color: inherit;"><b>Mostech</b></a></p>
                                 </div>
                             </div>
                             <div class="col-md-3">
