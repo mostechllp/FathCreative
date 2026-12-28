@@ -1,7 +1,7 @@
 <?php
 $all_services = [
     ['url' => 'event-management.php', 'img' => 'assets/img/projects/event-production.webp', 'title' => 'Event Production', 'desc' => 'Turnkey event production including custom staging, trussing, LED walls, lighting, and AV execution.'],
-    ['url' => 'exhibition-tradeshows.php', 'img' => 'assets/img/projects/img11.webp', 'title' => 'Exhibition & Tradeshows', 'desc' => 'Design and execution of visually compelling exhibition spaces that maximize brand presence.'],
+    ['url' => 'exhibition-tradeshows.php', 'img' => 'assets/img/projects/Exhibition & TradeShows.jpeg', 'title' => 'Exhibition & Tradeshows', 'desc' => 'Design and execution of visually compelling exhibition spaces that maximize brand presence.'],
     ['url' => 'posm-activities.php', 'img' => 'assets/img/projects/kiosks.webp', 'title' => 'Kiosks', 'desc' => 'Custom retail, mall, and promotional kiosks designed for maximum brand visibility and engagement.'],
     ['url' => 'brand-activations.php', 'img' => 'assets/img/projects/brand-activations.webp', 'title' => 'Brand Activations', 'desc' => 'Interactive brand activation campaigns connecting brands and customers.'],
     ['url' => '3D-designs.php', 'img' => 'assets/img/projects/img7.webp', 'title' => '3D Designs', 'desc' => 'Innovative 3D exhibition stand conceptual architecture rendering and designs.'],

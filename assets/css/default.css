@@ -564,6 +564,30 @@
 	margin-bottom: 0 !important;
 }
 
+.fath-proj-img-card {
+	max-width: 700px;
+	margin: 0 auto;
+	border-radius: 18px;
+	overflow: hidden;
+	background: #ffffff;
+	padding: 10px;
+	box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+}
+
+.fath-proj-img-card img {
+	width: 100%;
+	height: 380px;
+	object-fit: cover;
+	border-radius: 12px;
+	display: block;
+}
+
+@media (max-width: 767px) {
+	.fath-proj-img-card img {
+		height: 240px;
+	}
+}
+
 .fath-projects-nav {
 	display: flex;
 	align-items: center;

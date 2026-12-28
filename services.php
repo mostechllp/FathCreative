@@ -116,7 +116,7 @@ include('header.php');
                                             <div class="td-schedule-4-thumb">
                                                 <a href="exhibition-tradeshows.php">
                                                     <img class="w-100"
-                                                        src="assets/img/projects/img11.webp" alt="Exhibition & Tradeshows" width="800" height="600" loading="lazy">
+                                                        src="assets/img/projects/Exhibition & TradeShows.jpeg" alt="Exhibition & Tradeshows" width="800" height="600" loading="lazy">
                                                 </a>
                                             </div>
                                         </div>
