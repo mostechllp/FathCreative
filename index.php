@@ -204,6 +204,7 @@ header {
     #hero-bg-1 { background-image: linear-gradient(rgb(0 0 0 / 54%), rgba(0, 0, 0, 0.7)), url("assets/img/banner1-mobile.webp") !important; }
     #hero-bg-2 { background-image: linear-gradient(rgb(0 0 0 / 54%), rgba(0, 0, 0, 0.7)), url("assets/img/banner2-mobile.webp") !important; }
     #hero-bg-3 { background-image: linear-gradient(rgb(0 0 0 / 54%), rgba(0, 0, 0, 0.7)), url("assets/img/banner3-mobile.webp") !important; }
+    #hero-bg-4 { background-image: linear-gradient(rgb(0 0 0 / 54%), rgba(0, 0, 0, 0.7)), url("assets/img/banner/2027%20New%20Beginnings%20in%20the%20City.webp") !important; background-position: center !important; }
 }
 
 .td-hero-3-subtitle {
@@ -287,7 +288,7 @@ include('header.php');
                 <div class="swiper-slide">
                     <div class="td-hero-3-item">
                         <div class="td-hero-3-bg bg-position" id="hero-bg-4"
-                            style="background-image: linear-gradient(rgb(0 0 0 / 54%), rgba(0, 0, 0, 0.7)), url('assets/img/banner/2027%20banner%20final.jpeg'); background-size: cover; background-position: center; background-repeat: no-repeat;"
+                            style="background-image: linear-gradient(rgb(0 0 0 / 54%), rgba(0, 0, 0, 0.7)), url('assets/img/banner/2027%20banner%20final.webp'); background-size: cover; background-position: center; background-repeat: no-repeat;"
                             data-swiper-parallax="1000"></div>
                         <div class="container">
                             <div class="td-hero-3-spacing">
