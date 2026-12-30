@@ -287,7 +287,7 @@ include('header.php');
                 <div class="swiper-slide">
                     <div class="td-hero-3-item">
                         <div class="td-hero-3-bg bg-position" id="hero-bg-4"
-                            style="background-image: linear-gradient(rgb(0 0 0 / 54%), rgba(0, 0, 0, 0.7)), url('assets/img/banner/2027%20banner%203.jpeg'); background-size: cover; background-position: center; background-repeat: no-repeat;"
+                            style="background-image: linear-gradient(rgb(0 0 0 / 54%), rgba(0, 0, 0, 0.7)), url('assets/img/banner/2027%20banner%20final.jpeg'); background-size: cover; background-position: center; background-repeat: no-repeat;"
                             data-swiper-parallax="1000"></div>
                         <div class="container">
                             <div class="td-hero-3-spacing">
@@ -344,8 +344,8 @@ include('header.php');
                                                 we deliver innovative solutions that help your brand stand out.
                                             </span>
 
-                                            <a class="td-btn td-btn-3-border td-left-right text3 js-open-quote-modal" href="#quote-enquiry" role="button">
-                                                <span class="mr10 td-text d-inline-block mr-5">Get a Free Quote</span>
+                                            <a class="td-btn td-btn-3-border td-left-right text3" href="contact.php">
+                                                <span class="mr10 td-text d-inline-block mr-5">Get in Touch</span>
                                             </a>
                                         </div>
                                     </div>
@@ -445,31 +445,36 @@ include('header.php');
     <!-- hero-area-end -->
 
     <!-- td-countdown-area-start -->
-    <div class="td-countdown-area bg-position fath-tagline-banner">
+    <div class="td-countdown-area bg-position"
+        style="background: linear-gradient(135deg, #7935f9 0%, #9b5ffb 50%, #c488f9 100%);">
         <div class="container">
-            <div class="td-countdown-3-wrap p-relative z-index-1 text-center">
-                <h2 class="fath-tagline-heading">
-                    <span>CREATE</span>
-                    <span>PRODUCE</span>
-                    <span class="fath-tagline-accent">IMPRESS</span>
-                </h2>
-                <div class="fath-tagline-divider"></div>
-                <p class="fath-tagline-sub">
-                    <span>BRANDING</span>
-                    <span class="sep">|</span>
-                    <span>EXHIBITIONS</span>
-                    <span class="sep">|</span>
-                    <span>EVENTS</span>
-                    <span class="sep">|</span>
-                    <span>POSM</span>
-                </p>
+            <div class="td-countdown-3-wrap p-relative z-index-1">
+
+                <div class="row align-items-center">
+                    <div class="col-xl-4 col-lg-4">
+                        <div class="td-countdown-2-title mb-30">
+                            <!-- [SEO Hierarchy] Set properly as h2 to follow heading structure -->
+                            <h2 class="title text-white">Our Grand Exhibitions</h2>
+                        </div>
+                    </div>
+                    <div class="col-xl-8 col-lg-8">
+                        <div class="td-countdown-2-location-wrap mb-30">
+                            <div class="td-countdown-2-location ml-50">
+                                <span class="td-hero-3-subtitle text mb-10 d-inline-block">LEAP and Cityscape Global are
+                                    among the world’s largest and most influential exhibitions, bringing together
+                                    innovation, industry leaders, and global audiences.
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
     <!-- td-countdown-area-end -->
 
     <!-- td-feature-area-start -->
-    <div class="td-feature-area bg-position pt-50 pb-80"
+    <div class="td-feature-area bg-position pt-120 pb-80"
         style="background: linear-gradient(135deg, #7935f9 0%, #9b5ffb 50%, #c488f9 100%);">
         <div class="container">
             <div class="row">
@@ -689,7 +694,7 @@ include('header.php');
                         <div class="td-blog-thumb p-relative fix">
                             <a href="exhibition-tradeshows.php">
                                 <!-- [Core Web Vitals - CLS & Performance] Optimized with explicit width and height sizes, descriptive alt text and native lazy loading -->
-                                <img class="w-100" src="assets/img/projects/Exhibition & TradeShows.jpeg"
+                                <img class="w-100" src="assets/img/projects/img11.webp"
                                     alt="Premium custom exhibition booth design and fabrication by Fath Creative at trade show"
                                     width="800" height="600" loading="lazy">
                             </a>
@@ -788,7 +793,8 @@ include('header.php');
                                 style="font-size: 1.25rem; text-transform: capitalize;"><a
                                     href="fabrication-and-production.php">Fabrication & Production</a></h3>
                             <div class="td-blog-date">
-                                <p style="font-size:14px; text-align:justify;">High-quality fabrication and production facility in Jeddah, Riyadh and Dammam.</p>
+                                <p style="font-size:14px; text-align:justify;">High-quality fabrication and production
+                                    solutions that bring creative concepts to life with precision.</p>
                             </div>
                         </div>
                     </div>
@@ -814,105 +820,40 @@ include('header.php');
     </div>
     <!-- td-blog-area-end -->
 
-    <!-- td-where-we-work-start -->
-    <div class="fath-locations-area pt-100 pb-100">
+    <!-- td-banner-area-start -->
+    <div class="td-banner-area td-banner-spacing bg-position jarallax"
+        style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url(assets/img/img1.webp);">
         <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-xl-8 col-lg-10 text-center mb-50 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.2s">
-                    <span class="fath-locations-badge">
-                        <i class="fa-regular fa-location-dot"></i>
-                        <span>WHERE WE WORK</span>
-                    </span>
-                    <h2 class="fath-locations-title">Serving businesses across Saudi Arabia</h2>
-                    <p class="fath-locations-subtitle">From our head office in Jeddah, we deliver projects anywhere in the Kingdom &mdash; Riyadh, the Eastern Province and beyond.</p>
-                </div>
-            </div>
-
-            <div class="row g-4 mb-45">
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.2s">
-                    <div class="fath-loc-card">
-                        <div class="fath-loc-icon">
-                            <i class="fa-regular fa-location-dot"></i>
-                        </div>
-                        <h3 class="fath-loc-name">Riyadh</h3>
-                        <p class="fath-loc-desc">Exhibition stands, event production, kiosks, 3D designs and brand activations for businesses in the capital &mdash; designed, fabricated and installed by our team.</p>
-                        <a href="exhibition-stand-company-riyadh" class="fath-loc-primary-link">
-                            <span>Exhibition Stand Company in Riyadh</span>
-                            <i class="fa-regular fa-arrow-right"></i>
-                        </a>
-                        <div class="fath-loc-divider"></div>
-                        <a href="exhibition-stand-builder-in-riyadh" class="fath-loc-secondary-link">
-                            <i class="fa-regular fa-building"></i>
-                            <span>Exhibition Stand Builders in Riyadh</span>
+            <div class="row">
+                <div class="col-xl-7 col-lg-9">
+                    <div class="td-banner-title-wrap wow fadeInLeft" data-wow-duration="1.5s" data-wow-delay="0.3s">
+                        <span class="td-section-subtitle mb-20">GET EXPERIENCE</span>
+                        <h2 class="td-section-title mb-15">Experience the Power of Business Exhibitions</h2>
+                        <p class="mb-35">Be part of an engaging platform where innovation meets opportunity and
+                            businesses grow together.</p>
+                        <a class="td-btn td-left-right" href="services.php">
+                            <span class="mr10 td-text d-inline-block mr-5">See event Details</span>
+                            <span class="td-arrow-angle">
+                                <svg class="td-arrow-svg-top-right" width="13" height="14" viewBox="0 0 13 14"
+                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                        fill="white" />
+                                    <path
+                                        d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                        fill="white" />
+                                </svg>
+                            </span>
                         </a>
                     </div>
                 </div>
-
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.35s">
-                    <div class="fath-loc-card">
-                        <div class="fath-loc-icon">
-                            <i class="fa-regular fa-location-dot"></i>
-                        </div>
-                        <h3 class="fath-loc-name">Jeddah</h3>
-                        <p class="fath-loc-desc">From our Jeddah head office, we deliver exhibitions, custom booths, event production, signage and mall activations across the Western Region.</p>
-                        <a href="exhibition-booth-design-in-jeddah" class="fath-loc-primary-link">
-                            <span>Exhibition Booth Design in Jeddah</span>
-                            <i class="fa-regular fa-arrow-right"></i>
-                        </a>
-                        <div class="fath-loc-divider"></div>
-                        <a href="exhibition-stand-builder-jeddah" class="fath-loc-secondary-link">
-                            <i class="fa-regular fa-building"></i>
-                            <span>Exhibition Stand Builders in Jeddah</span>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-12 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.5s">
-                    <div class="fath-loc-card">
-                        <div class="fath-loc-icon">
-                            <i class="fa-regular fa-location-dot"></i>
-                        </div>
-                        <h3 class="fath-loc-name">Dammam &amp; Al Khobar</h3>
-                        <p class="fath-loc-desc">Custom exhibition booths, fabrication, signage, events and branding solutions for companies across the Eastern Province &mdash; Dammam, Al Khobar, Dhahran and Jubail.</p>
-                        <a href="exhibition-booth-fabrication-dammam" class="fath-loc-primary-link">
-                            <span>Exhibition Booth Fabrication in Dammam</span>
-                            <i class="fa-regular fa-arrow-right"></i>
-                        </a>
-                        <div class="fath-loc-divider"></div>
-                        <a href="exhibition-stand-builder-in-dammam" class="fath-loc-secondary-link">
-                            <i class="fa-regular fa-building"></i>
-                            <span>Exhibition Stand Builders in Dammam &amp; Al Khobar</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="fath-loc-pills wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.6s">
-                <span>Riyadh</span>
-                <span>Jeddah</span>
-                <span>Dammam</span>
-                <span>Al Khobar</span>
-                <span>Dhahran</span>
-                <span>Makkah</span>
-                <span>Madinah</span>
-                <span>Jubail</span>
-                <span>Abha</span>
-                <span>Tabuk</span>
-                <span>Qassim</span>
-                <span>Hail</span>
-                <span>Al Ahsa</span>
-                <span>Taif</span>
-                <span>Yanbu</span>
-                <span>Khamis Mushait</span>
-                <span>Jazan</span>
-                <span>Najran</span>
             </div>
         </div>
     </div>
-    <!-- td-where-we-work-end -->
+    <!-- td-banner-area-end -->
 
     <!-- td-schedule-area-start -->
-    <div class="td-schedule-area pt-140 pb-70 bg-position" data-background="assets/img/schedule/schedule-4/bg.webp">
+    <div class="td-schedule-area pt-140 pb-110 bg-position" data-background="assets/img/schedule/schedule-4/bg.webp">
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-xxl-7 col-xl-9 col-lg-10">
@@ -951,33 +892,158 @@ include('header.php');
                     <!-- Exhibitions & Tradeshows Tab -->
                     <div class="tab-pane fade active show" id="v-pills-home1" role="tabpanel"
                         aria-labelledby="v-pills-home1-tab">
-                        <div class="swiper fath-projects-swiper">
-                            <div class="swiper-wrapper">
-                                <div class="swiper-slide">
-                                    <div class="fath-proj-img-card">
+
+                        <!-- Project 1: Cityscape -->
+                        <div class="td-schedule-3-wrap mb-30">
+                            <div class="row align-items-center">
+                                <div class="col-xl-4 col-lg-5">
+                                    <div class="td-schedule-3-thumb p-relative">
                                         <a href="projects">
-                                            <img src="assets/img/projects/Exhibition & TradeShows.jpeg"
+                                            <!-- [Core Web Vitals - CLS & Performance] Added explicit width/height sizes, descriptive alt text and native lazy loading -->
+                                            <img class="w-100" src="assets/img/projects/img11.webp"
                                                 alt="Luxurious custom exhibition space constructed for Cityscape Global 2025 in Riyadh"
                                                 width="800" height="600" loading="lazy">
                                         </a>
+                                        <span class="td-schedule-2-date"><i class="flaticon-calendar"></i> Jan 10,
+                                            2025</span>
                                     </div>
                                 </div>
-                                <div class="swiper-slide">
-                                    <div class="fath-proj-img-card">
+                                <div class="col-xl-8 col-lg-7">
+                                    <div class="td-schedule-3-content">
+                                        <!-- [SEO Hierarchy] Adjusted card heading to semantic h3 for compliant nesting -->
+                                        <h3 class="td-schedule-3-title" style="font-size: 24px; font-weight: 700;">
+                                            <a href="projects">Cityscape Global 2025</a></h3>
+                                        <div class="td-schedule-3-destination mb-10">
+                                            <span class="mr-25">
+                                                <i class="flaticon-gps"></i>
+                                                Malham, Riyadh
+                                            </span>
+                                        </div>
+                                        <p class="mb-25 para">Designed and executed a premium exhibition space for
+                                            Cityscape Global 2025 in Malham, Riyadh, enhancing brand presence and
+                                            visitor engagement.</p>
+                                        <div class="td-schedule-3-btn d-flex align-items-center flex-wrap">
+                                            <a class="td-btn td-btn-3-squre td-left-right text3 mr-25"
+                                                href="projects" aria-label="Learn More about Cityscape Global 2025">
+                                                <span class="mr10 td-text d-inline-block mr-5">Learn More <span
+                                                        class="visually-hidden">about Cityscape Global
+                                                        2025</span></span>
+                                                <span class="td-arrow-angle">
+                                                    <svg class="td-arrow-svg-top-right" width="13" height="14"
+                                                        viewBox="0 0 13 14" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 2: Basamh -->
+                        <div class="td-schedule-3-wrap mb-30">
+                            <div class="row align-items-center">
+                                <div class="col-xl-4 col-lg-5">
+                                    <div class="td-schedule-3-thumb p-relative">
                                         <a href="projects">
-                                            <img src="assets/img/projects/img1.webp"
+                                            <!-- [Core Web Vitals - CLS & Performance] Added explicit width/height sizes, descriptive alt text and native lazy loading -->
+                                            <img class="w-100" src="assets/img/projects/img1.webp"
                                                 alt="Basamh custom exhibition display stand built at Riyadh Front Exhibition and Conference Center"
                                                 width="800" height="600" loading="lazy">
                                         </a>
+                                        <span class="td-schedule-2-date"><i class="flaticon-calendar"></i> Feb 14,
+                                            2024</span>
                                     </div>
                                 </div>
-                                <div class="swiper-slide">
-                                    <div class="fath-proj-img-card">
+                                <div class="col-xl-8 col-lg-7">
+                                    <div class="td-schedule-3-content">
+                                        <h3 class="td-schedule-3-title" style="font-size: 24px; font-weight: 700;">
+                                            <a href="projects">Basamh</a></h3>
+                                        <div class="td-schedule-3-destination mb-10">
+                                            <span class="mr-25">
+                                                <i class="flaticon-gps"></i>
+                                                Riyadh Front Exhibition & Conference Center
+                                            </span>
+                                        </div>
+                                        <p class="mb-25 para">Delivered a visually engaging exhibition setup for Basamh,
+                                            enhancing brand presence and audience interaction.</p>
+                                        <div class="td-schedule-3-btn d-flex align-items-center flex-wrap">
+                                            <a class="td-btn td-btn-3-squre td-left-right text3 mr-25"
+                                                href="projects" aria-label="Learn More about Basamh">
+                                                <span class="mr10 td-text d-inline-block mr-5">Learn More <span
+                                                        class="visually-hidden">about Basamh</span></span>
+                                                <span class="td-arrow-angle">
+                                                    <svg class="td-arrow-svg-top-right" width="13" height="14"
+                                                        viewBox="0 0 13 14" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 3: NUEVO -->
+                        <div class="td-schedule-3-wrap mb-30">
+                            <div class="row align-items-center">
+                                <div class="col-xl-4 col-lg-5">
+                                    <div class="td-schedule-3-thumb p-relative">
                                         <a href="projects">
-                                            <img src="assets/img/projects/img2.webp"
+                                            <!-- [Core Web Vitals - CLS & Performance] Added explicit width/height sizes, descriptive alt text and native lazy loading -->
+                                            <img class="w-100" src="assets/img/projects/img2.webp"
                                                 alt="NUEVO brand exhibition booth constructed by Fath Creative for LEAP 2025"
                                                 width="768" height="524" loading="lazy">
                                         </a>
+                                        <span class="td-schedule-2-date"><i class="flaticon-calendar"></i> Jun 10,
+                                            2025</span>
+                                    </div>
+                                </div>
+                                <div class="col-xl-8 col-lg-7">
+                                    <div class="td-schedule-3-content">
+                                        <h3 class="td-schedule-3-title" style="font-size: 24px; font-weight: 700;">
+                                            <a href="projects">NUEVO - Leap 2025</a></h3>
+                                        <div class="td-schedule-3-destination mb-10">
+                                            <span class="mr-25">
+                                                <i class="flaticon-gps"></i>
+                                                Riyadh Exhibition & Convention Center – Malham
+                                            </span>
+                                        </div>
+                                        <p class="mb-25 para">Designed and executed a dynamic exhibition space for NUEVO
+                                            at LEAP 2025, enhancing brand visibility and visitor engagement.</p>
+                                        <div class="td-schedule-3-btn d-flex align-items-center flex-wrap">
+                                            <a class="td-btn td-btn-3-squre td-left-right text3 mr-25"
+                                                href="projects" aria-label="Learn More about NUEVO - Leap 2025">
+                                                <span class="mr10 td-text d-inline-block mr-5">Learn More <span
+                                                        class="visually-hidden">about NUEVO - Leap 2025</span></span>
+                                                <span class="td-arrow-angle">
+                                                    <svg class="td-arrow-svg-top-right" width="13" height="14"
+                                                        viewBox="0 0 13 14" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -986,33 +1052,109 @@ include('header.php');
 
                     <!-- Kiosks Tab -->
                     <div class="tab-pane fade" id="v-pills-health" role="tabpanel" aria-labelledby="v-pills-health-tab">
-                        <div class="swiper fath-projects-swiper">
-                            <div class="swiper-wrapper">
-                                <div class="swiper-slide">
-                                    <div class="fath-proj-img-card">
+
+                        <!-- Project 4: Nespresso -->
+                        <div class="td-schedule-3-wrap mb-30">
+                            <div class="row align-items-center">
+                                <div class="col-xl-4 col-lg-5">
+                                    <div class="td-schedule-3-thumb p-relative">
                                         <a href="projects">
-                                            <img src="assets/img/projects/kiosks.webp"
-                                                alt="Custom retail and mall kiosks designed by Fath Creative in KSA"
-                                                width="905" height="668" loading="lazy">
-                                        </a>
-                                    </div>
-                                </div>
-                                <div class="swiper-slide">
-                                    <div class="fath-proj-img-card">
-                                        <a href="projects">
-                                            <img src="assets/img/projects/img3.webp"
+                                            <!-- [Core Web Vitals - CLS & Performance] Added explicit width/height sizes, descriptive alt text and native lazy loading -->
+                                            <img class="w-100" src="assets/img/projects/img3.webp"
                                                 alt="Nespresso premium retail brand activation booth built by Fath Creative in KSA"
                                                 width="960" height="732" loading="lazy">
                                         </a>
+                                        <span class="td-schedule-2-date"><i class="flaticon-calendar"></i> Jul 21,
+                                            2025</span>
                                     </div>
                                 </div>
-                                <div class="swiper-slide">
-                                    <div class="fath-proj-img-card">
+                                <div class="col-xl-8 col-lg-7">
+                                    <div class="td-schedule-3-content">
+                                        <h3 class="td-schedule-3-title" style="font-size: 24px; font-weight: 700;">
+                                            <a href="projects">Nespresso - Brand activations</a></h3>
+                                        <div class="td-schedule-3-destination mb-10">
+                                            <span class="mr-25">
+                                                <i class="flaticon-gps"></i>
+                                                In-store activation across KSA
+                                            </span>
+                                        </div>
+                                        <p class="mb-25 para">Executed engaging brand activation campaigns for
+                                            Nespresso, creating memorable customer experiences and boosting brand
+                                            interaction.</p>
+                                        <div class="td-schedule-3-btn d-flex align-items-center flex-wrap">
+                                            <a class="td-btn td-btn-3-squre td-left-right text3 mr-25"
+                                                href="projects"
+                                                aria-label="Learn More about Nespresso - Brand activations">
+                                                <span class="mr10 td-text d-inline-block mr-5">Learn More <span
+                                                        class="visually-hidden">about Nespresso - Brand
+                                                        activations</span></span>
+                                                <span class="td-arrow-angle">
+                                                    <svg class="td-arrow-svg-top-right" width="13" height="14"
+                                                        viewBox="0 0 13 14" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 5: Artlife Display stands -->
+                        <div class="td-schedule-3-wrap mb-30">
+                            <div class="row align-items-center">
+                                <div class="col-xl-4 col-lg-5">
+                                    <div class="td-schedule-3-thumb p-relative">
                                         <a href="projects">
-                                            <img src="assets/img/projects/img4.webp"
+                                            <!-- [Core Web Vitals - CLS & Performance] Added explicit width/height sizes, descriptive alt text and native lazy loading -->
+                                            <img class="w-100" src="assets/img/projects/img4.webp"
                                                 alt="Artlife custom promotional display stands and POSM fixtures designed by Fath Creative"
                                                 width="1280" height="960" loading="lazy">
                                         </a>
+                                        <span class="td-schedule-2-date"><i class="flaticon-calendar"></i> Feb 22,
+                                            2025</span>
+                                    </div>
+                                </div>
+                                <div class="col-xl-8 col-lg-7">
+                                    <div class="td-schedule-3-content">
+                                        <h3 class="td-schedule-3-title" style="font-size: 24px; font-weight: 700;">
+                                            <a href="projects">Artlife display stands</a></h3>
+                                        <div class="td-schedule-3-destination mb-10">
+                                            <span class="mr-25">
+                                                <i class="flaticon-gps"></i>
+                                                In-store activation across KSA
+                                            </span>
+                                        </div>
+                                        <p class="mb-25 para">Designed and produced high-quality display stands for
+                                            Artlife, enhancing product visibility and in-store appeal.</p>
+                                        <div class="td-schedule-3-btn d-flex align-items-center flex-wrap">
+                                            <a class="td-btn td-btn-3-squre td-left-right text3 mr-25"
+                                                href="projects"
+                                                aria-label="Learn More about Artlife display stands">
+                                                <span class="mr10 td-text d-inline-block mr-5">Learn More <span
+                                                        class="visually-hidden">about Artlife display
+                                                        stands</span></span>
+                                                <span class="td-arrow-angle">
+                                                    <svg class="td-arrow-svg-top-right" width="13" height="14"
+                                                        viewBox="0 0 13 14" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -1021,33 +1163,106 @@ include('header.php');
 
                     <!-- Brand Activations Tab -->
                     <div class="tab-pane fade" id="v-pills-life" role="tabpanel" aria-labelledby="v-pills-life-tab">
-                        <div class="swiper fath-projects-swiper">
-                            <div class="swiper-wrapper">
-                                <div class="swiper-slide">
-                                    <div class="fath-proj-img-card">
-                                        <a href="projects">
-                                            <img src="assets/img/projects/brand activations.jpeg"
-                                                alt="Interactive brand activation campaign executed by Fath Creative in Saudi Arabia"
-                                                width="1200" height="800" loading="lazy">
-                                        </a>
-                                    </div>
-                                </div>
-                                <div class="swiper-slide">
-                                    <div class="fath-proj-img-card">
-                                        <a href="projects">
-                                            <img src="assets/img/projects/img5.webp"
+
+                        <!-- Project 6: Vehicle Branding -->
+                        <div class="td-schedule-3-wrap mb-30">
+                            <div class="row align-items-center">
+                                <div class="col-xl-4 col-lg-5">
+                                    <div class="td-schedule-3-thumb p-relative">
+                                        <a>
+                                            <!-- [Core Web Vitals - CLS & Performance] Added explicit width/height sizes, descriptive alt text and native lazy loading -->
+                                            <img class="w-100" src="assets/img/projects/img5.webp"
                                                 alt="Creative vehicle sticker branding and fleet advertising designed by Fath Creative in Saudi Arabia"
                                                 width="1600" height="1200" loading="lazy">
                                         </a>
+                                        <span class="td-schedule-2-date"><i class="flaticon-calendar"></i> Nov 24,
+                                            2025</span>
                                     </div>
                                 </div>
-                                <div class="swiper-slide">
-                                    <div class="fath-proj-img-card">
-                                        <a href="projects">
-                                            <img src="assets/img/projects/img6.webp"
+                                <div class="col-xl-8 col-lg-7">
+                                    <div class="td-schedule-3-content">
+                                        <h3 class="td-schedule-3-title" style="font-size: 24px; font-weight: 700;">
+                                            <a>Vehicle Branding</a></h3>
+                                        <div class="td-schedule-3-destination mb-10">
+                                            <span class="mr-25">
+                                                <i class="flaticon-gps"></i>
+                                                Brand activation across KSA
+                                            </span>
+                                        </div>
+                                        <p class="mb-25 para">Creative vehicle branding solutions that turn everyday
+                                            transport into powerful moving advertisements.</p>
+                                        <div class="td-schedule-3-btn d-flex align-items-center flex-wrap">
+                                            <a class="td-btn td-btn-3-squre td-left-right text3 mr-25"
+                                                href="projects" aria-label="Learn More about Vehicle Branding">
+                                                <span class="mr10 td-text d-inline-block mr-5">Learn More <span
+                                                        class="visually-hidden">about Vehicle Branding</span></span>
+                                                <span class="td-arrow-angle">
+                                                    <svg class="td-arrow-svg-top-right" width="13" height="14"
+                                                        viewBox="0 0 13 14" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 7: Isuzu -->
+                        <div class="td-schedule-3-wrap mb-30">
+                            <div class="row align-items-center">
+                                <div class="col-xl-4 col-lg-5">
+                                    <div class="td-schedule-3-thumb p-relative">
+                                        <a>
+                                            <!-- [Core Web Vitals - CLS & Performance] Added explicit width/height sizes, descriptive alt text and native lazy loading -->
+                                            <img class="w-100" src="assets/img/projects/img6.webp"
                                                 alt="ISUZU AUM custom premium brand launch setup executed at the Japanese Embassy in Riyadh"
                                                 width="1280" height="720" loading="lazy">
                                         </a>
+                                        <span class="td-schedule-2-date"><i class="flaticon-calendar"></i> Dec 18,
+                                            2025</span>
+                                    </div>
+                                </div>
+                                <div class="col-xl-8 col-lg-7">
+                                    <div class="td-schedule-3-content">
+                                        <h3 class="td-schedule-3-title" style="font-size: 24px; font-weight: 700;">
+                                            <a>ISUZU AUM - Japanese embassy</a></h3>
+                                        <div class="td-schedule-3-destination mb-10">
+                                            <span class="mr-25">
+                                                <i class="flaticon-gps"></i>
+                                                Japanese embassy Riyadh
+                                            </span>
+                                        </div>
+                                        <p class="mb-25 para">Executed impactful branding for Isuzu AUM, enhancing brand
+                                            visibility through dynamic and professional design.</p>
+                                        <div class="td-schedule-3-btn d-flex align-items-center flex-wrap">
+                                            <a class="td-btn td-btn-3-squre td-left-right text3 mr-25"
+                                                href="projects"
+                                                aria-label="Learn More about ISUZU AUM - Japanese embassy">
+                                                <span class="mr10 td-text d-inline-block mr-5">Learn More <span
+                                                        class="visually-hidden">about ISUZU AUM - Japanese
+                                                        embassy</span></span>
+                                                <span class="td-arrow-angle">
+                                                    <svg class="td-arrow-svg-top-right" width="13" height="14"
+                                                        viewBox="0 0 13 14" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                        <path
+                                                            d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z"
+                                                            fill="white" />
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -1059,132 +1274,108 @@ include('header.php');
     </div>
     <!-- td-schedule-area-end -->
 
-    <script>
-    document.addEventListener('DOMContentLoaded', function () {
-        if (typeof Swiper === 'undefined') return;
-        var projectSwipers = [];
-        document.querySelectorAll('.fath-projects-swiper').forEach(function (el) {
-            var instance = new Swiper(el, {
-                slidesPerView: 1,
-                spaceBetween: 24,
-                loop: true,
-                speed: 650,
-                observer: true,
-                observeParents: true,
-                autoplay: {
-                    delay: 3000,
-                    disableOnInteraction: false,
-                    pauseOnMouseEnter: true
-                }
-            });
-            projectSwipers.push(instance);
-        });
-
-        document.querySelectorAll('#v-pills-tab button[data-bs-toggle="pill"]').forEach(function (tabBtn) {
-            tabBtn.addEventListener('shown.bs.tab', function () {
-                projectSwipers.forEach(function (sw) {
-                    sw.update();
-                    if (sw.autoplay) sw.autoplay.start();
-                });
-            });
-        });
-    });
-    </script>
-
-    <!-- td-blog-area-start -->
-    <div class="td-blog-area fath-home-blog-area pt-70 pb-100">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-xl-7 col-lg-9">
-                    <div class="td-schedule-2-title-wrap text-center mb-50 wow fadeInUp" data-wow-duration="1.5s"
-                        data-wow-delay="0.2s">
-                        <span class="td-section-subtitle td-section-subtitle-2 td-section-subtitle-3 mb-20">Insights</span>
-                        <h2 class="td-section-title mb-10">Latest from our blog</h2>
-                        <p class="td-section-text">Practical advice on exhibitions, signage, events and brand activations in Saudi Arabia.</p>
+    <!-- td-testimonial-area-start -->
+    <div class="td-testimonial-area fix green-bg">
+        <div class="container-fluid p-0">
+            <div class="row gx-0">
+                <div class="col-lg-6">
+                    <div class="td-testimonial-3-wrap pt-160 pb-160 p-relative">
+                        <span class="td-section-subtitle td-section-subtitle-2 mb-20">Testimonials</span>
+                        <h2 class="td-section-title text-white mb-35">What our Attendees<br> are Saying</h2>
+                        <div class="swiper-container td-testimonial-3-slider">
+                            <div class="swiper-wrapper p-relative">
+                                <div class="swiper-slide">
+                                    <div>
+                                        <div class="td-testimonial-3-ratings mb-20">
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                        </div>
+                                        <p class="mb-20">“Participating in this exhibition was a fantastic experience
+                                            for our company. The organization, booth setup, and visitor engagement were
+                                            excellent. We connected with many potential clients and partners.”</p>
+                                        <div class="td-testimonial-3-avatar">
+                                            <div>
+                                                <h3 class="names">Sam Cooper</h3>
+                                                <span class="td-position">CEO, Marketer Pro</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div>
+                                        <div class="td-testimonial-3-ratings mb-20">
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                        </div>
+                                        <p class="mb-20">“The event was professionally organized and attracted a great
+                                            audience. Our brand received amazing exposure and we built valuable business
+                                            relationships during the exhibition.”</p>
+                                        <div class="td-testimonial-3-avatar">
+                                            <div>
+                                                <h3 class="names">Michael Lee</h3>
+                                                <span class="td-position">Business Strategist, GrowthWorks</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div>
+                                        <div class="td-testimonial-3-ratings mb-20">
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                            <span><i class="fa-sharp fa-solid fa-star"></i></span>
+                                        </div>
+                                        <p class="mb-20">“From planning to execution, everything was handled perfectly.
+                                            The exhibition gave us the opportunity to showcase our products to the right
+                                            audience and expand our network.”</p>
+                                        <div class="td-testimonial-3-avatar">
+                                            <div>
+                                                <h3 class="names">Daniel Roberts</h3>
+                                                <span class="td-position">Project Manager, BrandX Agency</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="td-testimonial-3-navigation">
+                            <span class="td-testimonial-3-next d-inline-block">
+                                <i class="fa-solid fa-angle-left"></i>
+                            </span>
+                            <span class="td-testimonial-3-prev d-inline-block">
+                                <i class="fa-solid fa-angle-right"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="td-testimonial-3-video bg-position jarallax"
+                        style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url(assets/img/img2.webp);">
+                        <!-- [Best Practices & Security] Added rel="noopener noreferrer" for the target="_blank" pattern equivalent to ensure security -->
+                        <span class="td-video-play popup-video td-pulse-border" data-mfp-src="assets/img/banner-video.MP4"
+                            aria-label="Play video" role="button" tabindex="0" style="cursor: pointer;">
+                            <span class="p-relative z-index-11">
+                                <svg width="20" height="24" viewBox="0 0 20 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19.8571 12L0.571429 23.1346L0.57143 0.865352L19.8571 12Z"
+                                        fill="currentColor" />
+                                </svg>
+                            </span>
+                        </span>
                     </div>
                 </div>
             </div>
-            <div class="row">
-                <div class="col-lg-4 col-md-6 mb-30 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.2s">
-                    <article class="fath-home-blog-card">
-                        <a href="blogs/reasons-to-design-your-trade-show-booth" class="fath-home-blog-thumb">
-                            <img src="assets/img/blog/fath_trade_show_booth.webp"
-                                alt="5 Reasons to Design Your Trade Show Booth" width="800" height="500" loading="lazy">
-                        </a>
-                        <div class="fath-home-blog-body">
-                            <div class="fath-home-blog-date">
-                                <i class="fa-regular fa-calendar-days"></i>
-                                <span>08-12-2026</span>
-                            </div>
-                            <h3 class="fath-home-blog-title">
-                                <a href="blogs/reasons-to-design-your-trade-show-booth">5 Reasons to Design Your Trade Show Booth</a>
-                            </h3>
-                            <a href="blogs/reasons-to-design-your-trade-show-booth" class="fath-home-blog-link">
-                                <span>Read More</span>
-                                <i class="fa-regular fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-30 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.4s">
-                    <article class="fath-home-blog-card">
-                        <a href="blogs/immersive-brand-experiences-riyadh" class="fath-home-blog-thumb">
-                            <img src="assets/img/blog/immersive_brand_experiences_in_riyadh.webp"
-                                alt="The Power of Immersive Brand Experiences in Modern Marketing" width="800" height="500" loading="lazy">
-                        </a>
-                        <div class="fath-home-blog-body">
-                            <div class="fath-home-blog-date">
-                                <i class="fa-regular fa-calendar-days"></i>
-                                <span>29-10-2026</span>
-                            </div>
-                            <h3 class="fath-home-blog-title">
-                                <a href="blogs/immersive-brand-experiences-riyadh">The Power of Immersive Brand Experiences in Modern Marketing</a>
-                            </h3>
-                            <a href="blogs/immersive-brand-experiences-riyadh" class="fath-home-blog-link">
-                                <span>Read More</span>
-                                <i class="fa-regular fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-30 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="0.6s">
-                    <article class="fath-home-blog-card">
-                        <a href="blogs/how-to-create-effective-brand-activation-campaign-riyadh" class="fath-home-blog-thumb">
-                            <img src="assets/img/blog/Brand_Activation_Campaign.webp"
-                                alt="How to Create an Effective Brand Activation Campaign in Riyadh" width="800" height="500" loading="lazy">
-                        </a>
-                        <div class="fath-home-blog-body">
-                            <div class="fath-home-blog-date">
-                                <i class="fa-regular fa-calendar-days"></i>
-                                <span>10-10-2026</span>
-                            </div>
-                            <h3 class="fath-home-blog-title">
-                                <a href="blogs/how-to-create-effective-brand-activation-campaign-riyadh">How to Create an Effective Brand Activation Campaign in Riyadh</a>
-                            </h3>
-                            <a href="blogs/how-to-create-effective-brand-activation-campaign-riyadh" class="fath-home-blog-link">
-                                <span>Read More</span>
-                                <i class="fa-regular fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-            <div class="text-center mt-20">
-                <a class="td-btn td-left-right" href="blogs">
-                    <span class="mr10 td-text d-inline-block mr-5">View All Blogs</span>
-                    <span class="td-arrow-angle">
-                        <svg class="td-arrow-svg-top-right" width="13" height="14" viewBox="0 0 13 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z" fill="white" />
-                            <path d="M0.943836 13.5C0.685616 13.5 0.45411 13.4021 0.276027 13.224C0.0979452 13.0459 0 12.8055 0 12.5562C0 12.3068 0.0979452 12.0664 0.276027 11.8884L9.76781 2.38767H2.02123C1.49589 2.38767 1.0774 1.96027 1.0774 1.44384C1.0774 0.927397 1.50479 0.5 2.03014 0.5H12.0562C12.1274 0.5 12.1986 0.508904 12.2788 0.526712L12.4034 0.562329L12.537 0.633562C12.5637 0.65137 12.5993 0.678082 12.626 0.69589C12.6973 0.749315 12.7507 0.80274 12.7952 0.856164C12.8219 0.891781 12.8575 0.927397 12.8842 0.989726L12.9555 1.1411L12.9822 1.22123C13 1.29247 13.0089 1.3726 13.0089 1.44384V11.4699C13.0089 11.9952 12.5815 12.4137 12.0651 12.4137C11.5486 12.4137 11.1212 11.9863 11.1212 11.4699V3.72329L1.62055 13.224C1.44247 13.4021 1.20205 13.5 0.943836 13.5Z" fill="white" />
-                        </svg>
-                    </span>
-                </a>
-            </div>
         </div>
     </div>
-    <!-- td-blog-area-end -->
+    <!-- td-testimonial-area-end -->
 
     <!-- td-brands-area-start -->
     <div class="td-brands-area td-brands-2-wrap pt-140 pb-115">
