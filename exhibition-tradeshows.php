@@ -101,7 +101,7 @@ include('header.php');
                 <div class="col-lg-6">
                     <div class="td-about-2-thumb p-relative mb-30">
                         <img class="thumb wow td-animetion-left" data-wow-duration="1.5s" data-wow-delay="0.2s"
-                            src="assets/img/projects/img11.webp" alt="Exhibition & Tradeshows"
+                            src="assets/img/projects/Exhibition & TradeShows.jpeg" alt="Exhibition & Tradeshows"
                             style="visibility: visible; animation-duration: 1.5s; animation-delay: 0.2s; animation-name: td-animetion-left;">
                     </div>
                 </div>

@@ -731,8 +731,10 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && !empty($_SERVER['REQUEST_URI'])) {
             document.body.style.overflow = '';
         }
 
-        document.querySelectorAll('.js-open-quote-modal').forEach(function (btn) {
-            btn.addEventListener('click', openQuoteModal);
+        document.addEventListener('click', function (e) {
+            if (e.target.closest('.js-open-quote-modal')) {
+                openQuoteModal(e);
+            }
         });
 
         if (closeBtn) closeBtn.addEventListener('click', closeQuoteModal);
